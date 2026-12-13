@@ -1,0 +1,26 @@
+# Firebase project IDs embedded in analysed malware (google-services / FCM). Report channel: Google Firebase abuse form.
+android-firebase-ws
+atlas-flow-703e5
+buckridge-c2b8d
+devtols
+fir-f9c5f
+fucker-eea7a
+fyyilk-8b522
+lizardtm-31cdf
+mad-sal-d275e
+madproject-ea758
+matinlurd
+metii-v3
+miki-8f9a6
+my-alderx-project
+netixv2-1d45a
+new-limofilm-app-fda04
+news-c6454
+secendapp-39638
+skyx-9442e
+spider-2efce
+v5-remote-release
+velora-7f23e
+vnisi-feec9
+xproject-9cb86
+zirex-a9823

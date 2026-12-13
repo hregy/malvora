@@ -1,0 +1,3049 @@
+{
+ "type": "bundle",
+ "id": "bundle--e68d1e25-9d65-572e-a7cc-b36356c8e90a",
+ "objects": [
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c98b1025-c5ea-5928-b280-9557c12f5662",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "CatX domain",
+   "pattern": "[domain-name:value = 'app.gallerycatx.site']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "CatX"
+   ],
+   "description": "contacted/configured by"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0f17a84e-8529-5c5c-8bf3-7407673c53e5",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "CatX domain",
+   "pattern": "[domain-name:value = 'app.lokhtkon.site']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "CatX"
+   ],
+   "description": "contacted/configured by"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--142befc0-41d2-5b96-b582-e34147f65440",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "CatX domain",
+   "pattern": "[domain-name:value = 'app.opencatx.click']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "CatX"
+   ],
+   "description": "contacted/configured by"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--04a7ef06-2b94-5fa2-a5b4-64209fa8082c",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "CatX domain",
+   "pattern": "[domain-name:value = 'app.peykar.site']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "CatX"
+   ],
+   "description": "contacted/configured by"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--afc065ed-f7be-53c9-8ef9-1c23d5925ee4",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "CatX domain",
+   "pattern": "[domain-name:value = 'cdn-9f3a.peykar.site']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "CatX"
+   ],
+   "description": "CatX C2 alt subdomain (build JSYD7FF , c76e37e7403f"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d128de47-d087-587f-8396-4be69d1daafb",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "CatX domain",
+   "pattern": "[domain-name:value = 'dvteam.xyz']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "CatX"
+   ],
+   "description": "C2 / lure host contacted or configured by sample"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--409823b0-a80f-566c-b8e9-9e7249eecb0c",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "CatX domain",
+   "pattern": "[domain-name:value = 'edge-7c4a.peykar.site']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "CatX"
+   ],
+   "description": "CatX C2 alt subdomain (same build)"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ae057c7f-82e2-568b-a847-c2c861f07c1d",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "CatX domain",
+   "pattern": "[domain-name:value = 'gallery.alderx.site']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "CatX"
+   ],
+   "description": "C2 (fallback) + portal"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ab1c61da-f487-5530-9444-aeef9ee7dddb",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "CatX domain",
+   "pattern": "[domain-name:value = 'gallerycatx.site']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "CatX"
+   ],
+   "description": "CatX apex contacted directly (build , 8452f2dd6d81"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--67163dbd-3c27-58e7-b478-1fe602ca13fd",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "CatX domain",
+   "pattern": "[domain-name:value = 'lace-honor-tablets-engage.trycloudflare.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "CatX"
+   ],
+   "description": "contacted/configured by"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--68aeec0c-df2e-55d9-a4ef-672f25ca4084",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "CatX domain",
+   "pattern": "[domain-name:value = 'lokhtkon.site']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "CatX"
+   ],
+   "description": "C2 (primary)"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--cdfe71b9-6db2-58e4-b7d4-ba8114b7252a",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "CatX domain",
+   "pattern": "[domain-name:value = 'peykar.site']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "CatX"
+   ],
+   "description": "C2 / lure host contacted or configured by sample"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d6b48015-ad0d-58ee-b5f7-e84bfe02bc47",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "CatX domain",
+   "pattern": "[domain-name:value = 'sv2.lokhtkon.site']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "CatX"
+   ],
+   "description": "C2 / lure host contacted or configured by sample"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--31f538bd-2f92-5826-9e93-13484ccc71b6",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "CatX domain",
+   "pattern": "[domain-name:value = 'web.lokhtkon.site']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "CatX"
+   ],
+   "description": "C2 / lure host contacted or configured by sample"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--24722997-40eb-57ef-8263-6c3c9854aed0",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka domain",
+   "pattern": "[domain-name:value = 'amirfishwork-sys.github.io']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ],
+   "description": "contacted/configured by"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--24722997-40eb-57ef-8263-6c3c9854aed0",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka domain",
+   "pattern": "[domain-name:value = 'amirfishwork-sys.github.io']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ],
+   "description": "GitHub Pages of repo amirfishwork-sys/w \u2014 dm.txt holds base64 of current C2 (aHR0cHM6Ly9yZ"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--41c6e19f-227f-50be-95cc-c77d04ce1a2d",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka domain",
+   "pattern": "[domain-name:value = 'arv21iakesr9eb.sbs']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ],
+   "description": "contacted/configured by Card"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--79c6f8ff-9f68-5665-ad14-d08102e7d95a",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka domain",
+   "pattern": "[domain-name:value = 'brwexi.org']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ],
+   "description": "link.txt = brwexi.org/app.html"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--80950543-2874-5622-98cf-bd936e431c00",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka domain",
+   "pattern": "[domain-name:value = 'desktop.spacehomes.site']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ],
+   "description": "contacted/configured by"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--001c151a-5953-573c-b90e-25c7ea70895e",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka domain",
+   "pattern": "[domain-name:value = 'edb7gqln9u.food']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ],
+   "description": "contacted/configured by"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--27d28e8f-3a1a-5293-bda5-ea38539a9c59",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka domain",
+   "pattern": "[domain-name:value = 'fmqxzrsjseg.site']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ],
+   "description": "C2 (com matinlurd.com)(action=install/ReciveSMS)(sahame-man.apk, mcls-gov.apk"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--9b709582-4dc8-5dc6-a158-aed0ea48caf0",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka domain",
+   "pattern": "[domain-name:value = 'hami.my']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ],
+   "description": "contacted/configured by"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--6d7599c8-32b4-5136-abeb-29e56fc5b570",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka domain",
+   "pattern": "[domain-name:value = 'imemad.space']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ],
+   "description": "contacted/configured by"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8151777b-e185-5010-9a66-b5863db00db7",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka domain",
+   "pattern": "[domain-name:value = 'le.dhjt5jpf4danl2ipbx.sbs']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ],
+   "description": "C2"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--211f2800-ce16-553c-b2ef-f3b8fb3bf729",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka domain",
+   "pattern": "[domain-name:value = 'mamadrat.shop']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ],
+   "description": "contacted/configured by sex app"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c7109554-60b4-566b-a6fc-429475d36174",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka domain",
+   "pattern": "[domain-name:value = 'okitkeeblaeli.shop']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ],
+   "description": "C2 \u2014 hardcoded https://okitkeeblaeli.shop/wqP8UXcyg/Received.php in (0b03d0ac\u2026; reported t"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--95ca5ba5-2ce7-5304-a8f2-b666db645c8c",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka domain",
+   "pattern": "[domain-name:value = 'olpedrvvdvffw.site']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ],
+   "description": "C2 (action=install/ReciveSMS)(sahame-man.apk, mcls-gov.apk"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a8de12c0-6999-555a-a574-24815b4b9ce1",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka domain",
+   "pattern": "[domain-name:value = 'rdxapp.cfd']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ],
+   "description": "current C2 published via dead-drop; A 156.253.5.175 (AFRINIC block leased via Cloud Innova"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--02d41a25-5058-5262-96dd-68bc805994e2",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka domain",
+   "pattern": "[domain-name:value = 'seerceswq.online']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ],
+   "description": "contacted/configured by"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--34df53c7-6051-5a68-a5e9-3c2455628365",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "MadRAT domain",
+   "pattern": "[domain-name:value = 's.shokolati.pro']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "MadRAT"
+   ],
+   "description": "C2 / lure host contacted or configured by sample"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--779a7db6-398f-5dde-a9c6-f04b690f268c",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "MadRAT domain",
+   "pattern": "[domain-name:value = 'shokolati.pro']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "MadRAT"
+   ],
+   "description": "C2 template in argoz-rat.apk"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--03202304-a1ff-5e20-ae02-655b66cfc4a6",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Spider domain",
+   "pattern": "[domain-name:value = 'baxspiderremote.24-7.ro']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Spider"
+   ],
+   "description": "C2 panel: /data/6942175542/rat/cU305eW7/remote-panel/Received.php (28 POSTs in 4 min) + li"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f666c256-e2f0-5be1-a034-7975eea48206",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Spider domain",
+   "pattern": "[domain-name:value = 'psyhozvpn.24-7.ro']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Spider"
+   ],
+   "description": "co-hosted FreeDNS subdomain with baxspiderremote on 156.241.0.21 \u2014 unverified"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--46003558-8435-5cae-92b6-8e2f72695949",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Spider domain",
+   "pattern": "[domain-name:value = 'remoteservice.shop']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Spider"
+   ],
+   "description": "contacted/configured by"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5b9ee750-fdac-5cc3-b837-0027b15f8019",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'api.bemeabolytr.click']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "contacted/configured by (d1/d2.dat"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a734de94-e98d-5dae-8bc9-44cd53126b7f",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'api.clickhoused.click']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "contacted/configured by (d1/d2.dat"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--645003b0-c45e-508f-8abf-099590d874da",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'api.elsedmathers.click']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "contacted/configured by (d1/d2.dat"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--73d5ae13-f505-5fd6-8a03-18f51abe1059",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'api.enchancedbased.cfd']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "contacted/configured by (d1/d2.dat"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1ce71ebb-1b82-54a2-8318-6fafc9391eb7",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'api.jaliliwebsites.click']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "C2 (VPN path)"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ad19b093-e36e-543d-92fb-bae9a9ff48c8",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'api.kynvera.cfd']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "contacted/configured by (d1/d2.dat"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5465bc61-9918-5312-9c61-4cb7857ad8bb",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'api.nothingelses.click']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "C2"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--150f1176-38b5-51fc-bf13-cbba0fa0d7d5",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'api.sjjsjosisy33.cfd']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "contacted/configured by (d1/d2.dat"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e5bfeae6-0b34-54ed-ae3c-c2b90e4f5d36",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'api.solidnet95.cfd']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "contacted/configured by (d1/d2.dat"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--905655a8-7636-5fa9-a81d-5dc3c380bd14",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'api.spendingufg.cfd']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "contacted/configured by (d1/d2.dat"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--fa3ec7e2-d283-5dbe-bd65-2108aa938613",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'api.swiftport22.cfd']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "contacted/configured by (d1/d2.dat"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8c9493e5-381a-55cf-8ecf-23f166ebb661",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'c978e75f1.jgu4kyc5yv.sbs']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "contacted/configured by PDF"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b62c2fee-05ba-5f5a-838e-b8dfaf6665cd",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'c978e75f17.ravenlabsx.sbs']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "C2 vpn_domain of build com.nextwave.platform"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e32b795a-06e9-5e54-bae8-b759d7530caf",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'carddavat.top']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "rade-*, aroosicard-*"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d25aba68-df6b-5f7d-bead-73aa07455a6f",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'coreagent.vx1rk2cwm4qw.sbs']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "contacted/configured by (d1/d2.dat"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--db3f8191-1263-5d56-815d-1374baa12284",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'davatnamee.online']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "dropper (open directory)"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--bd9548bc-2894-507c-b8cd-13e896130c2c",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'davatnameh.top']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "dropper (open directory)"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--abc1fe7c-5391-58ba-bbf6-d0ba2695a3e4",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'davatnameh.xyz']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "dropper (open directory)"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--9a067565-a00b-5d2c-8d36-da416fbef121",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'davatnames.click.vammeli.site']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "dropper (same page title"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4178630c-9702-5eaf-a901-a83f8411e892",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'davatnames.shop']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "dropper / lure"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--02d3c691-8a3c-59a9-8679-c84eeb915b99",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'e-d-l-ir.online']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "C2 / lure host contacted or configured by sample"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--317fe7f4-e60d-50b3-b0a5-c5b8743e1dcd",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'e.estlmsana.space']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "dyn-r6 2026-12-10"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a01ccf6a-c9b8-5796-9977-44299d8aa5d2",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'e4dlir.site']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "e4dl-ir"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--39f3b974-b333-5a9f-9d21-9e2f79701bd6",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'enfoa.work']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "dyn-r6 2026-12-10"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d13b8e9c-90bf-51a6-80b5-61eba83b65c7",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'esivm.sbs']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "co-hosted with zmcup.sbs (urlscan) \u2014 likely sibling webview lure; unverified"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--49b23288-3dcb-5269-a345-8672eecaa741",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'i.ytimg.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "contacted/configured by"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--bad65889-3f27-55b4-b72b-79dee4193dba",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'khidori.site']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "dyn-r6 2026-12-10"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c8c88658-62fe-5b0b-8588-ec05af4e0fc1",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'lpa.ds.gsma.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "contacted/configured by"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d2817238-c1b5-5ad6-b254-3d54f389c43e",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'namedavat.carddavat.top']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "dropper"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--27bff1b6-2370-5058-a4e8-1e2c368838b6",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'namedavat.sbs']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "dropper (open directory)"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--12e9014b-8787-5e04-89a2-531a5853aa2b",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'ncysg.sbs']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "co-hosted with zmcup.sbs \u2014 unverified"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0605d3b4-5d80-53bb-b626-b8ea5371cd1c",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'pro-net.online']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "phishing WebView"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c1db5880-76e2-5e97-a49a-5a7f371a96c3",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'visual-green-iqfybuo5.edgeone.dev']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "distribution page (APK-to-HTML wrapper"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--462e7d40-1443-59d4-91a9-c423ad5c7c04",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'w5mfsuy74pa22153.dk0vx6zbx9jy.sbs']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "C2 (random-label subdomain, same scheme as c978e75f17.tc-spin.site); build 823207bc4359"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--bf5a5a9f-96d3-574d-98c9-9ef8a2724a6e",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'w5mfsuy74pa22153.jakm6blvoqi1.sbs']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "C2 base_domain of build com.nextwave.platform"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3e7d085a-d43d-5f46-96f0-7683fc98b88b",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'w5mfsuy74pa22153.v4lahyms7xdr.sbs']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "contacted/configured by (d1/d2.dat"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--86906664-acfb-58e8-8ec9-3e91200e76ad",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'zerpm.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "webview lure (\u2026/app.php, same path pattern as zmcup.sbs) of"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4dd7260d-c1a8-5a90-ae7f-f05a44bba437",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'zmcup.sbs']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "webview lure (\u2026/app.php) of (port_id see dyn_runs"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--840f4101-e89a-59d7-af4d-25a70d69b392",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Zirex domain",
+   "pattern": "[domain-name:value = '3117460654.cloudylink.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Zirex"
+   ],
+   "description": "operator's DirectAdmin panel (cloudylink hosting) seen in exfil chat"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4d4b1548-b9b6-5bed-b0b3-b7eb8b13e8bc",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Zirex domain",
+   "pattern": "[domain-name:value = 'dudjl.freehost.io']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Zirex"
+   ],
+   "description": "phishing: /Iran_khoodro/index.html (Iran Khodro lure) \u2014 freehost.io"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0bd871b6-f33c-5f35-ab80-a7fe0f026cc1",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Zirex domain",
+   "pattern": "[domain-name:value = 'er.rdomers.buzz']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Zirex"
+   ],
+   "description": "C2 \u2014 40 TLS attempts in 4 min from Dolat_Yar.apk; apex rdomers.buzz"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5e9e42e9-162e-506a-999d-8a68129ca9e2",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Zirex domain",
+   "pattern": "[domain-name:value = 'kooro.skin']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Zirex"
+   ],
+   "description": "phishing host from exfil chat screenshot: /Seepah/index.html (fake Bank Sepah login), /Mih"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--23b9cb86-6d16-520c-ac9c-1e2792dbe391",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Zirex domain",
+   "pattern": "[domain-name:value = 'sie.freehost.io']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Zirex"
+   ],
+   "description": "phishing: banke_keshavarzi/pay (fake Bank Keshavarzi payment) \u2014 DirectAdmin file manager l"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--df0cfb82-fd50-534f-a0ce-ad52058b6fe5",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "devixor domain",
+   "pattern": "[domain-name:value = 'telmebot.xyz']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "devixor"
+   ],
+   "description": "HTTP C2 (clo9/telgram/*.php)"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1dbb34e4-2364-5264-b5d0-f94deef9bf89",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "funytun domain",
+   "pattern": "[domain-name:value = 'jojekoskesh.space']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "funytun"
+   ],
+   "description": "C2 of unpacked payload 09369ba637d2 (dropped by ; sibling maliati.apk ac3e62298a00) \u2014 clie"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0fd3aac1-79c0-5630-96fb-d59da8c6522a",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "funytun domain",
+   "pattern": "[domain-name:value = 'powerofsky.site']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "funytun"
+   ],
+   "description": "C2 (pinned TLS); reached via app-side Cloudflare edge-IP scanner (shared_prefs/cf_endpoint"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f8020ee9-21bb-5dc1-b949-8f0b0cec227c",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "sms-lure domain",
+   "pattern": "[domain-name:value = 'bopalo.top']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "sms-lure"
+   ],
+   "description": "185.112.35.194"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4fbe6140-6525-547e-ac26-9bcaadff84f4",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "sms-lure domain",
+   "pattern": "[domain-name:value = 'montaga.top']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "sms-lure"
+   ],
+   "description": "185.112.35.194"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--47b53d34-fff3-54e1-8a52-9090a3852c77",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "sms-lure domain",
+   "pattern": "[domain-name:value = 'nshaprak-ir.tk']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "sms-lure"
+   ],
+   "description": "C2 (license.txt)"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3ca7c9fb-dd31-5198-af93-604ef713fe7b",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "sms-lure domain",
+   "pattern": "[domain-name:value = 'rolap.top']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "sms-lure"
+   ],
+   "description": "185.112.35.194"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--fd0fef27-3ba6-5a27-bda7-e7928a1c9f6c",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "sms-lure domain",
+   "pattern": "[domain-name:value = 'shahparak-ir.ml']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "sms-lure"
+   ],
+   "description": "config host (url.txt/code.txt)"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3ecee584-3fc6-512b-8458-5001d244d8c4",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "sms-lure domain",
+   "pattern": "[domain-name:value = 'shapalak.tk']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "sms-lure"
+   ],
+   "description": "C2 (domain.txt/license.txt/recive.php)"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--33617384-c1d4-5ba5-813a-fee579f16c90",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "sms-lure domain",
+   "pattern": "[domain-name:value = 'sodama.top']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "sms-lure"
+   ],
+   "description": "185.112.35.194"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--019cfecf-932a-5b65-b501-bf08bb5f9003",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "sms-lure domain",
+   "pattern": "[domain-name:value = 'zokana.top']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "sms-lure"
+   ],
+   "description": "C2 / lure host contacted or configured by sample"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a70f62f5-e341-515a-b895-d9c1a682ff25",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'api.hivepanel.site']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "remote-config/monetisation panel POST /enc/SuperGram/Config.php over plain HTTP (org.telgr"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--070b70d3-1c6d-5b35-858b-e042151f34a7",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'api.telegram.org']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "contacted/configured by"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--99785084-0ca2-5a42-8cef-aaa4889ef444",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'apksam.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "contacted/configured by InstaPro \u265a"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--279b528b-5ba6-5118-9f39-957332b0fba5",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'asanbar.site']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "lure   \u2014 meanshiti.lat template"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--6802f944-8569-52cb-a549-fc7c35e7d92f",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'asnkari.xyz']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "asnkari-cpanel-installer: download.php serves RAT APK + admin panel"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e62cba84-1ff9-5f81-ad27-c01fd6277b43",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'b.i.instagram.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "contacted/configured by InstaPro \u265a"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--185cc400-ff3d-57ca-864e-4da28579fb98",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'bmqe.click']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "form collecting national ID/phone/name; URL padded with ZWNJ (msg 1466/1467)"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--50e27428-3d42-51d9-be7e-c23247995cd6",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'c978e75f17.tc-spin.site']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "contacted/configured by ChatGPT"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1395247e-2808-571c-86c5-da1803e07978",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'divar.lol']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "fake Divar 'download new version' page seen in bot report #23 screenshot (\u2026/FFge4/); regis"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b1ba1d38-0ac1-51c1-b153-ca02f395cf0d",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'egix.click']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "domain chosen in gateway purchase invoice CHG-20261209-551CE (ch2 #116) \u2014 pre-registration"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--87eef8a5-5fab-5e93-808f-7012d194dbcd",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'etebarami.net']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "'sendo' SMS-gateway cPanel (etebarami-sms-gateway v0.5-0.7) \u2014 bulk SMS lure sending for ph"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a7e6a443-522f-57b1-bdd6-9477213957ec",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'gombol.sbs']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "web shop (?p=wallet, USDT TRC20 deposits to TKeJiZw1rYyg9QRPdvKpLb3gyA2DQYDLcF, 123 member"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--cc54edc1-8863-5753-bd50-1d878774aa65",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'googfilmazappfordownfilmmedis.xyz']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "contacted/configured by"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--de0e3291-6618-54fc-91fe-fef2064a3aa8",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'hamrah-tejarat.ml']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "contacted/configured by"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0e5681ea-a4f2-5222-8c03-ae6dd4bf8dc4",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'hibody.sbs']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "contacted by EmpireBestTv 48113717ed36 (React Native); relation to iradl.ca unverified"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3705ad00-bbc7-52db-8f05-895d6b581e8b",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'iradl.ca']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "phishing landing (SMS 'check your Telegram' to all contacts \u2192 session takeover, email boun"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--af9fb952-8300-59ca-a274-32379a937a8b",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'jojeanari.online']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "contacted/configured by"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e9d0ff5a-7205-55c5-8225-f16b6ab0e795",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'mamad0098.s2026h.space']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "C2: /botup/index.php?device_id= + /botup/uploader.php (SMS/contacts upload); panel usernam"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2f2fca56-83c8-5d26-9436-b61884e4dc56",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'p-audates-delivery.24-7.ro']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "co-hosted with baxspiderremote (delivery-themed) \u2014 unverified"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--65a9b8f0-7254-56d5-8811-1c87f5c44e29",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'saomese.sbs']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "meta-refresh target of .xht/.htm (report #1093, msgs 422/1204"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a62284e9-5324-544e-8842-c1220b7e4c0a",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'the6.cfd']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "contacted/configured by"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--422fe734-1fc3-53c3-86e9-76567d70efa4",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'topserver2.fun']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "C2 of fake-Divar SMS stealer 26f883dc5164 (see dyn requests)"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e292e6a1-96ef-55e0-b0a2-e0f5f4af635a",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'topv1.sbs']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "mail.topv1.sbs (VT"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c3bf758d-c6fa-5311-820b-9a0d973f2230",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'trhfc.shop']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "domain chosen in a gateway purchase invoice posted in ch2 (CHG-20261208-76C49, 16$ TRX to "
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e1a777e0-f8e0-5f35-a868-8cfb31a41582",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'watsbplus.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "contacted/configured by InstaPro \u265a"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f13b5df3-a5aa-5ab5-a2ac-e7b3acc9c541",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'yadegary.top']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "https://yadegary.top/r/card.apk pushed by SMS from <phone-redacted> on 2026-12-09 (msg 146"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--910102d3-949a-56d7-af6b-24fbda41c807",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'z-p42.graph.instagram.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "contacted/configured by InstaPro \u265a"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e2199f58-3804-5b38-9c45-00a37647059c",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "xnotice domain",
+   "pattern": "[domain-name:value = 'alokosnnt.xyz']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "xnotice"
+   ],
+   "description": "C2 (stage-2, dead-drop target)"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--593a6223-54ce-5679-b150-0a4bf9ec3efe",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "xnotice domain",
+   "pattern": "[domain-name:value = 'api.cloudflare.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "xnotice"
+   ],
+   "description": "core.txt"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--40594161-1c10-56e6-ac18-22d8f504a3a7",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "xnotice domain",
+   "pattern": "[domain-name:value = 'bot.eshoptell.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "xnotice"
+   ],
+   "description": "VT resolutions"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ff6625a1-b4c0-592f-b1b0-0a4fbdcfab63",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "xnotice domain",
+   "pattern": "[domain-name:value = 'e3dlir.online']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "xnotice"
+   ],
+   "description": "candidate: 'Adl Iran' themed phishing"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--9ed6bbe2-806a-50cd-8d9f-90a92b1df0b0",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "xnotice domain",
+   "pattern": "[domain-name:value = 'edl1ir.online']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "xnotice"
+   ],
+   "description": "candidate: 'Adl Iran' themed phishing (sign.php)"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--66dcdc2d-3b71-57eb-aa5c-b7c86451beed",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "xnotice domain",
+   "pattern": "[domain-name:value = 'eiiedl01.online']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "xnotice"
+   ],
+   "description": "candidate: 'Adl Iran' themed phishing"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--714658d3-9e84-57b0-beee-eeffe42e0f4d",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "xnotice domain",
+   "pattern": "[domain-name:value = 'pro.ani-cloud.top']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "xnotice"
+   ],
+   "description": "VT resolutions"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1daefa34-bd1b-5d9d-b954-41faa9f9ea80",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "xnotice domain",
+   "pattern": "[domain-name:value = 'storm-rcwh.online']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "xnotice"
+   ],
+   "description": "C2 (sr0-sr9 subdomains, /X.php)"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--cba670ea-fa59-5236-8bb4-0a9a97d94870",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "xnotice domain",
+   "pattern": "[domain-name:value = 'xsup.xyz']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "xnotice"
+   ],
+   "description": "legacy C2 (api1-api5, /X.php) \u2014 parked"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2388e870-54ec-58e0-b01c-44b1bcb3dbfc",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "CatX ipv4",
+   "pattern": "[ipv4-addr:value = '103.77.224.22']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "CatX"
+   ],
+   "description": "C2 host"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--25f3315d-6dc6-56fd-b4bd-dd546fc99aa4",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "CatX ipv4",
+   "pattern": "[ipv4-addr:value = '193.148.253.128']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "CatX"
+   ],
+   "description": "IP (VT resolutions 2026-11"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d619a260-a487-54e0-b687-889182e7589b",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "CatX ipv4",
+   "pattern": "[ipv4-addr:value = '45.90.237.73']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "CatX"
+   ],
+   "description": "possible CatX backend origin (/catx/Received.php over HTTP)"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--fcf00e92-169f-58ac-a9c1-712c06df2dbc",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka ipv4",
+   "pattern": "[ipv4-addr:value = '156.253.5.175']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ],
+   "description": "origin of rdxapp.cfd"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c7482821-38b4-5c51-a2ae-74d52c9b0813",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora ipv4",
+   "pattern": "[ipv4-addr:value = '159.223.209.173']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "dyn-r6 2026-12-10"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8889b148-636e-5151-af10-cdad94f13817",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora ipv4",
+   "pattern": "[ipv4-addr:value = '194.36.191.196']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "shared cPanel host of dropper domains"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--14e9993a-87fb-5d24-b592-c7031fc4e8d4",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed ipv4",
+   "pattern": "[ipv4-addr:value = '91.107.138.215']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "self-hosted Telegram Bot-API relay used by Metii panel (log.php/file2.php) \u2014 operator infr"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ae371fc4-6097-5228-a82d-fd4dff9f4aaa",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "unattributed ipv4",
+   "pattern": "[ipv4-addr:value = '91.107.253.225']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "secondary HTTP endpoint in Metii panel"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--fd8bc371-85bc-5990-b9d6-918a9445de8f",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "xnotice ipv4",
+   "pattern": "[ipv4-addr:value = '138.124.102.163']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "xnotice"
+   ],
+   "description": "urlscan 2026-12-02) \u2014"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e1636a58-a4c7-5149-8ea4-83b025527277",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = '00926bd83f238cefdbe1493c8963431f48a641f35a869df2c4a9a62c01e38a72']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5c2b1a71-cdf2-53dc-93c3-b3978aedb402",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = '05b9282b1e9e36240827d0f56e793c9e232044a6abcfe26fcbfa448af22958de']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2e345477-a33d-513a-a25e-177055176fa0",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka APK",
+   "pattern": "[file:hashes.'SHA-256' = '06d21f998c66b164bbb438a71913cbcd85da73366d363803c67721de2c6cd6fa']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e4af819a-8ae4-58a2-a3c6-912dc3779e10",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka APK",
+   "pattern": "[file:hashes.'SHA-256' = '0b03d0ac0e5539bed55b6b643fc69c0071329938aa1b9aa1c1e736cd32f5d65d']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--33afa5fe-cddc-5a01-9f42-799c12beba8c",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = '0e71b11e8184ce396a907376f766da62f9eac792ba9a4bfdb96b1eed7de001cf']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7bbaeaf1-ea46-52f0-847c-1c892a63ad61",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka APK",
+   "pattern": "[file:hashes.'SHA-256' = '148bc53b74d19456260afa76c67b64a383cdf089a373f1487448839ac5b47fdb']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--63eb0102-ffc6-5587-9593-9621b0bbc5df",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = '170c73b251ae978e59989f6799b4b2c4b0098fdc5a8230dfabd0b52fa523ef05']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--9bbc8bb5-320a-5ffc-b667-29d3eac67d96",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = '18f548910068b3c575653bfde32fcdb92330ad89103f8193d44628b93d33d773']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--9429f96f-070c-5ce4-a2f1-b19a693fe1df",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = '1e7503dc868c515d428c990635f9909203a5c2aa37ee25af3ef2dfae1643d278']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--954c17a9-025f-5c0e-886a-b570ae49745e",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka APK",
+   "pattern": "[file:hashes.'SHA-256' = '1fc412434e4e2bb6780489458ffa7b0abd8b3a095e54818ac640f1018ff93d3b']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--58d96e16-287a-50b6-a63e-2354fb72eeee",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka APK",
+   "pattern": "[file:hashes.'SHA-256' = '25a51b8f25430c29a24312fad14d832e874eb357896864611f12f366811645a6']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2bf34050-6937-5d1b-9b2d-22478cd6fb2a",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = '3105cc15c318e81a473bde15ef7ed0f45d32b0811e7f262805e0abcc6f925c7c']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ccc8f37f-cbe8-5d9a-9a70-b2bd01d6ecdc",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = '363f72a79b1471dc57b592f6ebf21130210b863eedf908c3729b841fe4ffdb92']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--466108d5-bd47-5e1e-a0c7-a1b20225fead",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka APK",
+   "pattern": "[file:hashes.'SHA-256' = '3f13daa0eb3c8d7cc98aa1abc2f6ad134ba8c3984f37afc533fa88524d412836']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--cc7a7cfe-db69-52d7-82c5-55558a64cc57",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka APK",
+   "pattern": "[file:hashes.'SHA-256' = '403c7fb2d1bad1666cea2b98ea00c225de7e32f02ddc9b15cb3a34a5fa69bb4b']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7d0ae686-eacc-5c08-a419-d480f8a12be4",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = '4132d8a9684381747e34b32d36e38944c3a1706857aa6b8505c74b1321ead521']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--651ed07c-73c4-534f-8947-0d13d29c1688",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = '42ee59250502aee34578427a464878ccf9d40f077c71e68d4320345b1041c890']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b45b59be-a7d2-58e8-acfe-50cf1b1608e0",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka APK",
+   "pattern": "[file:hashes.'SHA-256' = '44774f1ced2b3b374013930929e421640f78f384bd8923a9d156038da586d21f']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--685bcb83-5897-5542-b6be-42c097295bfd",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka APK",
+   "pattern": "[file:hashes.'SHA-256' = '47d798fd71f4a6fd2ff8605aaa1448d04f5a525b4af6365b42697bb96771cd36']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f2bbef6c-3697-5cd7-9335-5ce31bbdafee",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka APK",
+   "pattern": "[file:hashes.'SHA-256' = '505bfb0a5fe1a5168978ed041dbc89e8e4073b9478ddaf20451046a141ba48a7']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--670ec2d5-1c9c-5a71-92c8-a7ac5a3481ff",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = '5499453fbf268eabf50f9cce4849cdbd1da1076415c53f61c539c751a78b95c8']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f372ce9f-115b-5cb1-9eb1-ee9e9266b07a",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "CatX APK",
+   "pattern": "[file:hashes.'SHA-256' = '5d6530c0c90aa6aed0837fd840c8d8d0fab1389c4b4d806aefe701ee62f76abb']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "CatX"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e0bdc210-3ec9-5850-9bef-c6872a9fa5b8",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = '604a49709a9fd9c22c730bcd9e93908bcbf6f68d9a8b11c73ada86b40eb0e031']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1723a655-9b18-5cf6-a99d-e8525a62fbe7",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka APK",
+   "pattern": "[file:hashes.'SHA-256' = '6141d0fc03ff554df17b8b3fdf6037c5a4c693a5fab7fe3c0c762c174e8b96e7']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d8ffadb1-cb09-5609-b7f6-e04ce9989ac8",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = '65c63f4db399843a7e05c68818191a9711c806c2032903bf16ec0ef9720b5b9c']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--45a4070b-6d57-5f7a-869f-9b517c9ccf39",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = '6735b72d0acf237fd855eed51d69c71ddeaf0a74f9e0e8f267f71e63b7e28ad6']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b17f63b5-4d72-56b9-983b-178dff4de45e",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = '6cea93dd51d42c4400f88a5939bf70d82840f2e31e7f1420d49e2e04e9a99d5d']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--78f460c1-4716-5c02-8654-2e8ab7a73924",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = '712618bb08ee905d7f7392b16ddec2eb301403294e1476e18907cc0da1d4ee04']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--694b9a7d-7034-5109-a20e-44b8abea1213",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = '715c409f84e1f3f1dfb05b6f303b24506fe8e10655e8ac4ebca109a9a95a163a']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4b95131c-143a-5b03-822f-4cb025ae5775",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = '74cef719c2233e6cba952fb34e56e7e7271f24334c0a0a8f82dc0062431d5bd8']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--64e71026-2aee-5738-afca-04663d336e74",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = '7688722d70816af81f727889d90908b2d3d16395859ae6078c852c6ffec3e643']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--59c4a394-428b-5509-b692-184e094e7d6f",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = '7955fe21f5c6ed1021f02ec8696c560274e62632feabfdd0d0d92499da25f897']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--801fc09d-982a-5730-9b63-4ec38c322204",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "CatX APK",
+   "pattern": "[file:hashes.'SHA-256' = '81e0eea024688ca7dee6e9d67f040baf4b1d5e79a60284d1161a92d759020581']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "CatX"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b0921564-1065-5ad2-ab3d-9cc8f278884c",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "CatX APK",
+   "pattern": "[file:hashes.'SHA-256' = '8452f2dd6d8145e06fa203bc32a04dc8a4561941af546654b5a7e2a1ac39f4ba']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "CatX"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4135eee5-2429-5999-b954-128977e7f9f9",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = '891544f04b6f47b225640bc4a2f98071c796bd03680e130293601df0483d5b08']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7f985cd2-8be7-5fb9-8ec5-d4952584c754",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = '8ddf6cb8a51a894fdf1d3863d6e5f81e5210966c88c3e2674e72a1804ad0cdc9']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5682d876-1eeb-59f5-a34e-70ac6f190655",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "CatX APK",
+   "pattern": "[file:hashes.'SHA-256' = '96fc091244b28ea06250bf31bf93cf3ddcf91863a54993ac25d3cf5c7736c631']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "CatX"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--723790c6-4e5b-525a-b7d7-8ab6bfeb05f6",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka APK",
+   "pattern": "[file:hashes.'SHA-256' = '996547b5b563e78d4a3a9ac0667172d23cc1af063ed0afb26b1729e448cb0295']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a4202c38-238e-588a-b8f8-a5475799a24b",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = '9ffe44398443b3f6a3a22fcc7b78ed80a670d30dc5eb4d7abeaf851f82986c85']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e2ff0fdb-26c1-585f-8c51-0bc19d20d2f1",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = 'a29358c2bfb6495ccc90950b6fafe036d5861430c22167895c22a7c33327c633']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--abe99eb9-e12d-5ca6-872a-1f575bf808bf",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = 'a8774756284c1b2c8d610e75863cc81c23c48a8e37f3e316f64f1f75b4c242e6']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--606ff854-a9ef-5380-bc00-1895fdc15cdb",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = 'a9fd18b81e9be08c5251f241053ddc5d0f93ee464a9ecde59da05f4ec74cf0b4']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e4e3d8d2-fcda-5b2a-9aff-553781e29545",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = 'ab722d69dac4b28ee8868bcf04c8c801217039aa8d3ad3c8f186514cfcdd1158']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a51df507-e87f-5c40-a94e-c9ad0c9c0a4a",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka APK",
+   "pattern": "[file:hashes.'SHA-256' = 'ad1b3f0ec983f18804ca23473b868d1a7ce9cfe1bfc034b8725c32bc3d12fb7d']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--525e41ff-7ad1-59f3-9193-9862f694adf4",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = 'b29f9f83ca1d8e890d9dbb15c57caf128d4b9877fa0d678adc66aa706861c0d8']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f1e42e13-eb32-5f6c-abcb-4a47bab4d8a3",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = 'b3afdfd8bfc978e50ec393a81ca8222e2de03a9b80115340d938f3775bc85907']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d5f66d0c-1a40-59c2-b01f-ba2ce5c2ab78",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka APK",
+   "pattern": "[file:hashes.'SHA-256' = 'b77b673c0e80b71c2840d8ea32b5392f451b011b9059a6a0c1f863256319bd61']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d0e7ec9d-8046-5d65-a26d-3685f93a42f8",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "CatX APK",
+   "pattern": "[file:hashes.'SHA-256' = 'be35220bfb908403b659241c2c76e3c73ff4d4b3673deae0d79ac95b312f4e2a']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "CatX"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d52b8117-3eaf-525c-80f3-60027e972ca5",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = 'c07203a90a67ff15a15b1088a7c136ddcb724db3d2751f93c93447f36ad8f544']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--861e4524-8079-5cae-8198-e1e94ed1c13d",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "CatX APK",
+   "pattern": "[file:hashes.'SHA-256' = 'c0dcc277e73d74ef564698037d2fe2917383cfe3c2c5044b8fcb22f079f68b45']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "CatX"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b8fa7f67-2467-5432-9586-b4f7084ff464",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = 'c2ac5f0e910f42728469d36af60e9fffe15924af217a28d26b5b50a2c2c77795']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--cc73aaed-fdaf-5d6a-b095-863acb7eec57",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "CatX APK",
+   "pattern": "[file:hashes.'SHA-256' = 'c76e37e7403f9203cd24e3ce258aefd508628e232c8b5053f46ee44cd5345f02']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "CatX"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3a5c65bb-b73c-5c42-8b4b-94ca41fe2e77",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka APK",
+   "pattern": "[file:hashes.'SHA-256' = 'c7ef07abb57c7eeea69a0ac0508bc4510a3645a47890e52bbb4aef6c27637564']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3e88252a-10dd-5af9-8840-a269915c3897",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = 'cad2db7a1b4af336193d314870b37d0541b78ae1fb37d5074badf9dd9dd0362d']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--063fa979-8cda-54ca-b1e4-cf2ff059a1f7",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Lebeka APK",
+   "pattern": "[file:hashes.'SHA-256' = 'ccebcd7d63d285361da4a6793b3fd1fe9ffae00a71955aed537b8107f56264fb']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8b786415-ff75-5dfa-8d54-d4e1da9f0ca1",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = 'cd3bc5b72904f4aaf7b6cf08458b3b33d7f1920adb7dee629f37081904438bf8']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--6c7ddb1e-02b8-51b4-9f84-ca0d8ae2a056",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = 'd6f4febd782601d27f593ed1f222b60c00012a6f9196e7f9aea81031bcae2393']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--303937c3-2c02-5ed2-b181-34aa1acc1454",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = 'd7225fa0f84f713eedda010fa13ad84d2b62ab302d7bb9b160d959d2e49bfbd5']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0778223f-dce5-55db-8da5-582d3ed5cfaa",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = 'd890587b7340776098ca3d6edebbea4a244098a4fb88d0b30b5475fd5ff54ee8']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7f3f2d5d-d301-5d79-9f2b-568043d6b2ff",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "xnotice APK",
+   "pattern": "[file:hashes.'SHA-256' = 'dc54c5587c528d43075e0b3ccbe1ff4cbe87b21b493f3b0d1b3532482a054767']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "xnotice"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--20b311ac-f1a4-5f43-8ea6-e15262aec6b8",
+   "created": "2026-12-13T00:00:00Z",
+   "modified": "2026-12-13T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = 'ff1856615c2eece5c32ffb112b90cb51729717cf14dbd834fdd1f57b51c24c10']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  }
+ ]
+}

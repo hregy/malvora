@@ -1,0 +1,37 @@
+// Velora / Vision Android banker — C2 protocol reconstructed from com.velora.cloud.rpc.* (payload build 2026-11/12)
+// Transport: HTTPS POST, Content-Type: application/protobuf, gzip when body > 1 KiB.
+// Endpoints: /GetSettings (returns Settings), /SendData (Request -> Response), /UploadFile (FtRequest + file), /Gateway (zip of phishing HTML)
+syntax = "proto3";
+package velora;
+
+message PortInfo   { string domain = 1; string port_id = 2; }
+message MetaData   { string msg_id = 1; string bank_code = 2; string path = 3; string package_name = 4; string package_version = 5; string icon_state = 6; map<string,string> custom_fields = 7; }
+message DeviceInfo { string androidId = 1; string androidVersion = 2; string battery = 3; string brand = 4; string model = 5; string screen = 6;
+                     string sim1Carrier = 7; string sim2Carrier = 8; string volumeStatus = 9; Permissions permissions = 10; string sim1Status = 11; string sim2Status = 12;
+                     string sim1DisplayName = 13; string sim2DisplayName = 14; string sim1Number = 15; string sim2Number = 16; }
+message Permissions{ bool battery_optimizations = 1; bool accessibility = 2; bool read_contacts = 3; bool call_phone = 4; bool read_sms = 5; bool send_sms = 6; bool write_contacts = 7; bool gallery = 8; }
+message Firebase   { string token = 1; bool new = 2; string wepod = 3; string banks = 4; }
+message Ping       { string message = 1; }
+message UssdResponse { bool success = 1; string ussd = 2; string response = 3; }
+message SmsResponse  { bool success = 1; string phoneNumber = 2; string message = 3; string response = 4; }
+message SmsBulkResponse { int32 total_numbers = 1; int32 invalid_numbers = 2; int32 duplicates = 3; int32 successfully = 4; int32 failed = 5; string state = 6; string message = 7; bool success = 8; string phoneNumber = 9; string response = 10; string file = 11; string sent_type = 12; }
+message Error      { string requestType = 1; string message = 2; }
+message BankDataModel { string bankName = 1; string address = 2; string balance = 3; string date = 4; string accountNumber = 5; }
+message NewBandData { repeated BankDataModel data = 1; }
+message NewSms     { string senderPhoneNumber = 1; string messageBody = 2; int32 simSlotIndex = 3; string senderName = 4; }
+message LastSms    { string senderPhoneNumber = 1; string messageBody = 2; string sender = 3; string senderName = 4; }
+message NewNotif   { string title = 1; string text = 2; string pack = 3; }
+message StatusChange { string name = 1; string status = 2; }
+message IconStatusChange { string name = 1; string status = 2; }
+message SilentModeStatusChange { string name = 1; string status = 2; }
+message HideAllStatusChange { string name = 1; string status = 2; }
+message MapBalances { string data = 1; string wepod = 2; string saderat = 3; }
+message Action     { string action = 1; string message = 2; string file = 3; repeated string batch_files = 4; }
+message RequestData { oneof data { Firebase firebase = 1; Ping ping = 2; UssdResponse ussd_response = 3; SmsResponse sms_response = 4; SmsBulkResponse sms_bulk_response = 5;
+                     Error error = 6; NewBandData new_bank_data = 7; NewSms new_sms = 8; LastSms last_sms = 9; NewNotif new_notif = 10; StatusChange status_change = 11;
+                     IconStatusChange icon_status_change = 12; SilentModeStatusChange silent_mode_status_change = 13; HideAllStatusChange hide_all_status_change = 14;
+                     MapBalances map_balances = 16; Permissions permissions = 17; Action action = 18; } }
+message Request    { RequestData request_data = 1; PortInfo port_info = 2; DeviceInfo device_info = 3; MetaData meta_data = 4; bytes signature = 5; string nonce = 6; } // signature = HMAC-SHA256(key = port_id)
+message Response   { bool success = 1; bytes data = 2; }
+message FtRequest  { PortInfo port_info = 1; MetaData meta_data = 2; bytes signature = 3; string nonce = 4; string androidId = 5; }
+message Settings   { string domain = 1; bool auto_target = 2; string auto_text = 3; bool offmode = 4; string offmode_pattern = 5; string offmode_phone = 6; repeated string automations = 7; string jwt = 8; int32 auto_start_initial_delay = 9; }

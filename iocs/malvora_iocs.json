@@ -1,0 +1,1969 @@
+{
+ "generated": "2026-12-13",
+ "license": "CC-BY-4.0",
+ "indicators": [
+  {
+   "indicator": "app.gallerycatx.site",
+   "type": "domain",
+   "family": "CatX",
+   "role": "contacted/configured by",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "app.lokhtkon.site",
+   "type": "domain",
+   "family": "CatX",
+   "role": "contacted/configured by",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "app.opencatx.click",
+   "type": "domain",
+   "family": "CatX",
+   "role": "contacted/configured by",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "app.peykar.site",
+   "type": "domain",
+   "family": "CatX",
+   "role": "contacted/configured by",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "cdn-9f3a.peykar.site",
+   "type": "domain",
+   "family": "CatX",
+   "role": "CatX C2 alt subdomain (build JSYD7FF , c76e37e7403f",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "dvteam.xyz",
+   "type": "domain",
+   "family": "CatX",
+   "role": "C2 / lure host contacted or configured by sample",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "edge-7c4a.peykar.site",
+   "type": "domain",
+   "family": "CatX",
+   "role": "CatX C2 alt subdomain (same build)",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "gallery.alderx.site",
+   "type": "domain",
+   "family": "CatX",
+   "role": "C2 (fallback) + portal",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "gallerycatx.site",
+   "type": "domain",
+   "family": "CatX",
+   "role": "CatX apex contacted directly (build , 8452f2dd6d81",
+   "first_seen": "",
+   "last_check": "",
+   "reported": "yes"
+  },
+  {
+   "indicator": "lace-honor-tablets-engage.trycloudflare.com",
+   "type": "domain",
+   "family": "CatX",
+   "role": "contacted/configured by",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "lokhtkon.site",
+   "type": "domain",
+   "family": "CatX",
+   "role": "C2 (primary)",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "peykar.site",
+   "type": "domain",
+   "family": "CatX",
+   "role": "C2 / lure host contacted or configured by sample",
+   "first_seen": "",
+   "last_check": "",
+   "reported": "yes"
+  },
+  {
+   "indicator": "sv2.lokhtkon.site",
+   "type": "domain",
+   "family": "CatX",
+   "role": "C2 / lure host contacted or configured by sample",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "web.lokhtkon.site",
+   "type": "domain",
+   "family": "CatX",
+   "role": "C2 / lure host contacted or configured by sample",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "amirfishwork-sys.github.io",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "contacted/configured by",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "amirfishwork-sys.github.io",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "GitHub Pages of repo amirfishwork-sys/w — dm.txt holds base64 of current C2 (aHR0cHM6Ly9yZ",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "arv21iakesr9eb.sbs",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "contacted/configured by Card",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "brwexi.org",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "link.txt = brwexi.org/app.html",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "desktop.spacehomes.site",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "contacted/configured by",
+   "first_seen": "",
+   "last_check": "up",
+   "reported": "yes"
+  },
+  {
+   "indicator": "edb7gqln9u.food",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "contacted/configured by",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "fmqxzrsjseg.site",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "C2 (com matinlurd.com)(action=install/ReciveSMS)(sahame-man.apk, mcls-gov.apk",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "hami.my",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "contacted/configured by",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "imemad.space",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "contacted/configured by",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "le.dhjt5jpf4danl2ipbx.sbs",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "C2",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "mamadrat.shop",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "contacted/configured by sex app",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "okitkeeblaeli.shop",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "C2 — hardcoded https://okitkeeblaeli.shop/wqP8UXcyg/Received.php in (0b03d0ac…; reported t",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "olpedrvvdvffw.site",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "C2 (action=install/ReciveSMS)(sahame-man.apk, mcls-gov.apk",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "rdxapp.cfd",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "current C2 published via dead-drop; A 156.253.5.175 (AFRINIC block leased via Cloud Innova",
+   "first_seen": "",
+   "last_check": "up",
+   "reported": "yes"
+  },
+  {
+   "indicator": "seerceswq.online",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "contacted/configured by",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "s.shokolati.pro",
+   "type": "domain",
+   "family": "MadRAT",
+   "role": "C2 / lure host contacted or configured by sample",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "shokolati.pro",
+   "type": "domain",
+   "family": "MadRAT",
+   "role": "C2 template in argoz-rat.apk",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "baxspiderremote.24-7.ro",
+   "type": "domain",
+   "family": "Spider",
+   "role": "C2 panel: /data/6942175542/rat/cU305eW7/remote-panel/Received.php (28 POSTs in 4 min) + li",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "psyhozvpn.24-7.ro",
+   "type": "domain",
+   "family": "Spider",
+   "role": "co-hosted FreeDNS subdomain with baxspiderremote on 156.241.0.21 — unverified",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "remoteservice.shop",
+   "type": "domain",
+   "family": "Spider",
+   "role": "contacted/configured by",
+   "first_seen": "",
+   "last_check": "up",
+   "reported": "yes"
+  },
+  {
+   "indicator": "api.bemeabolytr.click",
+   "type": "domain",
+   "family": "Velora",
+   "role": "contacted/configured by (d1/d2.dat",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "api.clickhoused.click",
+   "type": "domain",
+   "family": "Velora",
+   "role": "contacted/configured by (d1/d2.dat",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "api.elsedmathers.click",
+   "type": "domain",
+   "family": "Velora",
+   "role": "contacted/configured by (d1/d2.dat",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "api.enchancedbased.cfd",
+   "type": "domain",
+   "family": "Velora",
+   "role": "contacted/configured by (d1/d2.dat",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "api.jaliliwebsites.click",
+   "type": "domain",
+   "family": "Velora",
+   "role": "C2 (VPN path)",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "api.kynvera.cfd",
+   "type": "domain",
+   "family": "Velora",
+   "role": "contacted/configured by (d1/d2.dat",
+   "first_seen": "",
+   "last_check": "up",
+   "reported": "yes"
+  },
+  {
+   "indicator": "api.nothingelses.click",
+   "type": "domain",
+   "family": "Velora",
+   "role": "C2",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "api.sjjsjosisy33.cfd",
+   "type": "domain",
+   "family": "Velora",
+   "role": "contacted/configured by (d1/d2.dat",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "api.solidnet95.cfd",
+   "type": "domain",
+   "family": "Velora",
+   "role": "contacted/configured by (d1/d2.dat",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "api.spendingufg.cfd",
+   "type": "domain",
+   "family": "Velora",
+   "role": "contacted/configured by (d1/d2.dat",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "api.swiftport22.cfd",
+   "type": "domain",
+   "family": "Velora",
+   "role": "contacted/configured by (d1/d2.dat",
+   "first_seen": "",
+   "last_check": "",
+   "reported": "yes"
+  },
+  {
+   "indicator": "c978e75f1.jgu4kyc5yv.sbs",
+   "type": "domain",
+   "family": "Velora",
+   "role": "contacted/configured by PDF",
+   "first_seen": "",
+   "last_check": "",
+   "reported": "yes"
+  },
+  {
+   "indicator": "c978e75f17.ravenlabsx.sbs",
+   "type": "domain",
+   "family": "Velora",
+   "role": "C2 vpn_domain of build com.nextwave.platform",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "carddavat.top",
+   "type": "domain",
+   "family": "Velora",
+   "role": "rade-*, aroosicard-*",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "coreagent.vx1rk2cwm4qw.sbs",
+   "type": "domain",
+   "family": "Velora",
+   "role": "contacted/configured by (d1/d2.dat",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "davatnamee.online",
+   "type": "domain",
+   "family": "Velora",
+   "role": "dropper (open directory)",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "davatnameh.top",
+   "type": "domain",
+   "family": "Velora",
+   "role": "dropper (open directory)",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "davatnameh.xyz",
+   "type": "domain",
+   "family": "Velora",
+   "role": "dropper (open directory)",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "davatnames.click.vammeli.site",
+   "type": "domain",
+   "family": "Velora",
+   "role": "dropper (same page title",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "davatnames.shop",
+   "type": "domain",
+   "family": "Velora",
+   "role": "dropper / lure",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "e-d-l-ir.online",
+   "type": "domain",
+   "family": "Velora",
+   "role": "C2 / lure host contacted or configured by sample",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "e.estlmsana.space",
+   "type": "domain",
+   "family": "Velora",
+   "role": "dyn-r6 2026-12-10",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "e4dlir.site",
+   "type": "domain",
+   "family": "Velora",
+   "role": "e4dl-ir",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "enfoa.work",
+   "type": "domain",
+   "family": "Velora",
+   "role": "dyn-r6 2026-12-10",
+   "first_seen": "",
+   "last_check": "up",
+   "reported": "yes"
+  },
+  {
+   "indicator": "esivm.sbs",
+   "type": "domain",
+   "family": "Velora",
+   "role": "co-hosted with zmcup.sbs (urlscan) — likely sibling webview lure; unverified",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "i.ytimg.com",
+   "type": "domain",
+   "family": "Velora",
+   "role": "contacted/configured by",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "khidori.site",
+   "type": "domain",
+   "family": "Velora",
+   "role": "dyn-r6 2026-12-10",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "lpa.ds.gsma.com",
+   "type": "domain",
+   "family": "Velora",
+   "role": "contacted/configured by",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "namedavat.carddavat.top",
+   "type": "domain",
+   "family": "Velora",
+   "role": "dropper",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "namedavat.sbs",
+   "type": "domain",
+   "family": "Velora",
+   "role": "dropper (open directory)",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "ncysg.sbs",
+   "type": "domain",
+   "family": "Velora",
+   "role": "co-hosted with zmcup.sbs — unverified",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "pro-net.online",
+   "type": "domain",
+   "family": "Velora",
+   "role": "phishing WebView",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "visual-green-iqfybuo5.edgeone.dev",
+   "type": "domain",
+   "family": "Velora",
+   "role": "distribution page (APK-to-HTML wrapper",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "w5mfsuy74pa22153.dk0vx6zbx9jy.sbs",
+   "type": "domain",
+   "family": "Velora",
+   "role": "C2 (random-label subdomain, same scheme as c978e75f17.tc-spin.site); build 823207bc4359",
+   "first_seen": "",
+   "last_check": "up",
+   "reported": "yes"
+  },
+  {
+   "indicator": "w5mfsuy74pa22153.jakm6blvoqi1.sbs",
+   "type": "domain",
+   "family": "Velora",
+   "role": "C2 base_domain of build com.nextwave.platform",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "w5mfsuy74pa22153.v4lahyms7xdr.sbs",
+   "type": "domain",
+   "family": "Velora",
+   "role": "contacted/configured by (d1/d2.dat",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "zerpm.com",
+   "type": "domain",
+   "family": "Velora",
+   "role": "webview lure (…/app.php, same path pattern as zmcup.sbs) of",
+   "first_seen": "",
+   "last_check": "",
+   "reported": "yes"
+  },
+  {
+   "indicator": "zmcup.sbs",
+   "type": "domain",
+   "family": "Velora",
+   "role": "webview lure (…/app.php) of (port_id see dyn_runs",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "3117460654.cloudylink.com",
+   "type": "domain",
+   "family": "Zirex",
+   "role": "operator's DirectAdmin panel (cloudylink hosting) seen in exfil chat",
+   "first_seen": "",
+   "last_check": "up",
+   "reported": "yes"
+  },
+  {
+   "indicator": "dudjl.freehost.io",
+   "type": "domain",
+   "family": "Zirex",
+   "role": "phishing: /Iran_khoodro/index.html (Iran Khodro lure) — freehost.io",
+   "first_seen": "",
+   "last_check": "up",
+   "reported": "yes"
+  },
+  {
+   "indicator": "er.rdomers.buzz",
+   "type": "domain",
+   "family": "Zirex",
+   "role": "C2 — 40 TLS attempts in 4 min from Dolat_Yar.apk; apex rdomers.buzz",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "kooro.skin",
+   "type": "domain",
+   "family": "Zirex",
+   "role": "phishing host from exfil chat screenshot: /Seepah/index.html (fake Bank Sepah login), /Mih",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "sie.freehost.io",
+   "type": "domain",
+   "family": "Zirex",
+   "role": "phishing: banke_keshavarzi/pay (fake Bank Keshavarzi payment) — DirectAdmin file manager l",
+   "first_seen": "",
+   "last_check": "up",
+   "reported": "yes"
+  },
+  {
+   "indicator": "telmebot.xyz",
+   "type": "domain",
+   "family": "devixor",
+   "role": "HTTP C2 (clo9/telgram/*.php)",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "jojekoskesh.space",
+   "type": "domain",
+   "family": "funytun",
+   "role": "C2 of unpacked payload 09369ba637d2 (dropped by ; sibling maliati.apk ac3e62298a00) — clie",
+   "first_seen": "",
+   "last_check": "up",
+   "reported": "yes"
+  },
+  {
+   "indicator": "powerofsky.site",
+   "type": "domain",
+   "family": "funytun",
+   "role": "C2 (pinned TLS); reached via app-side Cloudflare edge-IP scanner (shared_prefs/cf_endpoint",
+   "first_seen": "",
+   "last_check": "",
+   "reported": "yes"
+  },
+  {
+   "indicator": "bopalo.top",
+   "type": "domain",
+   "family": "sms-lure",
+   "role": "185.112.35.194",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "montaga.top",
+   "type": "domain",
+   "family": "sms-lure",
+   "role": "185.112.35.194",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "nshaprak-ir.tk",
+   "type": "domain",
+   "family": "sms-lure",
+   "role": "C2 (license.txt)",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "rolap.top",
+   "type": "domain",
+   "family": "sms-lure",
+   "role": "185.112.35.194",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "shahparak-ir.ml",
+   "type": "domain",
+   "family": "sms-lure",
+   "role": "config host (url.txt/code.txt)",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "shapalak.tk",
+   "type": "domain",
+   "family": "sms-lure",
+   "role": "C2 (domain.txt/license.txt/recive.php)",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "sodama.top",
+   "type": "domain",
+   "family": "sms-lure",
+   "role": "185.112.35.194",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "zokana.top",
+   "type": "domain",
+   "family": "sms-lure",
+   "role": "C2 / lure host contacted or configured by sample",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "api.hivepanel.site",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "remote-config/monetisation panel POST /enc/SuperGram/Config.php over plain HTTP (org.telgr",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "api.telegram.org",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "contacted/configured by",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "apksam.com",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "contacted/configured by InstaPro ♚",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "asanbar.site",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "lure   — meanshiti.lat template",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "asnkari.xyz",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "asnkari-cpanel-installer: download.php serves RAT APK + admin panel",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "b.i.instagram.com",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "contacted/configured by InstaPro ♚",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "bmqe.click",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "form collecting national ID/phone/name; URL padded with ZWNJ (msg 1466/1467)",
+   "first_seen": "",
+   "last_check": "",
+   "reported": "yes"
+  },
+  {
+   "indicator": "c978e75f17.tc-spin.site",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "contacted/configured by ChatGPT",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "divar.lol",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "fake Divar 'download new version' page seen in bot report #23 screenshot (…/FFge4/); regis",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "egix.click",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "domain chosen in gateway purchase invoice CHG-20261209-551CE (ch2 #116) — pre-registration",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "etebarami.net",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "'sendo' SMS-gateway cPanel (etebarami-sms-gateway v0.5-0.7) — bulk SMS lure sending for ph",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "gombol.sbs",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "web shop (?p=wallet, USDT TRC20 deposits to TKeJiZw1rYyg9QRPdvKpLb3gyA2DQYDLcF, 123 member",
+   "first_seen": "",
+   "last_check": "up",
+   "reported": "yes"
+  },
+  {
+   "indicator": "googfilmazappfordownfilmmedis.xyz",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "contacted/configured by",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "hamrah-tejarat.ml",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "contacted/configured by",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "hibody.sbs",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "contacted by EmpireBestTv 48113717ed36 (React Native); relation to iradl.ca unverified",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "iradl.ca",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "phishing landing (SMS 'check your Telegram' to all contacts → session takeover, email boun",
+   "first_seen": "",
+   "last_check": "up",
+   "reported": "yes"
+  },
+  {
+   "indicator": "jojeanari.online",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "contacted/configured by",
+   "first_seen": "",
+   "last_check": "up",
+   "reported": "yes"
+  },
+  {
+   "indicator": "mamad0098.s2026h.space",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "C2: /botup/index.php?device_id= + /botup/uploader.php (SMS/contacts upload); panel usernam",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "p-audates-delivery.24-7.ro",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "co-hosted with baxspiderremote (delivery-themed) — unverified",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "saomese.sbs",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "meta-refresh target of .xht/.htm (report #1093, msgs 422/1204",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "the6.cfd",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "contacted/configured by",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "topserver2.fun",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "C2 of fake-Divar SMS stealer 26f883dc5164 (see dyn requests)",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "topv1.sbs",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "mail.topv1.sbs (VT",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "trhfc.shop",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "domain chosen in a gateway purchase invoice posted in ch2 (CHG-20261208-76C49, 16$ TRX to ",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "watsbplus.com",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "contacted/configured by InstaPro ♚",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "yadegary.top",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "https://yadegary.top/r/card.apk pushed by SMS from <phone-redacted> on 2026-12-09 (msg 146",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "z-p42.graph.instagram.com",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "contacted/configured by InstaPro ♚",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "alokosnnt.xyz",
+   "type": "domain",
+   "family": "xnotice",
+   "role": "C2 (stage-2, dead-drop target)",
+   "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "api.cloudflare.com",
+   "type": "domain",
+   "family": "xnotice",
+   "role": "core.txt",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "bot.eshoptell.com",
+   "type": "domain",
+   "family": "xnotice",
+   "role": "VT resolutions",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "e3dlir.online",
+   "type": "domain",
+   "family": "xnotice",
+   "role": "candidate: 'Adl Iran' themed phishing",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "edl1ir.online",
+   "type": "domain",
+   "family": "xnotice",
+   "role": "candidate: 'Adl Iran' themed phishing (sign.php)",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "eiiedl01.online",
+   "type": "domain",
+   "family": "xnotice",
+   "role": "candidate: 'Adl Iran' themed phishing",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "pro.ani-cloud.top",
+   "type": "domain",
+   "family": "xnotice",
+   "role": "VT resolutions",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "storm-rcwh.online",
+   "type": "domain",
+   "family": "xnotice",
+   "role": "C2 (sr0-sr9 subdomains, /X.php)",
+   "first_seen": "",
+   "last_check": "",
+   "reported": "yes"
+  },
+  {
+   "indicator": "xsup.xyz",
+   "type": "domain",
+   "family": "xnotice",
+   "role": "legacy C2 (api1-api5, /X.php) — parked",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "miki-8f9a6",
+   "type": "firebase-project",
+   "family": "CatX",
+   "role": "Firebase C2",
+   "first_seen": "",
+   "last_check": "",
+   "reported": "yes"
+  },
+  {
+   "indicator": "my-alderx-project",
+   "type": "firebase-project",
+   "family": "CatX",
+   "role": "push channel (FCM)",
+   "first_seen": "",
+   "last_check": "",
+   "reported": "yes"
+  },
+  {
+   "indicator": "fir-f9c5f",
+   "type": "firebase-project",
+   "family": "Lebeka",
+   "role": "push channel (FCM)",
+   "first_seen": "",
+   "last_check": "",
+   "reported": "yes"
+  },
+  {
+   "indicator": "matinlurd",
+   "type": "firebase-project",
+   "family": "Lebeka",
+   "role": "Firebase C2/FCM(admin SDK",
+   "first_seen": "",
+   "last_check": "",
+   "reported": "yes"
+  },
+  {
+   "indicator": "fyyilk-8b522",
+   "type": "firebase-project",
+   "family": "MadRAT",
+   "role": "Firebase C2 (film-live APK",
+   "first_seen": "",
+   "last_check": "",
+   "reported": "yes"
+  },
+  {
+   "indicator": "mad-sal-d275e",
+   "type": "firebase-project",
+   "family": "MadRAT",
+   "role": "FCM C2 of Madrat ; app 1:893944704740:android:1ae82a38c163d1699786f1",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "madproject-ea758",
+   "type": "firebase-project",
+   "family": "MadRAT",
+   "role": "Firebase project of argoz-rat (com.Mad.api) — FCM/installations",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "mrherodot-cd996",
+   "type": "firebase-project",
+   "family": "MadRAT",
+   "role": "FCM project in madremote.zip b4a source (1:303587668316:android:7d966076c77df0c63f9199)",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "284874448559",
+   "type": "firebase-project",
+   "family": "Spider",
+   "role": "FCM project of Spider builds; app id 1:284874448559:android:f85773c81e8f5546bbbe5a; FCM to",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "spider-2efce",
+   "type": "firebase-project",
+   "family": "Spider",
+   "role": "FCM project of spiderlegend.app (1:835792491961:android:548bddf4f63a5cb8231268)",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "buckridge-c2b8d",
+   "type": "firebase-project",
+   "family": "Velora",
+   "role": "Firebase project (app 1:700825977304:android:fa3e915bfb7e8a2ec4b2ad) + Crashlytics",
+   "first_seen": "",
+   "last_check": "",
+   "reported": "yes"
+  },
+  {
+   "indicator": "velora-7f23e",
+   "type": "firebase-project",
+   "family": "Velora",
+   "role": "push channel (FCM)",
+   "first_seen": "",
+   "last_check": "",
+   "reported": "yes"
+  },
+  {
+   "indicator": "vnisi-feec9",
+   "type": "firebase-project",
+   "family": "Velora",
+   "role": "push channel (FCM) of build com.nextwave.platform",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "996486729181",
+   "type": "firebase-project",
+   "family": "devixor",
+   "role": "FIS/FCM; app id 1:996486729181:android:886d7f356c142fdec43a34; project devtols; ALIVE 200 ",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "168087851139",
+   "type": "firebase-project",
+   "family": "funytun",
+   "role": "FIS/FCM; app id 1:168087851139:android:f00d5e4959f04d03098bb6; project fucker-eea7a; ALIVE",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "fucker-eea7a",
+   "type": "firebase-project",
+   "family": "funytun",
+   "role": "FCM project of payload 09369ba637d2 (dropped by ; sibling maliati.apk ac3e62298a00 ); app ",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "lizardtm-31cdf",
+   "type": "firebase-project",
+   "family": "unattributed",
+   "role": "Firebase of com.marmolak",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "metii-v3",
+   "type": "firebase-project",
+   "family": "unattributed",
+   "role": "FCM C2 (SendFirebase topic=<androidid>); service-account key leaked in kit; app 1:17051952",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "secendapp-39638",
+   "type": "firebase-project",
+   "family": "unattributed",
+   "role": "Firebase of com.temptation.lydia",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "netixv2-1d45a",
+   "type": "firebase-project",
+   "family": "xnotice",
+   "role": "storage bucket in silkroad.apk resources (static.json)",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "v5-remote-release",
+   "type": "firebase-project",
+   "family": "xnotice",
+   "role": "Firebase of (Mykat_eblagh kit",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "xproject-9cb86",
+   "type": "firebase-project",
+   "family": "xnotice",
+   "role": "push channel (FCM)",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "103.77.224.22",
+   "type": "ipv4",
+   "family": "CatX",
+   "role": "C2 host",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "193.148.253.128",
+   "type": "ipv4",
+   "family": "CatX",
+   "role": "IP (VT resolutions 2026-11",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "45.90.237.73",
+   "type": "ipv4",
+   "family": "CatX",
+   "role": "possible CatX backend origin (/catx/Received.php over HTTP)",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "156.253.5.175",
+   "type": "ipv4",
+   "family": "Lebeka",
+   "role": "origin of rdxapp.cfd",
+   "first_seen": "",
+   "last_check": "up",
+   "reported": "yes"
+  },
+  {
+   "indicator": "159.223.209.173",
+   "type": "ipv4",
+   "family": "Velora",
+   "role": "dyn-r6 2026-12-10",
+   "first_seen": "",
+   "last_check": "up",
+   "reported": "yes"
+  },
+  {
+   "indicator": "194.36.191.196",
+   "type": "ipv4",
+   "family": "Velora",
+   "role": "shared cPanel host of dropper domains",
+   "first_seen": "",
+   "last_check": "up",
+   "reported": "yes"
+  },
+  {
+   "indicator": "91.107.138.215:9987",
+   "type": "ipv4",
+   "family": "unattributed",
+   "role": "self-hosted Telegram Bot-API relay used by Metii panel (log.php/file2.php) — operator infr",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "91.107.253.225:8080",
+   "type": "ipv4",
+   "family": "unattributed",
+   "role": "secondary HTTP endpoint in Metii panel",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "138.124.102.163",
+   "type": "ipv4",
+   "family": "xnotice",
+   "role": "urlscan 2026-12-02) —",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "tg-bot:6857468068",
+   "type": "telegram-bot-id",
+   "family": "Lebeka",
+   "role": "bot token in chalim.php (asres kit); sudo chat -1002042072193",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "tg-bot:6561558026",
+   "type": "telegram-bot-id",
+   "family": "unattributed",
+   "role": "exfil bot of kit Khalaf (payment/info.php), channel @hack666m",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "tg-bot:7153492418",
+   "type": "telegram-bot-id",
+   "family": "unattributed",
+   "role": "exfil bot (info.php), via httpdebugger.com proxy",
+   "first_seen": "",
+   "last_check": "",
+   "reported": ""
+  }
+ ],
+ "samples": [
+  {
+   "sha256": "00926bd83f238cefdbe1493c8963431f48a641f35a869df2c4a9a62c01e38a72",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "کارت پستال ❤️"
+  },
+  {
+   "sha256": "05b9282b1e9e36240827d0f56e793c9e232044a6abcfe26fcbfa448af22958de",
+   "family": "Velora",
+   "package": "com.velora.cloud",
+   "label": "دعوتنامه دیجیتال"
+  },
+  {
+   "sha256": "06d21f998c66b164bbb438a71913cbcd85da73366d363803c67721de2c6cd6fa",
+   "family": "Lebeka",
+   "package": "com.android.trust.provider",
+   "label": "کارت دعوت دیجیتال"
+  },
+  {
+   "sha256": "0b03d0ac0e5539bed55b6b643fc69c0071329938aa1b9aa1c1e736cd32f5d65d",
+   "family": "Lebeka",
+   "package": "com.elgfus.app",
+   "label": "عکس آنلاین"
+  },
+  {
+   "sha256": "0e71b11e8184ce396a907376f766da62f9eac792ba9a4bfdb96b1eed7de001cf",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "کارت عروسی💌"
+  },
+  {
+   "sha256": "148bc53b74d19456260afa76c67b64a383cdf089a373f1487448839ac5b47fdb",
+   "family": "Lebeka",
+   "package": "com.fyilk.mrgit",
+   "label": "سهام عدالت"
+  },
+  {
+   "sha256": "170c73b251ae978e59989f6799b4b2c4b0098fdc5a8230dfabd0b52fa523ef05",
+   "family": "Velora",
+   "package": "com.nextwave.platform",
+   "label": "Rashin nudes"
+  },
+  {
+   "sha256": "18f548910068b3c575653bfde32fcdb92330ad89103f8193d44628b93d33d773",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "مشاهده پرینت"
+  },
+  {
+   "sha256": "1e7503dc868c515d428c990635f9909203a5c2aa37ee25af3ef2dfae1643d278",
+   "family": "Velora",
+   "package": "com.nextwave.platform",
+   "label": "بخشنامه"
+  },
+  {
+   "sha256": "1fc412434e4e2bb6780489458ffa7b0abd8b3a095e54818ac640f1018ff93d3b",
+   "family": "Lebeka",
+   "package": "matinlurd.com",
+   "label": "معیشتی خانوار"
+  },
+  {
+   "sha256": "25a51b8f25430c29a24312fad14d832e874eb357896864611f12f366811645a6",
+   "family": "Lebeka",
+   "package": "matinlurd.com",
+   "label": "تست"
+  },
+  {
+   "sha256": "3105cc15c318e81a473bde15ef7ed0f45d32b0811e7f262805e0abcc6f925c7c",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "کارت پستال💚"
+  },
+  {
+   "sha256": "363f72a79b1471dc57b592f6ebf21130210b863eedf908c3729b841fe4ffdb92",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "X Girl"
+  },
+  {
+   "sha256": "3f13daa0eb3c8d7cc98aa1abc2f6ad134ba8c3984f37afc533fa88524d412836",
+   "family": "Lebeka",
+   "package": "saeedRat.ir",
+   "label": "کمک معیشتی"
+  },
+  {
+   "sha256": "403c7fb2d1bad1666cea2b98ea00c225de7e32f02ddc9b15cb3a34a5fa69bb4b",
+   "family": "Lebeka",
+   "package": "com.elgfus.app",
+   "label": "فیلم 💋سکسی"
+  },
+  {
+   "sha256": "4132d8a9684381747e34b32d36e38944c3a1706857aa6b8505c74b1321ead521",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "دعوت شدگان عروسی"
+  },
+  {
+   "sha256": "42ee59250502aee34578427a464878ccf9d40f077c71e68d4320345b1041c890",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "کارت دعوت آنلاین ❤"
+  },
+  {
+   "sha256": "44774f1ced2b3b374013930929e421640f78f384bd8923a9d156038da586d21f",
+   "family": "Lebeka",
+   "package": "matinlurd.com",
+   "label": "معیشتی خانوار"
+  },
+  {
+   "sha256": "47d798fd71f4a6fd2ff8605aaa1448d04f5a525b4af6365b42697bb96771cd36",
+   "family": "Lebeka",
+   "package": "com.redox.xyz",
+   "label": "کارت دعوت"
+  },
+  {
+   "sha256": "505bfb0a5fe1a5168978ed041dbc89e8e4073b9478ddaf20451046a141ba48a7",
+   "family": "Lebeka",
+   "package": "ytonrt.com",
+   "label": "کمک معیشتی "
+  },
+  {
+   "sha256": "5499453fbf268eabf50f9cce4849cdbd1da1076415c53f61c539c751a78b95c8",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "کارت دعوت دیجیتال"
+  },
+  {
+   "sha256": "5d6530c0c90aa6aed0837fd840c8d8d0fab1389c4b4d806aefe701ee62f76abb",
+   "family": "CatX",
+   "package": "com.itl8m1nnhx",
+   "label": "مدارک گم‌شده"
+  },
+  {
+   "sha256": "604a49709a9fd9c22c730bcd9e93908bcbf6f68d9a8b11c73ada86b40eb0e031",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "عدالتـ همراه"
+  },
+  {
+   "sha256": "6141d0fc03ff554df17b8b3fdf6037c5a4c693a5fab7fe3c0c762c174e8b96e7",
+   "family": "Lebeka",
+   "package": "com.elgfus.app",
+   "label": "عکس یادگاری"
+  },
+  {
+   "sha256": "65c63f4db399843a7e05c68818191a9711c806c2032903bf16ec0ef9720b5b9c",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "🌹دعوت نامه دیجیتالی 💌"
+  },
+  {
+   "sha256": "6735b72d0acf237fd855eed51d69c71ddeaf0a74f9e0e8f267f71e63b7e28ad6",
+   "family": "Velora",
+   "package": "com.velora.cloud",
+   "label": "البوم خودمونی"
+  },
+  {
+   "sha256": "6cea93dd51d42c4400f88a5939bf70d82840f2e31e7f1420d49e2e04e9a99d5d",
+   "family": "Velora",
+   "package": "com.velora.cloud",
+   "label": "کارت پستال دیجیتال"
+  },
+  {
+   "sha256": "712618bb08ee905d7f7392b16ddec2eb301403294e1476e18907cc0da1d4ee04",
+   "family": "Velora",
+   "package": "com.velora.cloud",
+   "label": "کارت دعوت دیجیتال 1"
+  },
+  {
+   "sha256": "715c409f84e1f3f1dfb05b6f303b24506fe8e10655e8ac4ebca109a9a95a163a",
+   "family": "Velora",
+   "package": "com.nextwave.platform",
+   "label": "PDF"
+  },
+  {
+   "sha256": "74cef719c2233e6cba952fb34e56e7e7271f24334c0a0a8f82dc0062431d5bd8",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "آلبومة خاطرات"
+  },
+  {
+   "sha256": "7688722d70816af81f727889d90908b2d3d16395859ae6078c852c6ffec3e643",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "کارت دعوت"
+  },
+  {
+   "sha256": "7955fe21f5c6ed1021f02ec8696c560274e62632feabfdd0d0d92499da25f897",
+   "family": "Velora",
+   "package": "com.velora.cloud",
+   "label": "کارت پستال دیجیتال"
+  },
+  {
+   "sha256": "81e0eea024688ca7dee6e9d67f040baf4b1d5e79a60284d1161a92d759020581",
+   "family": "CatX",
+   "package": "com.itl8m1nnhx",
+   "label": "کیس یابی"
+  },
+  {
+   "sha256": "8452f2dd6d8145e06fa203bc32a04dc8a4561941af546654b5a7e2a1ac39f4ba",
+   "family": "CatX",
+   "package": "com.itl8m1nnhx",
+   "label": "مدارک گم‌شده"
+  },
+  {
+   "sha256": "891544f04b6f47b225640bc4a2f98071c796bd03680e130293601df0483d5b08",
+   "family": "Velora",
+   "package": "io.obsidianx",
+   "label": "دعو‌ت نامه‌"
+  },
+  {
+   "sha256": "8ddf6cb8a51a894fdf1d3863d6e5f81e5210966c88c3e2674e72a1804ad0cdc9",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "کارت دعوت"
+  },
+  {
+   "sha256": "96fc091244b28ea06250bf31bf93cf3ddcf91863a54993ac25d3cf5c7736c631",
+   "family": "CatX",
+   "package": "com.dwzysfylo9",
+   "label": "مهدا"
+  },
+  {
+   "sha256": "996547b5b563e78d4a3a9ac0667172d23cc1af063ed0afb26b1729e448cb0295",
+   "family": "Lebeka",
+   "package": "fox.com",
+   "label": "sex app"
+  },
+  {
+   "sha256": "9ffe44398443b3f6a3a22fcc7b78ed80a670d30dc5eb4d7abeaf851f82986c85",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "عدالتـ همراه"
+  },
+  {
+   "sha256": "a29358c2bfb6495ccc90950b6fafe036d5861430c22167895c22a7c33327c633",
+   "family": "Velora",
+   "package": "io.zenflow.core",
+   "label": "عکس یادگاری"
+  },
+  {
+   "sha256": "a8774756284c1b2c8d610e75863cc81c23c48a8e37f3e316f64f1f75b4c242e6",
+   "family": "Velora",
+   "package": "com.android.novaris.app",
+   "label": "مهمانان عروسی"
+  },
+  {
+   "sha256": "a9fd18b81e9be08c5251f241053ddc5d0f93ee464a9ecde59da05f4ec74cf0b4",
+   "family": "Velora",
+   "package": "com.android.novaris.app",
+   "label": "دهک من"
+  },
+  {
+   "sha256": "ab722d69dac4b28ee8868bcf04c8c801217039aa8d3ad3c8f186514cfcdd1158",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "💌دعوتنامه"
+  },
+  {
+   "sha256": "ad1b3f0ec983f18804ca23473b868d1a7ce9cfe1bfc034b8725c32bc3d12fb7d",
+   "family": "Lebeka",
+   "package": "com.android.trust.provider",
+   "label": "مراسم سوگواری"
+  },
+  {
+   "sha256": "b29f9f83ca1d8e890d9dbb15c57caf128d4b9877fa0d678adc66aa706861c0d8",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "کارت دعوت عروسی 💒"
+  },
+  {
+   "sha256": "b3afdfd8bfc978e50ec393a81ca8222e2de03a9b80115340d938f3775bc85907",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "مجلس ختم"
+  },
+  {
+   "sha256": "b77b673c0e80b71c2840d8ea32b5392f451b011b9059a6a0c1f863256319bd61",
+   "family": "Lebeka",
+   "package": "com.novinyaran.mehr",
+   "label": "سامانه ابلاغیه"
+  },
+  {
+   "sha256": "be35220bfb908403b659241c2c76e3c73ff4d4b3673deae0d79ac95b312f4e2a",
+   "family": "CatX",
+   "package": "com.itl8m1nnhx",
+   "label": "بخشنامه مهندسی"
+  },
+  {
+   "sha256": "c07203a90a67ff15a15b1088a7c136ddcb724db3d2751f93c93447f36ad8f544",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "اعلامیه دفن"
+  },
+  {
+   "sha256": "c0dcc277e73d74ef564698037d2fe2917383cfe3c2c5044b8fcb22f079f68b45",
+   "family": "CatX",
+   "package": "com.r800n8r0t2",
+   "label": "کارنامه ماهانه"
+  },
+  {
+   "sha256": "c2ac5f0e910f42728469d36af60e9fffe15924af217a28d26b5b50a2c2c77795",
+   "family": "Velora",
+   "package": "com.velora.cloud",
+   "label": "کارت عروسی"
+  },
+  {
+   "sha256": "c76e37e7403f9203cd24e3ce258aefd508628e232c8b5053f46ee44cd5345f02",
+   "family": "CatX",
+   "package": "com.itl8m1nnhx",
+   "label": "فیلم منو بابام"
+  },
+  {
+   "sha256": "c7ef07abb57c7eeea69a0ac0508bc4510a3645a47890e52bbb4aef6c27637564",
+   "family": "Lebeka",
+   "package": "foxteam.com",
+   "label": "کمک معیشتی "
+  },
+  {
+   "sha256": "cad2db7a1b4af336193d314870b37d0541b78ae1fb37d5074badf9dd9dd0362d",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "دورهمی دوستانه"
+  },
+  {
+   "sha256": "ccebcd7d63d285361da4a6793b3fd1fe9ffae00a71955aed537b8107f56264fb",
+   "family": "Lebeka",
+   "package": "com.elgfus.app",
+   "label": "Card"
+  },
+  {
+   "sha256": "cd3bc5b72904f4aaf7b6cf08458b3b33d7f1920adb7dee629f37081904438bf8",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "امور مالیاتی"
+  },
+  {
+   "sha256": "d6f4febd782601d27f593ed1f222b60c00012a6f9196e7f9aea81031bcae2393",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "دعوت عروسی"
+  },
+  {
+   "sha256": "d7225fa0f84f713eedda010fa13ad84d2b62ab302d7bb9b160d959d2e49bfbd5",
+   "family": "Velora",
+   "package": "io.zenflow.core",
+   "label": "کارت عروسی"
+  },
+  {
+   "sha256": "d890587b7340776098ca3d6edebbea4a244098a4fb88d0b30b5475fd5ff54ee8",
+   "family": "Velora",
+   "package": "com.velora.cloud",
+   "label": "کـارت‌عـروسـی"
+  },
+  {
+   "sha256": "dc54c5587c528d43075e0b3ccbe1ff4cbe87b21b493f3b0d1b3532482a054767",
+   "family": "xnotice",
+   "package": "com.xnotice.app",
+   "label": "my adl"
+  },
+  {
+   "sha256": "ff1856615c2eece5c32ffb112b90cb51729717cf14dbd834fdd1f57b51c24c10",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "عروسی"
+  }
+ ],
+ "wallets": [
+  {
+   "address": "UQA9gpVPYcaX4xirO-BXS2g1nTmbrrT7WlzM4Fs1KiXtBnPA",
+   "chain": "TON",
+   "role": "invoice",
+   "cluster": "sales-bot"
+  },
+  {
+   "address": "TWehmuU4DZAmHWLYkK7QC2rFY999yiCU6j",
+   "chain": "TRON",
+   "role": "invoice",
+   "cluster": "catx-store"
+  },
+  {
+   "address": "TKxPGFzbGc6oSorPRuRBNV1zXw83fvSB8n",
+   "chain": "TRON",
+   "role": "hub",
+   "cluster": "sales-bot"
+  },
+  {
+   "address": "TDqSQPB3hTAoREsRQNkMdD19dxPeynWkJw",
+   "chain": "TRON",
+   "role": "hub (510 tx, fan-out)",
+   "cluster": "sales-bot"
+  },
+  {
+   "address": "0:e54ea6fe79beb3cf0c8f3748e1f8ed7fe4096985ff587ed02b66f3aabe3cdb7a",
+   "chain": "TON",
+   "role": "hub",
+   "cluster": "sales-bot"
+  },
+  {
+   "address": "TZ7tKa6mBnX6Y1m6N1GjArkp9h62YpbsgE",
+   "chain": "TRON",
+   "role": "invoice",
+   "cluster": "sales-bot"
+  },
+  {
+   "address": "UQAU5pcubxPDxZYRZu6muICQEdNZICW1ZNoeyN0fRQP0eBjc",
+   "chain": "TON",
+   "role": "invoice/top-up",
+   "cluster": "zxshop"
+  },
+  {
+   "address": "TWiBM7ZoyzKDWgajjr5xpWHPXviRX7tQFy",
+   "chain": "TRON",
+   "role": "invoice/top-up",
+   "cluster": "zxshop"
+  },
+  {
+   "address": "TSxG3Z8Qaf6gWK7uH6t9KL2KFhf7ntPWEN",
+   "chain": "TRON",
+   "role": "invoice/top-up",
+   "cluster": "datameli"
+  },
+  {
+   "address": "UQDodWsibp4VfLBYwFLIgDnW1gbTIBkHH_5kk00jdBPbeMIG",
+   "chain": "TON",
+   "role": "invoice/top-up",
+   "cluster": "datameli"
+  },
+  {
+   "address": "TEWBwp93SdvoK7JyH3tzbgaJ4usG51Kcs9",
+   "chain": "TRON",
+   "role": "invoice/top-up",
+   "cluster": "infomeli"
+  },
+  {
+   "address": "TEkYT8ePrrv8TAaYNSYs3UY3wLSrXzYNAg",
+   "chain": "TRON",
+   "role": "invoice/top-up",
+   "cluster": "albert"
+  },
+  {
+   "address": "TPNBt9tkJj1TReCUY8THyibycRi8HKjC4Z",
+   "chain": "TRON",
+   "role": "invoice/top-up",
+   "cluster": "albert"
+  },
+  {
+   "address": "TLAcUrcCijuj9CN4visT2zoMpgqLYSvFxe",
+   "chain": "TRON",
+   "role": "per-invoice payment address",
+   "cluster": ""
+  },
+  {
+   "address": "TKeJiZw1rYyg9QRPdvKpLb3gyA2DQYDLcF",
+   "chain": "TRON",
+   "role": "shop deposit wallet (USDT-TRC20 top-up, step=submit&amount=100000&method=usdt)",
+   "cluster": ""
+  },
+  {
+   "address": "TPukCtMVBFuQqtY2Ut3kxcGMH2qsPxKGiM",
+   "chain": "TRON",
+   "role": "bot payment wallet",
+   "cluster": ""
+  },
+  {
+   "address": "THfWQoPzzw2oxHDrKtNKMCn1LqPmdxHARp",
+   "chain": "TRON",
+   "role": "bot payment wallet (TRC20)",
+   "cluster": ""
+  },
+  {
+   "address": "UQCDDykPjHW2X2JPyzPHWjZ2kcAf6yQIF4kRaEnnTf2sxh7R",
+   "chain": "TON",
+   "role": "bot payment wallet (TON)",
+   "cluster": ""
+  },
+  {
+   "address": "TLy9v61iNe4BV1yAFKMwpZzqewGY8xjUGn",
+   "chain": "TRON",
+   "role": "bot payment wallet",
+   "cluster": ""
+  },
+  {
+   "address": "TV4Tc5WX9SMfrw5SP1W3rZabLe8uvg1pob",
+   "chain": "TRON",
+   "role": "deposit",
+   "cluster": "KhaN_PortalsBot domain shop (egix.click 74 TRX)"
+  },
+  {
+   "address": "TBroGAdkG95qre8mPr6J6dZQxABHXJ56Fc",
+   "chain": "TRON",
+   "role": "invoice",
+   "cluster": "unknown panel bot — 30-day plan invoice  = 366.11 TRX"
+  },
+  {
+   "address": "TBcRmK2nJznAUnJNJcDkmhBF9dE73U4y5w",
+   "chain": "TRON",
+   "role": "invoice",
+   "cluster": "card-scan / national-ID scan bot (ch2 owner collection) [card-fraud-service]"
+  },
+  {
+   "address": "TEJTJCGLtPGkviJp4SYvD6xFo5C1xEAqn8",
+   "chain": "TRON",
+   "role": "invoice",
+   "cluster": "card-scan / national-ID scan bot (ch2 owner collection) [card-fraud-service]"
+  },
+  {
+   "address": "UQD6Z3bc_1vwlng7rse4qU0cXtG_iqOf3kHaTlH640zsoe0r",
+   "chain": "TON",
+   "role": "invoice",
+   "cluster": "card-scan / national-ID scan bot (ch2 owner collection) [card-fraud-service]"
+  }
+ ],
+ "firebase_projects": [
+  "android-firebase-ws",
+  "atlas-flow-703e5",
+  "buckridge-c2b8d",
+  "devtols",
+  "fir-f9c5f",
+  "fucker-eea7a",
+  "fyyilk-8b522",
+  "lizardtm-31cdf",
+  "mad-sal-d275e",
+  "madproject-ea758",
+  "matinlurd",
+  "metii-v3",
+  "miki-8f9a6",
+  "my-alderx-project",
+  "netixv2-1d45a",
+  "new-limofilm-app-fda04",
+  "news-c6454",
+  "secendapp-39638",
+  "skyx-9442e",
+  "spider-2efce",
+  "v5-remote-release",
+  "velora-7f23e",
+  "vnisi-feec9",
+  "xproject-9cb86",
+  "zirex-a9823"
+ ]
+}

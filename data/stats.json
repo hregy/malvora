@@ -1,0 +1,830 @@
+{
+ "generated": "2026-12-13T01:14:56Z",
+ "samples": 191,
+ "risky": 119,
+ "risky_with_c2": 115,
+ "families": [
+  [
+   "بی‌خطر / نامرتبط",
+   87
+  ],
+  [
+   "مشکوک (خانوادهٔ نامشخص)",
+   41
+  ],
+  [
+   "Velora / Vision",
+   37
+  ],
+  [
+   "Lebeka",
+   16
+  ],
+  [
+   "CatX",
+   7
+  ],
+  [
+   "xnotice / Netix",
+   1
+  ],
+  [
+   "b4a sms stealer (url.t",
+   1
+  ]
+ ],
+ "per_day": [
+  [
+   "2026-12-02",
+   9,
+   9
+  ],
+  [
+   "2026-12-03",
+   16,
+   25
+  ],
+  [
+   "2026-12-04",
+   1,
+   26
+  ],
+  [
+   "2026-12-07",
+   75,
+   101
+  ],
+  [
+   "2026-12-08",
+   2,
+   103
+  ],
+  [
+   "2026-12-09",
+   87,
+   190
+  ],
+  [
+   "2026-12-12",
+   1,
+   191
+  ]
+ ],
+ "infra_total": 217,
+ "infra_kinds": [
+  [
+   "domain",
+   145
+  ],
+  [
+   "other",
+   17
+  ],
+  [
+   "firebase",
+   14
+  ],
+  [
+   "ip",
+   9
+  ],
+  [
+   "firebase-project",
+   8
+  ],
+  [
+   "telegram-chat",
+   6
+  ],
+  [
+   "phone",
+   4
+  ],
+  [
+   "telegram-bot",
+   3
+  ],
+  [
+   "cloudflare-account",
+   2
+  ],
+  [
+   "cloudflare-kv-namespace",
+   2
+  ],
+  [
+   "credential",
+   2
+  ],
+  [
+   "dead-drop",
+   2
+  ],
+  [
+   "api-host",
+   1
+  ],
+  [
+   "certificate",
+   1
+  ],
+  [
+   "wallet",
+   1
+  ]
+ ],
+ "infra_families": [
+  [
+   "Velora / Vision",
+   58
+  ],
+  [
+   "CatX",
+   27
+  ],
+  [
+   "xnotice / Netix",
+   21
+  ],
+  [
+   "Lebeka",
+   20
+  ],
+  [
+   "خارج از دامنه (adware)",
+   12
+  ],
+  [
+   "مزرعهٔ پیامکی",
+   9
+  ],
+  [
+   "ناشناخته",
+   7
+  ],
+  [
+   "Mad RAT / BasDoor",
+   6
+  ],
+  [
+   "Zirex / Dolatyar",
+   6
+  ],
+  [
+   "Spider",
+   5
+  ],
+  [
+   "funytun",
+   4
+  ],
+  [
+   "metii rat",
+   3
+  ],
+  [
+   "packed (در حال تحلیل)",
+   3
+  ],
+  [
+   "devixor",
+   2
+  ],
+  [
+   "mad kit",
+   1
+  ],
+  [
+   "eblagh sabz kit",
+   1
+  ],
+  [
+   "unknown (same server)",
+   1
+  ],
+  [
+   "b4a rat (irankhodro kit)",
+   1
+  ],
+  [
+   "marmolak rat (mr_liizrd,",
+   1
+  ],
+  [
+   "kit author (mtcole) — eb",
+   1
+  ],
+  [
+   "mad kit khalaf",
+   1
+  ],
+  [
+   "gov-subsidy lure cluster",
+   1
+  ],
+  [
+   "fb-ws rat (zirx?)",
+   1
+  ],
+  [
+   "fb-ws rat — fcm topic 83",
+   1
+  ],
+  [
+   "gallery stealer exfil",
+   1
+  ],
+  [
+   "telegram account hijack",
+   1
+  ],
+  [
+   "gov-themed sms phishing",
+   1
+  ],
+  [
+   "sms sender infra",
+   1
+  ],
+  [
+   "apk dropper landing",
+   1
+  ],
+  [
+   "sms stealer (hejri.shams",
+   1
+  ],
+  [
+   "sms stealer (mmd.com «دی",
+   1
+  ],
+  [
+   "empirebesttv (movie app)",
+   1
+  ],
+  [
+   "phishing? (pivot)",
+   1
+  ],
+  [
+   "phishing gateway (leader",
+   1
+  ],
+  [
+   "leader portal gateway se",
+   1
+  ],
+  [
+   "supergram (unofficial te",
+   1
+  ],
+  [
+   "rubika account-takeover ",
+   1
+  ],
+  [
+   "fake-divar sms stealer (",
+   1
+  ],
+  [
+   "phishing gateway (mrz/le",
+   1
+  ],
+  [
+   "tax-audit lure (html smu",
+   1
+  ],
+  [
+   "sms dropper (funeral-not",
+   1
+  ],
+  [
+   "phishing (قوه قضائیه imp",
+   1
+  ],
+  [
+   "sms dropper sender",
+   1
+  ],
+  [
+   "unknown (دیجی نیک com.ma",
+   1
+  ],
+  [
+   "benign (itell voip app)",
+   1
+  ],
+  [
+   "shad member-selling shop",
+   1
+  ],
+  [
+   "unknown (دریافت جایزه)",
+   1
+  ],
+  [
+   "خدمات شاد stealer host (",
+   1
+  ]
+ ],
+ "takedown_total": 52,
+ "takedown_down": 24,
+ "takedown_live": 28,
+ "reports_by_recipient": [
+  [
+   "Cloudflare",
+   16
+  ],
+  [
+   "Dynadot",
+   11
+  ],
+  [
+   "Namecheap",
+   9
+  ],
+  [
+   "Hostinger",
+   4
+  ],
+  [
+   "ArvanCloud",
+   4
+  ],
+  [
+   "Joker",
+   4
+  ],
+  [
+   "Host Sailor",
+   3
+  ],
+  [
+   "Atak",
+   3
+  ],
+  [
+   "Google",
+   3
+  ],
+  [
+   "Hetzner",
+   3
+  ],
+  [
+   "ParsPack",
+   3
+  ],
+  [
+   "GitHub",
+   2
+  ],
+  [
+   "HostIran",
+   2
+  ],
+  [
+   "OVH",
+   2
+  ],
+  [
+   "Tencent",
+   1
+  ],
+  [
+   "NameSilo",
+   1
+  ],
+  [
+   "PDR",
+   1
+  ],
+  [
+   "FreeDNS",
+   1
+  ],
+  [
+   "Leaseweb",
+   1
+  ],
+  [
+   "MizbanCloud",
+   1
+  ],
+  [
+   "NicNames",
+   1
+  ],
+  [
+   "DigitalOcean",
+   1
+  ]
+ ],
+ "hostcheck": {
+  "UP": 31,
+  "DEAD": 15,
+  "UNREACHABLE": 10,
+  "DOWN": 32
+ },
+ "wallets": 26,
+ "watch_targets": 192,
+ "watch_candidates": 57,
+ "firebase_projects": 39,
+ "secrets_quarantined": 105,
+ "packers": [
+  [
+   "dynamic_loading",
+   139
+  ],
+  [
+   "anti_analysis",
+   91
+  ],
+  [
+   "encrypted_asset",
+   77
+  ],
+  [
+   "zip_flag_trick",
+   72
+  ],
+  [
+   "stub_dex",
+   52
+  ],
+  [
+   "multidex_apk",
+   24
+  ],
+  [
+   "dex_in_asset",
+   15
+  ],
+  [
+   "zip_overlap_trick",
+   15
+  ],
+  [
+   "signature_killer",
+   2
+  ],
+  [
+   "packer_lib",
+   1
+  ],
+  [
+   "string_enc",
+   1
+  ]
+ ],
+ "tg_per_day": [
+  [
+   "2026-10-15",
+   15
+  ],
+  [
+   "2026-10-16",
+   16
+  ],
+  [
+   "2026-10-17",
+   18
+  ],
+  [
+   "2026-10-18",
+   20
+  ],
+  [
+   "2026-10-19",
+   19
+  ],
+  [
+   "2026-10-20",
+   15
+  ],
+  [
+   "2026-10-21",
+   15
+  ],
+  [
+   "2026-10-22",
+   17
+  ],
+  [
+   "2026-10-23",
+   21
+  ],
+  [
+   "2026-10-24",
+   27
+  ],
+  [
+   "2026-10-25",
+   25
+  ],
+  [
+   "2026-10-26",
+   39
+  ],
+  [
+   "2026-10-27",
+   35
+  ],
+  [
+   "2026-10-28",
+   32
+  ],
+  [
+   "2026-10-29",
+   31
+  ],
+  [
+   "2026-10-30",
+   31
+  ],
+  [
+   "2026-10-31",
+   30
+  ],
+  [
+   "2026-11-01",
+   31
+  ],
+  [
+   "2026-11-02",
+   33
+  ],
+  [
+   "2026-11-03",
+   63
+  ],
+  [
+   "2026-11-04",
+   16
+  ],
+  [
+   "2026-11-05",
+   32
+  ],
+  [
+   "2026-11-06",
+   57
+  ],
+  [
+   "2026-11-07",
+   39
+  ],
+  [
+   "2026-11-08",
+   60
+  ],
+  [
+   "2026-11-09",
+   62
+  ],
+  [
+   "2026-11-10",
+   72
+  ],
+  [
+   "2026-11-11",
+   35
+  ],
+  [
+   "2026-11-12",
+   45
+  ],
+  [
+   "2026-11-13",
+   74
+  ],
+  [
+   "2026-11-14",
+   51
+  ],
+  [
+   "2026-11-15",
+   32
+  ],
+  [
+   "2026-11-16",
+   86
+  ],
+  [
+   "2026-11-17",
+   80
+  ],
+  [
+   "2026-11-18",
+   48
+  ],
+  [
+   "2026-11-19",
+   115
+  ],
+  [
+   "2026-11-20",
+   54
+  ],
+  [
+   "2026-11-21",
+   31
+  ],
+  [
+   "2026-11-22",
+   43
+  ],
+  [
+   "2026-11-23",
+   50
+  ],
+  [
+   "2026-11-24",
+   57
+  ],
+  [
+   "2026-11-25",
+   63
+  ],
+  [
+   "2026-11-26",
+   65
+  ],
+  [
+   "2026-11-27",
+   81
+  ],
+  [
+   "2026-11-28",
+   81
+  ],
+  [
+   "2026-11-29",
+   46
+  ],
+  [
+   "2026-11-30",
+   79
+  ],
+  [
+   "2026-12-01",
+   94
+  ],
+  [
+   "2026-12-02",
+   100
+  ],
+  [
+   "2026-12-03",
+   86
+  ],
+  [
+   "2026-12-04",
+   67
+  ],
+  [
+   "2026-12-05",
+   124
+  ],
+  [
+   "2026-12-06",
+   195
+  ],
+  [
+   "2026-12-07",
+   186
+  ],
+  [
+   "2026-12-08",
+   252
+  ],
+  [
+   "2026-12-09",
+   294
+  ],
+  [
+   "2026-12-10",
+   230
+  ],
+  [
+   "2026-12-11",
+   226
+  ],
+  [
+   "2026-12-12",
+   176
+  ],
+  [
+   "2026-12-13",
+   0
+  ]
+ ],
+ "tg_types": {
+  "channel": 104,
+  "bot": 32,
+  "group": 19,
+  "user": 30,
+  "other": 7
+ },
+ "tg_channels_groups": 123,
+ "tg_bots": 32,
+ "tg_history_channels": 93,
+ "tg_posts_60d": 4134,
+ "card_channel_months": {
+  "2025-07": {
+   "other": 101,
+   "total": 167,
+   "login": 30,
+   "form": 30,
+   "card": 6,
+   "new_cards": 3
+  },
+  "2025-08": {
+   "other": 2,
+   "total": 2,
+   "new_cards": 0
+  },
+  "2025-09": {
+   "other": 29,
+   "total": 1503,
+   "login": 920,
+   "otp": 552,
+   "form": 2,
+   "new_cards": 229
+  },
+  "2025-10": {
+   "login": 773,
+   "total": 1334,
+   "form": 35,
+   "otp": 487,
+   "other": 39,
+   "new_cards": 207
+  },
+  "2025-11": {
+   "login": 433,
+   "total": 739,
+   "otp": 268,
+   "form": 1,
+   "other": 37,
+   "new_cards": 114
+  },
+  "2025-12": {
+   "login": 62,
+   "total": 149,
+   "otp": 5,
+   "form": 8,
+   "other": 74,
+   "new_cards": 3
+  },
+  "2026-01": {
+   "other": 35,
+   "total": 49,
+   "login": 14,
+   "new_cards": 0
+  },
+  "2026-02": {
+   "other": 4,
+   "total": 34,
+   "login": 27,
+   "otp": 3,
+   "new_cards": 1
+  },
+  "2026-03": {
+   "other": 1,
+   "total": 1,
+   "new_cards": 0
+  },
+  "2026-05": {
+   "other": 1,
+   "total": 1,
+   "new_cards": 0
+  },
+  "2026-08": {
+   "other": 7,
+   "total": 475,
+   "form": 244,
+   "card": 224,
+   "new_cards": 109
+  },
+  "2026-09": {
+   "form": 3,
+   "total": 21,
+   "other": 18,
+   "new_cards": 0
+  },
+  "2026-10": {
+   "other": 20,
+   "total": 27,
+   "card": 5,
+   "form": 2,
+   "new_cards": 2
+  },
+  "2026-12": {
+   "other": 1,
+   "total": 1,
+   "new_cards": 0
+  }
+ },
+ "iocs": 157,
+ "hashes": 71
+}

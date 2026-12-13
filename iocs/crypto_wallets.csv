@@ -1,0 +1,25 @@
+address,chain,role,cluster
+UQA9gpVPYcaX4xirO-BXS2g1nTmbrrT7WlzM4Fs1KiXtBnPA,TON,invoice,sales-bot
+TWehmuU4DZAmHWLYkK7QC2rFY999yiCU6j,TRON,invoice,catx-store
+TKxPGFzbGc6oSorPRuRBNV1zXw83fvSB8n,TRON,hub,sales-bot
+TDqSQPB3hTAoREsRQNkMdD19dxPeynWkJw,TRON,"hub (510 tx, fan-out)",sales-bot
+0:e54ea6fe79beb3cf0c8f3748e1f8ed7fe4096985ff587ed02b66f3aabe3cdb7a,TON,hub,sales-bot
+TZ7tKa6mBnX6Y1m6N1GjArkp9h62YpbsgE,TRON,invoice,sales-bot
+UQAU5pcubxPDxZYRZu6muICQEdNZICW1ZNoeyN0fRQP0eBjc,TON,invoice/top-up,zxshop
+TWiBM7ZoyzKDWgajjr5xpWHPXviRX7tQFy,TRON,invoice/top-up,zxshop
+TSxG3Z8Qaf6gWK7uH6t9KL2KFhf7ntPWEN,TRON,invoice/top-up,datameli
+UQDodWsibp4VfLBYwFLIgDnW1gbTIBkHH_5kk00jdBPbeMIG,TON,invoice/top-up,datameli
+TEWBwp93SdvoK7JyH3tzbgaJ4usG51Kcs9,TRON,invoice/top-up,infomeli
+TEkYT8ePrrv8TAaYNSYs3UY3wLSrXzYNAg,TRON,invoice/top-up,albert
+TPNBt9tkJj1TReCUY8THyibycRi8HKjC4Z,TRON,invoice/top-up,albert
+TLAcUrcCijuj9CN4visT2zoMpgqLYSvFxe,TRON,per-invoice payment address,
+TKeJiZw1rYyg9QRPdvKpLb3gyA2DQYDLcF,TRON,"shop deposit wallet (USDT-TRC20 top-up, step=submit&amount=100000&method=usdt)",
+TPukCtMVBFuQqtY2Ut3kxcGMH2qsPxKGiM,TRON,bot payment wallet,
+THfWQoPzzw2oxHDrKtNKMCn1LqPmdxHARp,TRON,bot payment wallet (TRC20),
+UQCDDykPjHW2X2JPyzPHWjZ2kcAf6yQIF4kRaEnnTf2sxh7R,TON,bot payment wallet (TON),
+TLy9v61iNe4BV1yAFKMwpZzqewGY8xjUGn,TRON,bot payment wallet,
+TV4Tc5WX9SMfrw5SP1W3rZabLe8uvg1pob,TRON,deposit,KhaN_PortalsBot domain shop (egix.click 74 TRX)
+TBroGAdkG95qre8mPr6J6dZQxABHXJ56Fc,TRON,invoice,unknown panel bot — 30-day plan invoice  = 366.11 TRX
+TBcRmK2nJznAUnJNJcDkmhBF9dE73U4y5w,TRON,invoice,card-scan / national-ID scan bot (ch2 owner collection) [card-fraud-service]
+TEJTJCGLtPGkviJp4SYvD6xFo5C1xEAqn8,TRON,invoice,card-scan / national-ID scan bot (ch2 owner collection) [card-fraud-service]
+UQD6Z3bc_1vwlng7rse4qU0cXtG_iqOf3kHaTlH640zsoe0r,TON,invoice,card-scan / national-ID scan bot (ch2 owner collection) [card-fraud-service]

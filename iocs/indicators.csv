@@ -1,0 +1,159 @@
+indicator,type,family,role,first_seen,last_check,reported
+app.gallerycatx.site,domain,CatX,contacted/configured by,,down,yes
+app.lokhtkon.site,domain,CatX,contacted/configured by,,,
+app.opencatx.click,domain,CatX,contacted/configured by,,down,yes
+app.peykar.site,domain,CatX,contacted/configured by,,down,yes
+cdn-9f3a.peykar.site,domain,CatX,"CatX C2 alt subdomain (build JSYD7FF , c76e37e7403f",,,
+dvteam.xyz,domain,CatX,C2 / lure host contacted or configured by sample,,,
+edge-7c4a.peykar.site,domain,CatX,CatX C2 alt subdomain (same build),,,
+gallery.alderx.site,domain,CatX,C2 (fallback) + portal,,down,yes
+gallerycatx.site,domain,CatX,"CatX apex contacted directly (build , 8452f2dd6d81",,,yes
+lace-honor-tablets-engage.trycloudflare.com,domain,CatX,contacted/configured by,,down,yes
+lokhtkon.site,domain,CatX,C2 (primary),,down,yes
+peykar.site,domain,CatX,C2 / lure host contacted or configured by sample,,,yes
+sv2.lokhtkon.site,domain,CatX,C2 / lure host contacted or configured by sample,,,
+web.lokhtkon.site,domain,CatX,C2 / lure host contacted or configured by sample,,,
+amirfishwork-sys.github.io,domain,Lebeka,contacted/configured by,,,
+amirfishwork-sys.github.io,domain,Lebeka,GitHub Pages of repo amirfishwork-sys/w — dm.txt holds base64 of current C2 (aHR0cHM6Ly9yZ,,,
+arv21iakesr9eb.sbs,domain,Lebeka,contacted/configured by Card,,,
+brwexi.org,domain,Lebeka,link.txt = brwexi.org/app.html,,,
+desktop.spacehomes.site,domain,Lebeka,contacted/configured by,,up,yes
+edb7gqln9u.food,domain,Lebeka,contacted/configured by,,,
+fmqxzrsjseg.site,domain,Lebeka,"C2 (com matinlurd.com)(action=install/ReciveSMS)(sahame-man.apk, mcls-gov.apk",,down,yes
+hami.my,domain,Lebeka,contacted/configured by,,,
+imemad.space,domain,Lebeka,contacted/configured by,,,
+le.dhjt5jpf4danl2ipbx.sbs,domain,Lebeka,C2,,down,yes
+mamadrat.shop,domain,Lebeka,contacted/configured by sex app,,,
+okitkeeblaeli.shop,domain,Lebeka,C2 — hardcoded https://okitkeeblaeli.shop/wqP8UXcyg/Received.php in (0b03d0ac…; reported t,,down,yes
+olpedrvvdvffw.site,domain,Lebeka,"C2 (action=install/ReciveSMS)(sahame-man.apk, mcls-gov.apk",,down,yes
+rdxapp.cfd,domain,Lebeka,current C2 published via dead-drop; A 156.253.5.175 (AFRINIC block leased via Cloud Innova,,up,yes
+seerceswq.online,domain,Lebeka,contacted/configured by,,,
+s.shokolati.pro,domain,MadRAT,C2 / lure host contacted or configured by sample,,,
+shokolati.pro,domain,MadRAT,C2 template in argoz-rat.apk,,down,yes
+baxspiderremote.24-7.ro,domain,Spider,C2 panel: /data/6942175542/rat/cU305eW7/remote-panel/Received.php (28 POSTs in 4 min) + li,,down,yes
+psyhozvpn.24-7.ro,domain,Spider,co-hosted FreeDNS subdomain with baxspiderremote on 156.241.0.21 — unverified,,,
+remoteservice.shop,domain,Spider,contacted/configured by,,up,yes
+api.bemeabolytr.click,domain,Velora,contacted/configured by (d1/d2.dat,,down,yes
+api.clickhoused.click,domain,Velora,contacted/configured by (d1/d2.dat,,down,yes
+api.elsedmathers.click,domain,Velora,contacted/configured by (d1/d2.dat,,down,yes
+api.enchancedbased.cfd,domain,Velora,contacted/configured by (d1/d2.dat,,,
+api.jaliliwebsites.click,domain,Velora,C2 (VPN path),,down,yes
+api.kynvera.cfd,domain,Velora,contacted/configured by (d1/d2.dat,,up,yes
+api.nothingelses.click,domain,Velora,C2,,down,yes
+api.sjjsjosisy33.cfd,domain,Velora,contacted/configured by (d1/d2.dat,,down,yes
+api.solidnet95.cfd,domain,Velora,contacted/configured by (d1/d2.dat,,down,yes
+api.spendingufg.cfd,domain,Velora,contacted/configured by (d1/d2.dat,,,
+api.swiftport22.cfd,domain,Velora,contacted/configured by (d1/d2.dat,,,yes
+c978e75f1.jgu4kyc5yv.sbs,domain,Velora,contacted/configured by PDF,,,yes
+c978e75f17.ravenlabsx.sbs,domain,Velora,C2 vpn_domain of build com.nextwave.platform,,,
+carddavat.top,domain,Velora,"rade-*, aroosicard-*",,down,yes
+coreagent.vx1rk2cwm4qw.sbs,domain,Velora,contacted/configured by (d1/d2.dat,,down,yes
+davatnamee.online,domain,Velora,dropper (open directory),,,
+davatnameh.top,domain,Velora,dropper (open directory),,down,yes
+davatnameh.xyz,domain,Velora,dropper (open directory),,down,yes
+davatnames.click.vammeli.site,domain,Velora,dropper (same page title,,,
+davatnames.shop,domain,Velora,dropper / lure,,down,yes
+e-d-l-ir.online,domain,Velora,C2 / lure host contacted or configured by sample,,,
+e.estlmsana.space,domain,Velora,dyn-r6 2026-12-10,,,
+e4dlir.site,domain,Velora,e4dl-ir,,,
+enfoa.work,domain,Velora,dyn-r6 2026-12-10,,up,yes
+esivm.sbs,domain,Velora,co-hosted with zmcup.sbs (urlscan) — likely sibling webview lure; unverified,,,
+i.ytimg.com,domain,Velora,contacted/configured by,,,
+khidori.site,domain,Velora,dyn-r6 2026-12-10,,down,yes
+lpa.ds.gsma.com,domain,Velora,contacted/configured by,,,
+namedavat.carddavat.top,domain,Velora,dropper,,,
+namedavat.sbs,domain,Velora,dropper (open directory),,down,yes
+ncysg.sbs,domain,Velora,co-hosted with zmcup.sbs — unverified,,,
+pro-net.online,domain,Velora,phishing WebView,,down,yes
+visual-green-iqfybuo5.edgeone.dev,domain,Velora,distribution page (APK-to-HTML wrapper,,down,yes
+w5mfsuy74pa22153.dk0vx6zbx9jy.sbs,domain,Velora,"C2 (random-label subdomain, same scheme as c978e75f17.tc-spin.site); build 823207bc4359",,up,yes
+w5mfsuy74pa22153.jakm6blvoqi1.sbs,domain,Velora,C2 base_domain of build com.nextwave.platform,,,
+w5mfsuy74pa22153.v4lahyms7xdr.sbs,domain,Velora,contacted/configured by (d1/d2.dat,,,
+zerpm.com,domain,Velora,"webview lure (…/app.php, same path pattern as zmcup.sbs) of",,,yes
+zmcup.sbs,domain,Velora,webview lure (…/app.php) of (port_id see dyn_runs,,down,yes
+3117460654.cloudylink.com,domain,Zirex,operator's DirectAdmin panel (cloudylink hosting) seen in exfil chat,,up,yes
+dudjl.freehost.io,domain,Zirex,phishing: /Iran_khoodro/index.html (Iran Khodro lure) — freehost.io,,up,yes
+er.rdomers.buzz,domain,Zirex,C2 — 40 TLS attempts in 4 min from Dolat_Yar.apk; apex rdomers.buzz,,down,yes
+kooro.skin,domain,Zirex,"phishing host from exfil chat screenshot: /Seepah/index.html (fake Bank Sepah login), /Mih",,,
+sie.freehost.io,domain,Zirex,phishing: banke_keshavarzi/pay (fake Bank Keshavarzi payment) — DirectAdmin file manager l,,up,yes
+telmebot.xyz,domain,devixor,HTTP C2 (clo9/telgram/*.php),,,
+jojekoskesh.space,domain,funytun,C2 of unpacked payload 09369ba637d2 (dropped by ; sibling maliati.apk ac3e62298a00) — clie,,up,yes
+powerofsky.site,domain,funytun,C2 (pinned TLS); reached via app-side Cloudflare edge-IP scanner (shared_prefs/cf_endpoint,,,yes
+bopalo.top,domain,sms-lure,185.112.35.194,,,
+montaga.top,domain,sms-lure,185.112.35.194,,,
+nshaprak-ir.tk,domain,sms-lure,C2 (license.txt),,,
+rolap.top,domain,sms-lure,185.112.35.194,,,
+shahparak-ir.ml,domain,sms-lure,config host (url.txt/code.txt),,,
+shapalak.tk,domain,sms-lure,C2 (domain.txt/license.txt/recive.php),,,
+sodama.top,domain,sms-lure,185.112.35.194,,,
+zokana.top,domain,sms-lure,C2 / lure host contacted or configured by sample,,,
+api.hivepanel.site,domain,unattributed,remote-config/monetisation panel POST /enc/SuperGram/Config.php over plain HTTP (org.telgr,,,
+api.telegram.org,domain,unattributed,contacted/configured by,,,
+apksam.com,domain,unattributed,contacted/configured by InstaPro ♚,,,
+asanbar.site,domain,unattributed,lure   — meanshiti.lat template,,down,yes
+asnkari.xyz,domain,unattributed,asnkari-cpanel-installer: download.php serves RAT APK + admin panel,,down,yes
+b.i.instagram.com,domain,unattributed,contacted/configured by InstaPro ♚,,,
+bmqe.click,domain,unattributed,form collecting national ID/phone/name; URL padded with ZWNJ (msg 1466/1467),,,yes
+c978e75f17.tc-spin.site,domain,unattributed,contacted/configured by ChatGPT,,,
+divar.lol,domain,unattributed,fake Divar 'download new version' page seen in bot report #23 screenshot (…/FFge4/); regis,,down,yes
+egix.click,domain,unattributed,domain chosen in gateway purchase invoice CHG-20261209-551CE (ch2 #116) — pre-registration,,,
+etebarami.net,domain,unattributed,'sendo' SMS-gateway cPanel (etebarami-sms-gateway v0.5-0.7) — bulk SMS lure sending for ph,,down,yes
+gombol.sbs,domain,unattributed,"web shop (?p=wallet, USDT TRC20 deposits to TKeJiZw1rYyg9QRPdvKpLb3gyA2DQYDLcF, 123 member",,up,yes
+googfilmazappfordownfilmmedis.xyz,domain,unattributed,contacted/configured by,,,
+hamrah-tejarat.ml,domain,unattributed,contacted/configured by,,,
+hibody.sbs,domain,unattributed,contacted by EmpireBestTv 48113717ed36 (React Native); relation to iradl.ca unverified,,,
+iradl.ca,domain,unattributed,"phishing landing (SMS 'check your Telegram' to all contacts → session takeover, email boun",,up,yes
+jojeanari.online,domain,unattributed,contacted/configured by,,up,yes
+mamad0098.s2026h.space,domain,unattributed,C2: /botup/index.php?device_id= + /botup/uploader.php (SMS/contacts upload); panel usernam,,down,yes
+p-audates-delivery.24-7.ro,domain,unattributed,co-hosted with baxspiderremote (delivery-themed) — unverified,,,
+saomese.sbs,domain,unattributed,"meta-refresh target of .xht/.htm (report #1093, msgs 422/1204",,down,yes
+the6.cfd,domain,unattributed,contacted/configured by,,,
+topserver2.fun,domain,unattributed,C2 of fake-Divar SMS stealer 26f883dc5164 (see dyn requests),,down,yes
+topv1.sbs,domain,unattributed,mail.topv1.sbs (VT,,,
+trhfc.shop,domain,unattributed,"domain chosen in a gateway purchase invoice posted in ch2 (CHG-20261208-76C49, 16$ TRX to ",,,
+watsbplus.com,domain,unattributed,contacted/configured by InstaPro ♚,,,
+yadegary.top,domain,unattributed,https://yadegary.top/r/card.apk pushed by SMS from <phone-redacted> on 2026-12-09 (msg 146,,down,yes
+z-p42.graph.instagram.com,domain,unattributed,contacted/configured by InstaPro ♚,,,
+alokosnnt.xyz,domain,xnotice,"C2 (stage-2, dead-drop target)",,down,yes
+api.cloudflare.com,domain,xnotice,core.txt,,,
+bot.eshoptell.com,domain,xnotice,VT resolutions,,,
+e3dlir.online,domain,xnotice,candidate: 'Adl Iran' themed phishing,,,
+edl1ir.online,domain,xnotice,candidate: 'Adl Iran' themed phishing (sign.php),,,
+eiiedl01.online,domain,xnotice,candidate: 'Adl Iran' themed phishing,,,
+pro.ani-cloud.top,domain,xnotice,VT resolutions,,,
+storm-rcwh.online,domain,xnotice,"C2 (sr0-sr9 subdomains, /X.php)",,,yes
+xsup.xyz,domain,xnotice,"legacy C2 (api1-api5, /X.php) — parked",,,
+miki-8f9a6,firebase-project,CatX,Firebase C2,,,yes
+my-alderx-project,firebase-project,CatX,push channel (FCM),,,yes
+fir-f9c5f,firebase-project,Lebeka,push channel (FCM),,,yes
+matinlurd,firebase-project,Lebeka,Firebase C2/FCM(admin SDK,,,yes
+fyyilk-8b522,firebase-project,MadRAT,Firebase C2 (film-live APK,,,yes
+mad-sal-d275e,firebase-project,MadRAT,FCM C2 of Madrat ; app 1:893944704740:android:1ae82a38c163d1699786f1,,,
+madproject-ea758,firebase-project,MadRAT,Firebase project of argoz-rat (com.Mad.api) — FCM/installations,,,
+mrherodot-cd996,firebase-project,MadRAT,FCM project in madremote.zip b4a source (1:303587668316:android:7d966076c77df0c63f9199),,,
+284874448559,firebase-project,Spider,FCM project of Spider builds; app id 1:284874448559:android:f85773c81e8f5546bbbe5a; FCM to,,,
+spider-2efce,firebase-project,Spider,FCM project of spiderlegend.app (1:835792491961:android:548bddf4f63a5cb8231268),,,
+buckridge-c2b8d,firebase-project,Velora,Firebase project (app 1:700825977304:android:fa3e915bfb7e8a2ec4b2ad) + Crashlytics,,,yes
+velora-7f23e,firebase-project,Velora,push channel (FCM),,,yes
+vnisi-feec9,firebase-project,Velora,push channel (FCM) of build com.nextwave.platform,,,
+996486729181,firebase-project,devixor,FIS/FCM; app id 1:996486729181:android:886d7f356c142fdec43a34; project devtols; ALIVE 200 ,,,
+168087851139,firebase-project,funytun,FIS/FCM; app id 1:168087851139:android:f00d5e4959f04d03098bb6; project fucker-eea7a; ALIVE,,,
+fucker-eea7a,firebase-project,funytun,FCM project of payload 09369ba637d2 (dropped by ; sibling maliati.apk ac3e62298a00 ); app ,,,
+lizardtm-31cdf,firebase-project,unattributed,Firebase of com.marmolak,,,
+metii-v3,firebase-project,unattributed,FCM C2 (SendFirebase topic=<androidid>); service-account key leaked in kit; app 1:17051952,,,
+secendapp-39638,firebase-project,unattributed,Firebase of com.temptation.lydia,,,
+netixv2-1d45a,firebase-project,xnotice,storage bucket in silkroad.apk resources (static.json),,,
+v5-remote-release,firebase-project,xnotice,Firebase of (Mykat_eblagh kit,,,
+xproject-9cb86,firebase-project,xnotice,push channel (FCM),,,
+103.77.224.22,ipv4,CatX,C2 host,,,
+193.148.253.128,ipv4,CatX,IP (VT resolutions 2026-11,,,
+45.90.237.73,ipv4,CatX,possible CatX backend origin (/catx/Received.php over HTTP),,,
+156.253.5.175,ipv4,Lebeka,origin of rdxapp.cfd,,up,yes
+159.223.209.173,ipv4,Velora,dyn-r6 2026-12-10,,up,yes
+194.36.191.196,ipv4,Velora,shared cPanel host of dropper domains,,up,yes
+91.107.138.215:9987,ipv4,unattributed,self-hosted Telegram Bot-API relay used by Metii panel (log.php/file2.php) — operator infr,,,
+91.107.253.225:8080,ipv4,unattributed,secondary HTTP endpoint in Metii panel,,,
+138.124.102.163,ipv4,xnotice,urlscan 2026-12-02) —,,,
+tg-bot:6857468068,telegram-bot-id,Lebeka,bot token in chalim.php (asres kit); sudo chat -1002042072193,,,
+tg-bot:6561558026,telegram-bot-id,unattributed,"exfil bot of kit Khalaf (payment/info.php), channel @hack666m",,,
+tg-bot:7153492418,telegram-bot-id,unattributed,"exfil bot (info.php), via httpdebugger.com proxy",,,
