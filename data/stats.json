@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T01:14:56Z",
+ "generated": "2026-12-13T18:41:48Z",
  "samples": 191,
  "risky": 119,
  "risky_with_c2": 115,
@@ -328,8 +328,8 @@
   ]
  ],
  "takedown_total": 52,
- "takedown_down": 24,
- "takedown_live": 28,
+ "takedown_down": 25,
+ "takedown_live": 27,
  "reports_by_recipient": [
   [
    "Cloudflare",
@@ -421,10 +421,10 @@
   ]
  ],
  "hostcheck": {
-  "UP": 31,
-  "DEAD": 15,
-  "UNREACHABLE": 10,
-  "DOWN": 32
+  "DOWN": 37,
+  "UP": 28,
+  "DEAD": 64,
+  "UNREACHABLE": 1
  },
  "wallets": 26,
  "watch_targets": 192,
@@ -652,7 +652,7 @@
   ],
   [
    "2026-11-27",
-   81
+   82
   ],
   [
    "2026-11-28",
@@ -712,11 +712,11 @@
   ],
   [
    "2026-12-12",
-   176
+   191
   ],
   [
    "2026-12-13",
-   0
+   175
   ]
  ],
  "tg_types": {
@@ -729,7 +729,7 @@
  "tg_channels_groups": 123,
  "tg_bots": 32,
  "tg_history_channels": 93,
- "tg_posts_60d": 4134,
+ "tg_posts_60d": 4325,
  "card_channel_months": {
   "2025-07": {
    "other": 101,
@@ -826,5 +826,35 @@
   }
  },
  "iocs": 157,
- "hashes": 71
+ "hashes": 71,
+ "families_en": [
+  [
+   "Benign / unrelated",
+   87
+  ],
+  [
+   "Suspicious (unattributed)",
+   41
+  ],
+  [
+   "Velora / Vision",
+   37
+  ],
+  [
+   "Lebeka",
+   16
+  ],
+  [
+   "CatX",
+   7
+  ],
+  [
+   "xnotice / Netix",
+   1
+  ],
+  [
+   "b4a sms stealer (url.t",
+   1
+  ]
+ ]
 }

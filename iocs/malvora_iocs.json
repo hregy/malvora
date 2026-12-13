@@ -17,7 +17,7 @@
    "family": "CatX",
    "role": "contacted/configured by sample",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -44,7 +44,7 @@
    "family": "CatX",
    "role": "CatX C2 alt subdomain (build JSYD7FF , c76e37e7403f",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -53,7 +53,7 @@
    "family": "CatX",
    "role": "C2 / lure host contacted or configured by sample",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -62,7 +62,7 @@
    "family": "CatX",
    "role": "CatX C2 alt subdomain (same build)",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -80,7 +80,7 @@
    "family": "CatX",
    "role": "CatX apex contacted directly (build , 8452f2dd6d81",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": "yes"
   },
   {
@@ -107,7 +107,7 @@
    "family": "CatX",
    "role": "C2 / lure host contacted or configured by sample",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": "yes"
   },
   {
@@ -116,7 +116,7 @@
    "family": "CatX",
    "role": "C2 / lure host contacted or configured by sample",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -125,7 +125,7 @@
    "family": "CatX",
    "role": "C2 / lure host contacted or configured by sample",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -134,7 +134,7 @@
    "family": "Lebeka",
    "role": "contacted/configured by sample",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -143,7 +143,7 @@
    "family": "Lebeka",
    "role": "GitHub Pages of repo amirfishwork-sys/w — dm.txt holds base64 of current C2 (aHR0cHM6Ly9yZ",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -152,7 +152,7 @@
    "family": "Lebeka",
    "role": "contacted/configured by Card",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -161,7 +161,7 @@
    "family": "Lebeka",
    "role": "link.txt = brwexi.org/app.html",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -179,7 +179,7 @@
    "family": "Lebeka",
    "role": "contacted/configured by sample",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -197,7 +197,7 @@
    "family": "Lebeka",
    "role": "contacted/configured by sample",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -206,7 +206,7 @@
    "family": "Lebeka",
    "role": "contacted/configured by sample",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -224,7 +224,7 @@
    "family": "Lebeka",
    "role": "contacted/configured by sex app",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -251,7 +251,7 @@
    "family": "Lebeka",
    "role": "current C2 published via dead-drop; A 156.253.5.175 (AFRINIC block leased via Cloud Innova",
    "first_seen": "",
-   "last_check": "up",
+   "last_check": "down",
    "reported": "yes"
   },
   {
@@ -260,7 +260,7 @@
    "family": "Lebeka",
    "role": "contacted/configured by sample",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -269,7 +269,7 @@
    "family": "MadRAT",
    "role": "C2 / lure host contacted or configured by sample",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -296,7 +296,7 @@
    "family": "Spider",
    "role": "co-hosted FreeDNS subdomain with baxspiderremote on 156.241.0.21 — unverified",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "up",
    "reported": ""
   },
   {
@@ -341,7 +341,7 @@
    "family": "Velora",
    "role": "contacted/configured by (d1/d2.dat",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -395,7 +395,7 @@
    "family": "Velora",
    "role": "contacted/configured by (d1/d2.dat",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -404,7 +404,7 @@
    "family": "Velora",
    "role": "contacted/configured by (d1/d2.dat",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": "yes"
   },
   {
@@ -413,7 +413,7 @@
    "family": "Velora",
    "role": "contacted/configured by PDF",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": "yes"
   },
   {
@@ -422,7 +422,7 @@
    "family": "Velora",
    "role": "C2 vpn_domain of build com.nextwave.platform",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -449,7 +449,7 @@
    "family": "Velora",
    "role": "dropper (open directory)",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -476,7 +476,7 @@
    "family": "Velora",
    "role": "dropper (same page title",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "up",
    "reported": ""
   },
   {
@@ -485,7 +485,7 @@
    "family": "Velora",
    "role": "dropper / lure",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "up",
    "reported": "yes"
   },
   {
@@ -494,7 +494,7 @@
    "family": "Velora",
    "role": "C2 / lure host contacted or configured by sample",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -503,7 +503,7 @@
    "family": "Velora",
    "role": "dyn-r6 2026-12-10",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -512,7 +512,7 @@
    "family": "Velora",
    "role": "e4dl-ir",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "up",
    "reported": ""
   },
   {
@@ -530,7 +530,7 @@
    "family": "Velora",
    "role": "co-hosted with zmcup.sbs (urlscan) — likely sibling webview lure; unverified",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -539,7 +539,7 @@
    "family": "Velora",
    "role": "contacted/configured by sample",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -557,7 +557,7 @@
    "family": "Velora",
    "role": "contacted/configured by sample",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "up",
    "reported": ""
   },
   {
@@ -566,7 +566,7 @@
    "family": "Velora",
    "role": "dropper",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -584,7 +584,7 @@
    "family": "Velora",
    "role": "co-hosted with zmcup.sbs — unverified",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -593,7 +593,7 @@
    "family": "Velora",
    "role": "phishing WebView",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "up",
    "reported": "yes"
   },
   {
@@ -620,7 +620,7 @@
    "family": "Velora",
    "role": "C2 base_domain of build com.nextwave.platform",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -629,7 +629,7 @@
    "family": "Velora",
    "role": "contacted/configured by (d1/d2.dat",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -638,7 +638,7 @@
    "family": "Velora",
    "role": "webview lure (…/app.php, same path pattern as zmcup.sbs) of",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": "yes"
   },
   {
@@ -683,7 +683,7 @@
    "family": "Zirex",
    "role": "phishing host from exfil chat screenshot: /Seepah/index.html (fake Bank Sepah login), /Mih",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -701,7 +701,7 @@
    "family": "devixor",
    "role": "HTTP C2 (clo9/telgram/*.php)",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -719,7 +719,7 @@
    "family": "funytun",
    "role": "C2 (pinned TLS); reached via app-side Cloudflare edge-IP scanner (shared_prefs/cf_endpoint",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "up",
    "reported": "yes"
   },
   {
@@ -728,7 +728,7 @@
    "family": "sms-lure",
    "role": "185.112.35.194",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "up",
    "reported": ""
   },
   {
@@ -737,7 +737,7 @@
    "family": "sms-lure",
    "role": "185.112.35.194",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "up",
    "reported": ""
   },
   {
@@ -746,7 +746,7 @@
    "family": "sms-lure",
    "role": "C2 (license.txt)",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -755,7 +755,7 @@
    "family": "sms-lure",
    "role": "185.112.35.194",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "up",
    "reported": ""
   },
   {
@@ -764,7 +764,7 @@
    "family": "sms-lure",
    "role": "config host (url.txt/code.txt)",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -773,7 +773,7 @@
    "family": "sms-lure",
    "role": "C2 (domain.txt/license.txt/recive.php)",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -782,7 +782,7 @@
    "family": "sms-lure",
    "role": "185.112.35.194",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "up",
    "reported": ""
   },
   {
@@ -791,7 +791,7 @@
    "family": "sms-lure",
    "role": "C2 / lure host contacted or configured by sample",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "up",
    "reported": ""
   },
   {
@@ -800,7 +800,7 @@
    "family": "unattributed",
    "role": "remote-config/monetisation panel POST /enc/SuperGram/Config.php over plain HTTP (org.telgr",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "up",
    "reported": ""
   },
   {
@@ -809,7 +809,7 @@
    "family": "unattributed",
    "role": "contacted/configured by sample",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "up",
    "reported": ""
   },
   {
@@ -818,7 +818,7 @@
    "family": "unattributed",
    "role": "contacted/configured by InstaPro ♚",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "up",
    "reported": ""
   },
   {
@@ -845,7 +845,7 @@
    "family": "unattributed",
    "role": "contacted/configured by InstaPro ♚",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -863,7 +863,7 @@
    "family": "unattributed",
    "role": "contacted/configured by ChatGPT",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -881,7 +881,7 @@
    "family": "unattributed",
    "role": "domain chosen in gateway purchase invoice CHG-20261209-551CE (ch2 #116) — pre-registration",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "up",
    "reported": ""
   },
   {
@@ -908,7 +908,7 @@
    "family": "unattributed",
    "role": "contacted/configured by sample",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "up",
    "reported": ""
   },
   {
@@ -917,7 +917,7 @@
    "family": "unattributed",
    "role": "contacted/configured by sample",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -926,7 +926,7 @@
    "family": "unattributed",
    "role": "contacted by EmpireBestTv 48113717ed36 (React Native); relation to iradl.ca unverified",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "up",
    "reported": ""
   },
   {
@@ -962,7 +962,7 @@
    "family": "unattributed",
    "role": "co-hosted with baxspiderremote (delivery-themed) — unverified",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "up",
    "reported": ""
   },
   {
@@ -980,7 +980,7 @@
    "family": "unattributed",
    "role": "contacted/configured by sample",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -998,7 +998,7 @@
    "family": "unattributed",
    "role": "mail.topv1.sbs (VT",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "up",
    "reported": ""
   },
   {
@@ -1007,7 +1007,7 @@
    "family": "unattributed",
    "role": "domain chosen in a gateway purchase invoice posted in ch2 (CHG-20261208-76C49, 16$ TRX to ",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -1016,7 +1016,7 @@
    "family": "unattributed",
    "role": "contacted/configured by InstaPro ♚",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "up",
    "reported": ""
   },
   {
@@ -1025,7 +1025,7 @@
    "family": "unattributed",
    "role": "https://yadegary.top/r/card.apk pushed by SMS from <phone-redacted> on 2026-12-09 (msg 146",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "up",
    "reported": "yes"
   },
   {
@@ -1034,7 +1034,7 @@
    "family": "unattributed",
    "role": "contacted/configured by InstaPro ♚",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "up",
    "reported": ""
   },
   {
@@ -1052,7 +1052,7 @@
    "family": "xnotice",
    "role": "core.txt",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "up",
    "reported": ""
   },
   {
@@ -1061,7 +1061,7 @@
    "family": "xnotice",
    "role": "VT resolutions",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -1070,7 +1070,7 @@
    "family": "xnotice",
    "role": "candidate: 'Adl Iran' themed phishing",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "up",
    "reported": ""
   },
   {
@@ -1079,7 +1079,7 @@
    "family": "xnotice",
    "role": "candidate: 'Adl Iran' themed phishing (sign.php)",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -1088,7 +1088,7 @@
    "family": "xnotice",
    "role": "candidate: 'Adl Iran' themed phishing",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -1097,7 +1097,7 @@
    "family": "xnotice",
    "role": "VT resolutions",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -1106,7 +1106,7 @@
    "family": "xnotice",
    "role": "C2 (sr0-sr9 subdomains, /X.php)",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": "yes"
   },
   {
@@ -1115,7 +1115,7 @@
    "family": "xnotice",
    "role": "legacy C2 (api1-api5, /X.php) — parked",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "up",
    "reported": ""
   },
   {
@@ -1322,7 +1322,7 @@
    "family": "CatX",
    "role": "C2 host",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -1331,7 +1331,7 @@
    "family": "CatX",
    "role": "IP (VT resolutions 2026-11",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -1340,7 +1340,7 @@
    "family": "CatX",
    "role": "possible CatX backend origin (/catx/Received.php over HTTP)",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -1349,7 +1349,7 @@
    "family": "Lebeka",
    "role": "origin of rdxapp.cfd",
    "first_seen": "",
-   "last_check": "up",
+   "last_check": "down",
    "reported": "yes"
   },
   {
@@ -1394,7 +1394,7 @@
    "family": "xnotice",
    "role": "urlscan 2026-12-02) —",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
