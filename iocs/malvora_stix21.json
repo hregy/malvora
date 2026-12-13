@@ -16,7 +16,7 @@
     "malicious-activity",
     "CatX"
    ],
-   "description": "contacted/configured by"
+   "description": "contacted/configured by sample"
   },
   {
    "type": "indicator",
@@ -32,7 +32,7 @@
     "malicious-activity",
     "CatX"
    ],
-   "description": "contacted/configured by"
+   "description": "contacted/configured by sample"
   },
   {
    "type": "indicator",
@@ -48,7 +48,7 @@
     "malicious-activity",
     "CatX"
    ],
-   "description": "contacted/configured by"
+   "description": "contacted/configured by sample"
   },
   {
    "type": "indicator",
@@ -64,7 +64,7 @@
     "malicious-activity",
     "CatX"
    ],
-   "description": "contacted/configured by"
+   "description": "contacted/configured by sample"
   },
   {
    "type": "indicator",
@@ -160,7 +160,7 @@
     "malicious-activity",
     "CatX"
    ],
-   "description": "contacted/configured by"
+   "description": "contacted/configured by sample"
   },
   {
    "type": "indicator",
@@ -240,7 +240,7 @@
     "malicious-activity",
     "Lebeka"
    ],
-   "description": "contacted/configured by"
+   "description": "contacted/configured by sample"
   },
   {
    "type": "indicator",
@@ -304,7 +304,7 @@
     "malicious-activity",
     "Lebeka"
    ],
-   "description": "contacted/configured by"
+   "description": "contacted/configured by sample"
   },
   {
    "type": "indicator",
@@ -320,7 +320,7 @@
     "malicious-activity",
     "Lebeka"
    ],
-   "description": "contacted/configured by"
+   "description": "contacted/configured by sample"
   },
   {
    "type": "indicator",
@@ -352,7 +352,7 @@
     "malicious-activity",
     "Lebeka"
    ],
-   "description": "contacted/configured by"
+   "description": "contacted/configured by sample"
   },
   {
    "type": "indicator",
@@ -368,7 +368,7 @@
     "malicious-activity",
     "Lebeka"
    ],
-   "description": "contacted/configured by"
+   "description": "contacted/configured by sample"
   },
   {
    "type": "indicator",
@@ -464,7 +464,7 @@
     "malicious-activity",
     "Lebeka"
    ],
-   "description": "contacted/configured by"
+   "description": "contacted/configured by sample"
   },
   {
    "type": "indicator",
@@ -544,7 +544,7 @@
     "malicious-activity",
     "Spider"
    ],
-   "description": "contacted/configured by"
+   "description": "contacted/configured by sample"
   },
   {
    "type": "indicator",
@@ -960,7 +960,7 @@
     "malicious-activity",
     "Velora"
    ],
-   "description": "contacted/configured by"
+   "description": "contacted/configured by sample"
   },
   {
    "type": "indicator",
@@ -992,7 +992,7 @@
     "malicious-activity",
     "Velora"
    ],
-   "description": "contacted/configured by"
+   "description": "contacted/configured by sample"
   },
   {
    "type": "indicator",
@@ -1440,7 +1440,7 @@
     "malicious-activity",
     "unattributed"
    ],
-   "description": "contacted/configured by"
+   "description": "contacted/configured by sample"
   },
   {
    "type": "indicator",
@@ -1616,7 +1616,7 @@
     "malicious-activity",
     "unattributed"
    ],
-   "description": "contacted/configured by"
+   "description": "contacted/configured by sample"
   },
   {
    "type": "indicator",
@@ -1632,7 +1632,7 @@
     "malicious-activity",
     "unattributed"
    ],
-   "description": "contacted/configured by"
+   "description": "contacted/configured by sample"
   },
   {
    "type": "indicator",
@@ -1680,7 +1680,7 @@
     "malicious-activity",
     "unattributed"
    ],
-   "description": "contacted/configured by"
+   "description": "contacted/configured by sample"
   },
   {
    "type": "indicator",
@@ -1744,7 +1744,7 @@
     "malicious-activity",
     "unattributed"
    ],
-   "description": "contacted/configured by"
+   "description": "contacted/configured by sample"
   },
   {
    "type": "indicator",

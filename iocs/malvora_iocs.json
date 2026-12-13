@@ -6,7 +6,7 @@
    "indicator": "app.gallerycatx.site",
    "type": "domain",
    "family": "CatX",
-   "role": "contacted/configured by",
+   "role": "contacted/configured by sample",
    "first_seen": "",
    "last_check": "down",
    "reported": "yes"
@@ -15,7 +15,7 @@
    "indicator": "app.lokhtkon.site",
    "type": "domain",
    "family": "CatX",
-   "role": "contacted/configured by",
+   "role": "contacted/configured by sample",
    "first_seen": "",
    "last_check": "",
    "reported": ""
@@ -24,7 +24,7 @@
    "indicator": "app.opencatx.click",
    "type": "domain",
    "family": "CatX",
-   "role": "contacted/configured by",
+   "role": "contacted/configured by sample",
    "first_seen": "",
    "last_check": "down",
    "reported": "yes"
@@ -33,7 +33,7 @@
    "indicator": "app.peykar.site",
    "type": "domain",
    "family": "CatX",
-   "role": "contacted/configured by",
+   "role": "contacted/configured by sample",
    "first_seen": "",
    "last_check": "down",
    "reported": "yes"
@@ -87,7 +87,7 @@
    "indicator": "lace-honor-tablets-engage.trycloudflare.com",
    "type": "domain",
    "family": "CatX",
-   "role": "contacted/configured by",
+   "role": "contacted/configured by sample",
    "first_seen": "",
    "last_check": "down",
    "reported": "yes"
@@ -132,7 +132,7 @@
    "indicator": "amirfishwork-sys.github.io",
    "type": "domain",
    "family": "Lebeka",
-   "role": "contacted/configured by",
+   "role": "contacted/configured by sample",
    "first_seen": "",
    "last_check": "",
    "reported": ""
@@ -168,7 +168,7 @@
    "indicator": "desktop.spacehomes.site",
    "type": "domain",
    "family": "Lebeka",
-   "role": "contacted/configured by",
+   "role": "contacted/configured by sample",
    "first_seen": "",
    "last_check": "up",
    "reported": "yes"
@@ -177,7 +177,7 @@
    "indicator": "edb7gqln9u.food",
    "type": "domain",
    "family": "Lebeka",
-   "role": "contacted/configured by",
+   "role": "contacted/configured by sample",
    "first_seen": "",
    "last_check": "",
    "reported": ""
@@ -195,7 +195,7 @@
    "indicator": "hami.my",
    "type": "domain",
    "family": "Lebeka",
-   "role": "contacted/configured by",
+   "role": "contacted/configured by sample",
    "first_seen": "",
    "last_check": "",
    "reported": ""
@@ -204,7 +204,7 @@
    "indicator": "imemad.space",
    "type": "domain",
    "family": "Lebeka",
-   "role": "contacted/configured by",
+   "role": "contacted/configured by sample",
    "first_seen": "",
    "last_check": "",
    "reported": ""
@@ -258,7 +258,7 @@
    "indicator": "seerceswq.online",
    "type": "domain",
    "family": "Lebeka",
-   "role": "contacted/configured by",
+   "role": "contacted/configured by sample",
    "first_seen": "",
    "last_check": "",
    "reported": ""
@@ -303,7 +303,7 @@
    "indicator": "remoteservice.shop",
    "type": "domain",
    "family": "Spider",
-   "role": "contacted/configured by",
+   "role": "contacted/configured by sample",
    "first_seen": "",
    "last_check": "up",
    "reported": "yes"
@@ -537,7 +537,7 @@
    "indicator": "i.ytimg.com",
    "type": "domain",
    "family": "Velora",
-   "role": "contacted/configured by",
+   "role": "contacted/configured by sample",
    "first_seen": "",
    "last_check": "",
    "reported": ""
@@ -555,7 +555,7 @@
    "indicator": "lpa.ds.gsma.com",
    "type": "domain",
    "family": "Velora",
-   "role": "contacted/configured by",
+   "role": "contacted/configured by sample",
    "first_seen": "",
    "last_check": "",
    "reported": ""
@@ -807,7 +807,7 @@
    "indicator": "api.telegram.org",
    "type": "domain",
    "family": "unattributed",
-   "role": "contacted/configured by",
+   "role": "contacted/configured by sample",
    "first_seen": "",
    "last_check": "",
    "reported": ""
@@ -906,7 +906,7 @@
    "indicator": "googfilmazappfordownfilmmedis.xyz",
    "type": "domain",
    "family": "unattributed",
-   "role": "contacted/configured by",
+   "role": "contacted/configured by sample",
    "first_seen": "",
    "last_check": "",
    "reported": ""
@@ -915,7 +915,7 @@
    "indicator": "hamrah-tejarat.ml",
    "type": "domain",
    "family": "unattributed",
-   "role": "contacted/configured by",
+   "role": "contacted/configured by sample",
    "first_seen": "",
    "last_check": "",
    "reported": ""
@@ -942,7 +942,7 @@
    "indicator": "jojeanari.online",
    "type": "domain",
    "family": "unattributed",
-   "role": "contacted/configured by",
+   "role": "contacted/configured by sample",
    "first_seen": "",
    "last_check": "up",
    "reported": "yes"
@@ -978,7 +978,7 @@
    "indicator": "the6.cfd",
    "type": "domain",
    "family": "unattributed",
-   "role": "contacted/configured by",
+   "role": "contacted/configured by sample",
    "first_seen": "",
    "last_check": "",
    "reported": ""

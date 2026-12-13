@@ -1,38 +1,38 @@
 indicator,type,family,role,first_seen,last_check,reported
-app.gallerycatx.site,domain,CatX,contacted/configured by,,down,yes
-app.lokhtkon.site,domain,CatX,contacted/configured by,,,
-app.opencatx.click,domain,CatX,contacted/configured by,,down,yes
-app.peykar.site,domain,CatX,contacted/configured by,,down,yes
+app.gallerycatx.site,domain,CatX,contacted/configured by sample,,down,yes
+app.lokhtkon.site,domain,CatX,contacted/configured by sample,,,
+app.opencatx.click,domain,CatX,contacted/configured by sample,,down,yes
+app.peykar.site,domain,CatX,contacted/configured by sample,,down,yes
 cdn-9f3a.peykar.site,domain,CatX,"CatX C2 alt subdomain (build JSYD7FF , c76e37e7403f",,,
 dvteam.xyz,domain,CatX,C2 / lure host contacted or configured by sample,,,
 edge-7c4a.peykar.site,domain,CatX,CatX C2 alt subdomain (same build),,,
 gallery.alderx.site,domain,CatX,C2 (fallback) + portal,,down,yes
 gallerycatx.site,domain,CatX,"CatX apex contacted directly (build , 8452f2dd6d81",,,yes
-lace-honor-tablets-engage.trycloudflare.com,domain,CatX,contacted/configured by,,down,yes
+lace-honor-tablets-engage.trycloudflare.com,domain,CatX,contacted/configured by sample,,down,yes
 lokhtkon.site,domain,CatX,C2 (primary),,down,yes
 peykar.site,domain,CatX,C2 / lure host contacted or configured by sample,,,yes
 sv2.lokhtkon.site,domain,CatX,C2 / lure host contacted or configured by sample,,,
 web.lokhtkon.site,domain,CatX,C2 / lure host contacted or configured by sample,,,
-amirfishwork-sys.github.io,domain,Lebeka,contacted/configured by,,,
+amirfishwork-sys.github.io,domain,Lebeka,contacted/configured by sample,,,
 amirfishwork-sys.github.io,domain,Lebeka,GitHub Pages of repo amirfishwork-sys/w — dm.txt holds base64 of current C2 (aHR0cHM6Ly9yZ,,,
 arv21iakesr9eb.sbs,domain,Lebeka,contacted/configured by Card,,,
 brwexi.org,domain,Lebeka,link.txt = brwexi.org/app.html,,,
-desktop.spacehomes.site,domain,Lebeka,contacted/configured by,,up,yes
-edb7gqln9u.food,domain,Lebeka,contacted/configured by,,,
+desktop.spacehomes.site,domain,Lebeka,contacted/configured by sample,,up,yes
+edb7gqln9u.food,domain,Lebeka,contacted/configured by sample,,,
 fmqxzrsjseg.site,domain,Lebeka,"C2 (com matinlurd.com)(action=install/ReciveSMS)(sahame-man.apk, mcls-gov.apk",,down,yes
-hami.my,domain,Lebeka,contacted/configured by,,,
-imemad.space,domain,Lebeka,contacted/configured by,,,
+hami.my,domain,Lebeka,contacted/configured by sample,,,
+imemad.space,domain,Lebeka,contacted/configured by sample,,,
 le.dhjt5jpf4danl2ipbx.sbs,domain,Lebeka,C2,,down,yes
 mamadrat.shop,domain,Lebeka,contacted/configured by sex app,,,
 okitkeeblaeli.shop,domain,Lebeka,C2 — hardcoded https://okitkeeblaeli.shop/wqP8UXcyg/Received.php in (0b03d0ac…; reported t,,down,yes
 olpedrvvdvffw.site,domain,Lebeka,"C2 (action=install/ReciveSMS)(sahame-man.apk, mcls-gov.apk",,down,yes
 rdxapp.cfd,domain,Lebeka,current C2 published via dead-drop; A 156.253.5.175 (AFRINIC block leased via Cloud Innova,,up,yes
-seerceswq.online,domain,Lebeka,contacted/configured by,,,
+seerceswq.online,domain,Lebeka,contacted/configured by sample,,,
 s.shokolati.pro,domain,MadRAT,C2 / lure host contacted or configured by sample,,,
 shokolati.pro,domain,MadRAT,C2 template in argoz-rat.apk,,down,yes
 baxspiderremote.24-7.ro,domain,Spider,C2 panel: /data/6942175542/rat/cU305eW7/remote-panel/Received.php (28 POSTs in 4 min) + li,,down,yes
 psyhozvpn.24-7.ro,domain,Spider,co-hosted FreeDNS subdomain with baxspiderremote on 156.241.0.21 — unverified,,,
-remoteservice.shop,domain,Spider,contacted/configured by,,up,yes
+remoteservice.shop,domain,Spider,contacted/configured by sample,,up,yes
 api.bemeabolytr.click,domain,Velora,contacted/configured by (d1/d2.dat,,down,yes
 api.clickhoused.click,domain,Velora,contacted/configured by (d1/d2.dat,,down,yes
 api.elsedmathers.click,domain,Velora,contacted/configured by (d1/d2.dat,,down,yes
@@ -58,9 +58,9 @@ e.estlmsana.space,domain,Velora,dyn-r6 2026-12-10,,,
 e4dlir.site,domain,Velora,e4dl-ir,,,
 enfoa.work,domain,Velora,dyn-r6 2026-12-10,,up,yes
 esivm.sbs,domain,Velora,co-hosted with zmcup.sbs (urlscan) — likely sibling webview lure; unverified,,,
-i.ytimg.com,domain,Velora,contacted/configured by,,,
+i.ytimg.com,domain,Velora,contacted/configured by sample,,,
 khidori.site,domain,Velora,dyn-r6 2026-12-10,,down,yes
-lpa.ds.gsma.com,domain,Velora,contacted/configured by,,,
+lpa.ds.gsma.com,domain,Velora,contacted/configured by sample,,,
 namedavat.carddavat.top,domain,Velora,dropper,,,
 namedavat.sbs,domain,Velora,dropper (open directory),,down,yes
 ncysg.sbs,domain,Velora,co-hosted with zmcup.sbs — unverified,,,
@@ -88,7 +88,7 @@ shapalak.tk,domain,sms-lure,C2 (domain.txt/license.txt/recive.php),,,
 sodama.top,domain,sms-lure,185.112.35.194,,,
 zokana.top,domain,sms-lure,C2 / lure host contacted or configured by sample,,,
 api.hivepanel.site,domain,unattributed,remote-config/monetisation panel POST /enc/SuperGram/Config.php over plain HTTP (org.telgr,,,
-api.telegram.org,domain,unattributed,contacted/configured by,,,
+api.telegram.org,domain,unattributed,contacted/configured by sample,,,
 apksam.com,domain,unattributed,contacted/configured by InstaPro ♚,,,
 asanbar.site,domain,unattributed,lure   — meanshiti.lat template,,down,yes
 asnkari.xyz,domain,unattributed,asnkari-cpanel-installer: download.php serves RAT APK + admin panel,,down,yes
@@ -99,15 +99,15 @@ divar.lol,domain,unattributed,fake Divar 'download new version' page seen in bot
 egix.click,domain,unattributed,domain chosen in gateway purchase invoice CHG-20261209-551CE (ch2 #116) — pre-registration,,,
 etebarami.net,domain,unattributed,'sendo' SMS-gateway cPanel (etebarami-sms-gateway v0.5-0.7) — bulk SMS lure sending for ph,,down,yes
 gombol.sbs,domain,unattributed,"web shop (?p=wallet, USDT TRC20 deposits to TKeJiZw1rYyg9QRPdvKpLb3gyA2DQYDLcF, 123 member",,up,yes
-googfilmazappfordownfilmmedis.xyz,domain,unattributed,contacted/configured by,,,
-hamrah-tejarat.ml,domain,unattributed,contacted/configured by,,,
+googfilmazappfordownfilmmedis.xyz,domain,unattributed,contacted/configured by sample,,,
+hamrah-tejarat.ml,domain,unattributed,contacted/configured by sample,,,
 hibody.sbs,domain,unattributed,contacted by EmpireBestTv 48113717ed36 (React Native); relation to iradl.ca unverified,,,
 iradl.ca,domain,unattributed,"phishing landing (SMS 'check your Telegram' to all contacts → session takeover, email boun",,up,yes
-jojeanari.online,domain,unattributed,contacted/configured by,,up,yes
+jojeanari.online,domain,unattributed,contacted/configured by sample,,up,yes
 mamad0098.s2026h.space,domain,unattributed,C2: /botup/index.php?device_id= + /botup/uploader.php (SMS/contacts upload); panel usernam,,down,yes
 p-audates-delivery.24-7.ro,domain,unattributed,co-hosted with baxspiderremote (delivery-themed) — unverified,,,
 saomese.sbs,domain,unattributed,"meta-refresh target of .xht/.htm (report #1093, msgs 422/1204",,down,yes
-the6.cfd,domain,unattributed,contacted/configured by,,,
+the6.cfd,domain,unattributed,contacted/configured by sample,,,
 topserver2.fun,domain,unattributed,C2 of fake-Divar SMS stealer 26f883dc5164 (see dyn requests),,down,yes
 topv1.sbs,domain,unattributed,mail.topv1.sbs (VT,,,
 trhfc.shop,domain,unattributed,"domain chosen in a gateway purchase invoice posted in ch2 (CHG-20261208-76C49, 16$ TRX to ",,,
