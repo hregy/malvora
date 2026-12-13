@@ -156,6 +156,15 @@
    "reported": ""
   },
   {
+   "indicator": "bazakl.shop",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "C2 base URL (b64 in dex) of build 292917b659d3 «G.A.M.E 3.E.x» eliotbc.ir, sudoport s11228",
+   "first_seen": "2026-12-13",
+   "last_check": "",
+   "reported": ""
+  },
+  {
    "indicator": "brwexi.org",
    "type": "domain",
    "family": "Lebeka",
@@ -309,6 +318,15 @@
    "reported": "yes"
   },
   {
+   "indicator": "adislran.info",
+   "type": "domain",
+   "family": "Velora",
+   "role": "apex of C2 subdomain c978e75f17 — registered 2025-11-28 Dynadot, now parked/expiring",
+   "first_seen": "2026-12-13",
+   "last_check": "",
+   "reported": ""
+  },
+  {
    "indicator": "api.bemeabolytr.click",
    "type": "domain",
    "family": "Velora",
@@ -415,6 +433,15 @@
    "first_seen": "",
    "last_check": "down",
    "reported": "yes"
+  },
+  {
+   "indicator": "c978e75f17.adislran.info",
+   "type": "domain",
+   "family": "Velora",
+   "role": "C2 (dd.txt) of build b85841854148 «PDF» com.chvi.pool, port_id 6949ba7051a9b511929a5f53",
+   "first_seen": "2026-12-13",
+   "last_check": "",
+   "reported": ""
   },
   {
    "indicator": "c978e75f17.ravenlabsx.sbs",
@@ -1433,6 +1460,12 @@
    "label": "کارت پستال ❤️"
   },
   {
+   "sha256": "0178cc8054f9e3fa3d86347363882d0876c01e06075f8e66265f8025c747966a",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "دعوتنامه دیجیتالی💜"
+  },
+  {
    "sha256": "05b9282b1e9e36240827d0f56e793c9e232044a6abcfe26fcbfa448af22958de",
    "family": "Velora",
    "package": "com.velora.cloud",
@@ -1451,6 +1484,12 @@
    "label": "عکس آنلاین"
   },
   {
+   "sha256": "0be9516cf163e00749f25ad011d56af6a6c30195b828f4ca59d582dadcb3b34c",
+   "family": "Velora",
+   "package": "com.nextwave.platform",
+   "label": "کیس یابی💞"
+  },
+  {
    "sha256": "0e71b11e8184ce396a907376f766da62f9eac792ba9a4bfdb96b1eed7de001cf",
    "family": "Velora",
    "package": "com.learnsphere.pathfinder",
@@ -1461,6 +1500,12 @@
    "family": "Lebeka",
    "package": "com.fyilk.mrgit",
    "label": "سهام عدالت"
+  },
+  {
+   "sha256": "14c21613bcb309fb7542ff25aa5c12014c76a35669733b1b9f154c055e3737de",
+   "family": "CatX",
+   "package": "com.itl8m1nnhx",
+   "label": "CatX_DGXN6MT"
   },
   {
    "sha256": "170c73b251ae978e59989f6799b4b2c4b0098fdc5a8230dfabd0b52fa523ef05",
@@ -1493,10 +1538,22 @@
    "label": "تست"
   },
   {
+   "sha256": "292917b659d3763f2611c9bff9810d3924e97ba9867a49e348748ef358b583c3",
+   "family": "Lebeka",
+   "package": "eliotbc.ir",
+   "label": "G‌‌‌.A‌‌.M.‌E 3.E.x"
+  },
+  {
    "sha256": "3105cc15c318e81a473bde15ef7ed0f45d32b0811e7f262805e0abcc6f925c7c",
    "family": "Velora",
    "package": "com.learnsphere.pathfinder",
    "label": "کارت پستال💚"
+  },
+  {
+   "sha256": "332490bea385a626157757f431b485e372c01a021c22c93e141e2de055a84b8a",
+   "family": "CatX",
+   "package": "com.itl8m1nnhx",
+   "label": "س.س منو بابام 🥵💦"
   },
   {
    "sha256": "363f72a79b1471dc57b592f6ebf21130210b863eedf908c3729b841fe4ffdb92",
@@ -1541,10 +1598,34 @@
    "label": "کارت دعوت"
   },
   {
+   "sha256": "4829e6b51c4e9a4cf5127af34b10dbc2c6a060b4db7d52e53b4b39ead152c3dd",
+   "family": "Lebeka",
+   "package": "com.elgfus.app",
+   "label": "گالری"
+  },
+  {
+   "sha256": "4aa8a521456f90adaf894320696c0b7b270c459b5de526cd3ee7b34eefc84e54",
+   "family": "Velora",
+   "package": "com.android.novaris.app",
+   "label": "آگهی ترحیم"
+  },
+  {
+   "sha256": "4e882acda2e3b92237f416d5a0ebd69d226e0988c500535f7371140aa5e7bfa9",
+   "family": "Velora",
+   "package": "com.velora.cloud",
+   "label": "دعوت نامه دیجیتال 💛"
+  },
+  {
    "sha256": "505bfb0a5fe1a5168978ed041dbc89e8e4073b9478ddaf20451046a141ba48a7",
    "family": "Lebeka",
    "package": "ytonrt.com",
    "label": "کمک معیشتی "
+  },
+  {
+   "sha256": "5237770ad23c6a496007c510f17817741946b55a83f8584696afd75b9cf0445d",
+   "family": "CatX",
+   "package": "com.itl8m1nnhx",
+   "label": "مدارک گم‌شده"
   },
   {
    "sha256": "5499453fbf268eabf50f9cce4849cdbd1da1076415c53f61c539c751a78b95c8",
@@ -1557,6 +1638,12 @@
    "family": "CatX",
    "package": "com.itl8m1nnhx",
    "label": "مدارک گم‌شده"
+  },
+  {
+   "sha256": "5fc9d51c287e41b3328df1ee083ea50920d9142cc26161ad54736100bcc97664",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "کارت دعوت"
   },
   {
    "sha256": "604a49709a9fd9c22c730bcd9e93908bcbf6f68d9a8b11c73ada86b40eb0e031",
@@ -1581,6 +1668,12 @@
    "family": "Velora",
    "package": "com.velora.cloud",
    "label": "البوم خودمونی"
+  },
+  {
+   "sha256": "6b0b98126fdc54aed8a5ddc718f1d1becefd3b478552f65613471d11fea1b605",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "Ai viRgo"
   },
   {
    "sha256": "6cea93dd51d42c4400f88a5939bf70d82840f2e31e7f1420d49e2e04e9a99d5d",
@@ -1611,6 +1704,12 @@
    "family": "Velora",
    "package": "com.learnsphere.pathfinder",
    "label": "کارت دعوت"
+  },
+  {
+   "sha256": "76d31bdb05d3b1225bc7ee9a05789a430377744641a856f93aad7a558af248ea",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "Btc miner"
   },
   {
    "sha256": "7955fe21f5c6ed1021f02ec8696c560274e62632feabfdd0d0d92499da25f897",
@@ -1709,10 +1808,22 @@
    "label": "سامانه ابلاغیه"
   },
   {
+   "sha256": "bdb52528f232c8906676769ecc923720802ea30915b7df83dd03e2118867163c",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "Btc miner"
+  },
+  {
    "sha256": "be35220bfb908403b659241c2c76e3c73ff4d4b3673deae0d79ac95b312f4e2a",
    "family": "CatX",
    "package": "com.itl8m1nnhx",
    "label": "بخشنامه مهندسی"
+  },
+  {
+   "sha256": "bf2c00db8ebe84afdbd38af95f3a879e5f68b890b8292cdf986ca0216b9bfbfb",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "مراسم عزاداری"
   },
   {
    "sha256": "c07203a90a67ff15a15b1088a7c136ddcb724db3d2751f93c93447f36ad8f544",
@@ -1785,6 +1896,18 @@
    "family": "xnotice",
    "package": "com.xnotice.app",
    "label": "my adl"
+  },
+  {
+   "sha256": "df4839c92de78ec61ac6f07c0bf8c8251dba7fcfc3b8bbc3757a15b74e21aed9",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "Game me"
+  },
+  {
+   "sha256": "e112838d48d50a9795dafb1a9d4e7c4677d1c18f0b6faec71392da4a67fba8e1",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "کارت عرَوسیَ"
   },
   {
    "sha256": "ff1856615c2eece5c32ffb112b90cb51729717cf14dbd834fdd1f57b51c24c10",

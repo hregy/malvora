@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T18:54:08Z",
- "samples": 191,
+ "generated": "2026-12-13T20:03:25Z",
+ "samples": 219,
  "risky": 119,
  "risky_with_c2": 115,
  "families": [
@@ -68,13 +68,18 @@
    "2026-12-12",
    1,
    191
+  ],
+  [
+   "2026-12-13",
+   28,
+   219
   ]
  ],
- "infra_total": 217,
+ "infra_total": 220,
  "infra_kinds": [
   [
    "domain",
-   145
+   148
   ],
   [
    "other",
@@ -136,19 +141,19 @@
  "infra_families": [
   [
    "Velora / Vision",
-   58
+   60
   ],
   [
    "CatX",
    27
   ],
   [
-   "xnotice / Netix",
+   "Lebeka",
    21
   ],
   [
-   "Lebeka",
-   20
+   "xnotice / Netix",
+   21
   ],
   [
    "خارج از دامنه (adware)",
@@ -327,9 +332,9 @@
    1
   ]
  ],
- "takedown_total": 53,
+ "takedown_total": 56,
  "takedown_down": 25,
- "takedown_live": 28,
+ "takedown_live": 31,
  "reports_by_recipient": [
   [
    "Cloudflare",
@@ -341,7 +346,7 @@
   ],
   [
    "Namecheap",
-   9
+   10
   ],
   [
    "Hostinger",
@@ -349,6 +354,10 @@
   ],
   [
    "ArvanCloud",
+   4
+  ],
+  [
+   "Hetzner",
    4
   ],
   [
@@ -368,15 +377,15 @@
    3
   ],
   [
-   "Hetzner",
-   3
-  ],
-  [
    "ParsPack",
    3
   ],
   [
    "GitHub",
+   2
+  ],
+  [
+   "NameSilo",
    2
   ],
   [
@@ -389,10 +398,6 @@
   ],
   [
    "Tencent",
-   1
-  ],
-  [
-   "NameSilo",
    1
   ],
   [
@@ -428,7 +433,7 @@
  },
  "wallets": 26,
  "watch_targets": 192,
- "watch_candidates": 57,
+ "watch_candidates": 70,
  "firebase_projects": 39,
  "secrets_quarantined": 105,
  "packers": [
@@ -825,8 +830,8 @@
    "new_cards": 0
   }
  },
- "iocs": 157,
- "hashes": 71,
+ "iocs": 160,
+ "hashes": 90,
  "families_en": [
   [
    "Benign / unrelated",
