@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T20:03:25Z",
+ "generated": "2026-12-13T20:37:36Z",
  "samples": 219,
  "risky": 119,
  "risky_with_c2": 115,
@@ -431,9 +431,9 @@
   "DEAD": 64,
   "UNREACHABLE": 1
  },
- "wallets": 26,
- "watch_targets": 192,
- "watch_candidates": 70,
+ "wallets": 32,
+ "watch_targets": 252,
+ "watch_candidates": 324,
  "firebase_projects": 39,
  "secrets_quarantined": 105,
  "packers": [
@@ -725,14 +725,14 @@
   ]
  ],
  "tg_types": {
-  "channel": 104,
-  "bot": 32,
-  "group": 19,
-  "user": 30,
+  "channel": 117,
+  "bot": 61,
+  "group": 20,
+  "user": 47,
   "other": 7
  },
- "tg_channels_groups": 123,
- "tg_bots": 32,
+ "tg_channels_groups": 137,
+ "tg_bots": 61,
  "tg_history_channels": 93,
  "tg_posts_60d": 4325,
  "card_channel_months": {
