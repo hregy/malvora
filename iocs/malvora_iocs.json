@@ -882,7 +882,7 @@
    "role": "domain chosen in gateway purchase invoice CHG-20261209-551CE (ch2 #116) — pre-registration",
    "first_seen": "",
    "last_check": "up",
-   "reported": ""
+   "reported": "yes"
   },
   {
    "indicator": "etebarami.net",
