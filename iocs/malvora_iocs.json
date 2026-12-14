@@ -309,15 +309,6 @@
    "reported": "yes"
   },
   {
-   "indicator": "psyhozvpn.24-7.ro",
-   "type": "domain",
-   "family": "Spider",
-   "role": "co-hosted FreeDNS subdomain with baxspiderremote on 156.241.0.21 — unverified",
-   "first_seen": "",
-   "last_check": "up",
-   "reported": ""
-  },
-  {
    "indicator": "remoteservice.shop",
    "type": "domain",
    "family": "Spider",
@@ -1045,15 +1036,6 @@
    "first_seen": "2026-12-07",
    "last_check": "down",
    "reported": "yes"
-  },
-  {
-   "indicator": "p-audates-delivery.24-7.ro",
-   "type": "domain",
-   "family": "unattributed",
-   "role": "co-hosted with baxspiderremote (delivery-themed) — unverified",
-   "first_seen": "",
-   "last_check": "up",
-   "reported": ""
   },
   {
    "indicator": "saomese.sbs",

@@ -549,22 +549,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--f666c256-e2f0-5be1-a034-7975eea48206",
-   "created": "2026-12-14T00:00:00Z",
-   "modified": "2026-12-14T00:00:00Z",
-   "name": "Spider domain",
-   "pattern": "[domain-name:value = 'psyhozvpn.24-7.ro']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-14T00:00:00Z",
-   "labels": [
-    "malicious-activity",
-    "Spider"
-   ],
-   "description": "co-hosted FreeDNS subdomain with baxspiderremote on 156.241.0.21 \u2014 unverified"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--46003558-8435-5cae-92b6-8e2f72695949",
    "created": "2026-12-14T00:00:00Z",
    "modified": "2026-12-14T00:00:00Z",
@@ -1857,22 +1841,6 @@
     "unattributed"
    ],
    "description": "phishing/lure host"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--2f2fca56-83c8-5d26-9436-b61884e4dc56",
-   "created": "2026-12-14T00:00:00Z",
-   "modified": "2026-12-14T00:00:00Z",
-   "name": "unattributed domain",
-   "pattern": "[domain-name:value = 'p-audates-delivery.24-7.ro']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-14T00:00:00Z",
-   "labels": [
-    "malicious-activity",
-    "unattributed"
-   ],
-   "description": "co-hosted with baxspiderremote (delivery-themed) \u2014 unverified"
   },
   {
    "type": "indicator",
