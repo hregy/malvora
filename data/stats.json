@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T23:58:45Z",
+ "generated": "2026-12-14T00:01:09Z",
  "samples": 219,
  "risky": 119,
  "risky_with_c2": 115,
@@ -496,10 +496,6 @@
  ],
  "tg_per_day": [
   [
-   "2026-10-15",
-   15
-  ],
-  [
    "2026-10-16",
    16
   ],
@@ -734,6 +730,10 @@
   [
    "2026-12-13",
    175
+  ],
+  [
+   "2026-12-14",
+   0
   ]
  ],
  "tg_types": {
@@ -746,7 +746,7 @@
  "tg_channels_groups": 137,
  "tg_bots": 61,
  "tg_history_channels": 93,
- "tg_posts_60d": 4325,
+ "tg_posts_60d": 4308,
  "card_channel_months": {
   "2025-07": {
    "other": 101,
