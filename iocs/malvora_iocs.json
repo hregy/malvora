@@ -1,7 +1,16 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "license": "CC-BY-4.0",
  "indicators": [
+  {
+   "indicator": "app.gallerycatx.site",
+   "type": "domain",
+   "family": "CatX",
+   "role": "C2 host",
+   "first_seen": "2026-12-07",
+   "last_check": "down",
+   "reported": "yes"
+  },
   {
    "indicator": "app.gallerycatx.site",
    "type": "domain",
@@ -10,6 +19,15 @@
    "first_seen": "",
    "last_check": "down",
    "reported": "yes"
+  },
+  {
+   "indicator": "app.lokhtkon.site",
+   "type": "domain",
+   "family": "CatX",
+   "role": "C2 host",
+   "first_seen": "2026-12-07",
+   "last_check": "down",
+   "reported": ""
   },
   {
    "indicator": "app.lokhtkon.site",
@@ -24,8 +42,26 @@
    "indicator": "app.opencatx.click",
    "type": "domain",
    "family": "CatX",
+   "role": "C2 host",
+   "first_seen": "2026-12-07",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "app.opencatx.click",
+   "type": "domain",
+   "family": "CatX",
    "role": "contacted/configured by sample",
    "first_seen": "",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "app.peykar.site",
+   "type": "domain",
+   "family": "CatX",
+   "role": "C2 host",
+   "first_seen": "2026-12-07",
    "last_check": "down",
    "reported": "yes"
   },
@@ -87,6 +123,15 @@
    "indicator": "lace-honor-tablets-engage.trycloudflare.com",
    "type": "domain",
    "family": "CatX",
+   "role": "C2 host",
+   "first_seen": "2026-12-07",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "lace-honor-tablets-engage.trycloudflare.com",
+   "type": "domain",
+   "family": "CatX",
    "role": "contacted/configured by sample",
    "first_seen": "",
    "last_check": "down",
@@ -126,6 +171,24 @@
    "role": "C2 / lure host contacted or configured by sample",
    "first_seen": "",
    "last_check": "down",
+   "reported": ""
+  },
+  {
+   "indicator": "dm.apichanger.icu",
+   "type": "domain",
+   "family": "Kivi",
+   "role": "Kivi RAT secondary C2 (cert-pinned); Cloudflare, origin 143.246.136.65",
+   "first_seen": "2026-12-13",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "ws.sconnect.icu",
+   "type": "domain",
+   "family": "Kivi",
+   "role": "Kivi RAT websocket C2 (cert-pinned); Cloudflare, origin 143.246.136.65",
+   "first_seen": "2026-12-13",
+   "last_check": "",
    "reported": ""
   },
   {
@@ -345,6 +408,15 @@
    "reported": "yes"
   },
   {
+   "indicator": "api.cloudstoragedsh.click",
+   "type": "domain",
+   "family": "Velora",
+   "role": "Velora C2 (base_domain) of builds 0178cc80/df4839c9; ArvanCloud-fronted; Dynadot reg 2026-",
+   "first_seen": "2026-12-13",
+   "last_check": "",
+   "reported": "yes"
+  },
+  {
    "indicator": "api.elsedmathers.click",
    "type": "domain",
    "family": "Velora",
@@ -361,6 +433,15 @@
    "first_seen": "",
    "last_check": "down",
    "reported": ""
+  },
+  {
+   "indicator": "api.ewt2hgcaliu6vseb.sbs",
+   "type": "domain",
+   "family": "Velora",
+   "role": "Velora C2 of packed loader com.android.trust.provider (builds c458d331/d171ed03); ArvanClo",
+   "first_seen": "2026-12-13",
+   "last_check": "",
+   "reported": "yes"
   },
   {
    "indicator": "api.jaliliwebsites.click",
@@ -420,10 +501,28 @@
    "indicator": "api.swiftport22.cfd",
    "type": "domain",
    "family": "Velora",
+   "role": "C2 host",
+   "first_seen": "2026-12-07",
+   "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "api.swiftport22.cfd",
+   "type": "domain",
+   "family": "Velora",
    "role": "contacted/configured by (d1/d2.dat",
    "first_seen": "",
    "last_check": "down",
    "reported": "yes"
+  },
+  {
+   "indicator": "api.worthlangw.info",
+   "type": "domain",
+   "family": "Velora",
+   "role": "Velora VPN-path C2 (d2.dat) of builds 0178cc80/df4839c9; Cloudflare; Dynadot reg 2026-12-1",
+   "first_seen": "2026-12-13",
+   "last_check": "",
+   "reported": ""
   },
   {
    "indicator": "c978e75f1.jgu4kyc5yv.sbs",
@@ -449,6 +548,15 @@
    "family": "Velora",
    "role": "C2 vpn_domain of build com.nextwave.platform",
    "first_seen": "",
+   "last_check": "down",
+   "reported": ""
+  },
+  {
+   "indicator": "c978e75f17.tc-spin.site",
+   "type": "domain",
+   "family": "Velora",
+   "role": "C2 host",
+   "first_seen": "2026-12-07",
    "last_check": "down",
    "reported": ""
   },
@@ -516,6 +624,15 @@
    "reported": "yes"
   },
   {
+   "indicator": "dlvar.lol",
+   "type": "domain",
+   "family": "Velora",
+   "role": "phishing/lure host",
+   "first_seen": "2026-12-07",
+   "last_check": "",
+   "reported": "yes"
+  },
+  {
    "indicator": "e-d-l-ir.online",
    "type": "domain",
    "family": "Velora",
@@ -541,6 +658,33 @@
    "first_seen": "",
    "last_check": "up",
    "reported": ""
+  },
+  {
+   "indicator": "ebmehr.site",
+   "type": "domain",
+   "family": "Velora",
+   "role": "Velora webview lure /mehr/rat.html (build 4aa8a521); clientHold",
+   "first_seen": "2026-12-13",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "edlawe.cc",
+   "type": "domain",
+   "family": "Velora",
+   "role": "Velora webview lure login.php (builds 76d31bdb/bdb52528); no DNS",
+   "first_seen": "2026-12-13",
+   "last_check": "",
+   "reported": ""
+  },
+  {
+   "indicator": "enfoa.work",
+   "type": "domain",
+   "family": "Velora",
+   "role": "phishing/lure host",
+   "first_seen": "2026-12-07",
+   "last_check": "up",
+   "reported": "yes"
   },
   {
    "indicator": "enfoa.work",
@@ -576,6 +720,15 @@
    "role": "dyn-r6 2026-12-10",
    "first_seen": "",
    "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "khodezhari.org",
+   "type": "domain",
+   "family": "Velora",
+   "role": "phishing/lure host",
+   "first_seen": "2026-12-07",
+   "last_check": "",
    "reported": "yes"
   },
   {
@@ -615,12 +768,39 @@
    "reported": ""
   },
   {
+   "indicator": "newinflimo.site",
+   "type": "domain",
+   "family": "Velora",
+   "role": "Velora webview phishing page /S/form.php (build 0178cc80); 85.194.246.69",
+   "first_seen": "2026-12-13",
+   "last_check": "",
+   "reported": "yes"
+  },
+  {
+   "indicator": "nexo.cyberbot.space",
+   "type": "domain",
+   "family": "Velora",
+   "role": "C2 (d1=d2) of com.nexo.pwqvt7lar6m, Velora-style config; FreeDNS subdomain on Hetzner 95.2",
+   "first_seen": "2026-12-13",
+   "last_check": "",
+   "reported": "yes"
+  },
+  {
    "indicator": "pro-net.online",
    "type": "domain",
    "family": "Velora",
    "role": "phishing WebView",
    "first_seen": "",
    "last_check": "up",
+   "reported": "yes"
+  },
+  {
+   "indicator": "thesub.tr",
+   "type": "domain",
+   "family": "Velora",
+   "role": "Velora webview phishing page /s/9/app.php (build df4839c9); 13.140.86.247, possibly compro",
+   "first_seen": "2026-12-13",
+   "last_check": "",
    "reported": "yes"
   },
   {
@@ -658,6 +838,15 @@
    "first_seen": "",
    "last_check": "down",
    "reported": ""
+  },
+  {
+   "indicator": "yalda-iranian.com",
+   "type": "domain",
+   "family": "Velora",
+   "role": "Velora webview phishing page /yalda (build bf2c00db); 45.93.170.66",
+   "first_seen": "2026-12-13",
+   "last_check": "",
+   "reported": "yes"
   },
   {
    "indicator": "zerpm.com",
@@ -981,6 +1170,15 @@
    "role": "C2: /botup/index.php?device_id= + /botup/uploader.php (SMS/contacts upload); panel usernam",
    "first_seen": "",
    "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "meanshiti.lat",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "phishing/lure host",
+   "first_seen": "2026-12-07",
+   "last_check": "",
    "reported": "yes"
   },
   {

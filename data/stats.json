@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T20:37:36Z",
+ "generated": "2026-12-13T23:58:45Z",
  "samples": 219,
  "risky": 119,
  "risky_with_c2": 115,
@@ -75,15 +75,11 @@
    219
   ]
  ],
- "infra_total": 220,
+ "infra_total": 234,
  "infra_kinds": [
   [
    "domain",
-   148
-  ],
-  [
-   "other",
-   17
+   173
   ],
   [
    "firebase",
@@ -98,12 +94,12 @@
    8
   ],
   [
-   "telegram-chat",
-   6
+   "phone",
+   7
   ],
   [
-   "phone",
-   4
+   "telegram-chat",
+   6
   ],
   [
    "telegram-bot",
@@ -134,6 +130,18 @@
    1
   ],
   [
+   "c2-aux",
+   1
+  ],
+  [
+   "customer",
+   1
+  ],
+  [
+   "offmode-sms",
+   1
+  ],
+  [
    "wallet",
    1
   ]
@@ -141,7 +149,7 @@
  "infra_families": [
   [
    "Velora / Vision",
-   60
+   72
   ],
   [
    "CatX",
@@ -193,6 +201,10 @@
   ],
   [
    "devixor",
+   2
+  ],
+  [
+   "kivi (new rat, com.newsc",
    2
   ],
   [
@@ -332,32 +344,32 @@
    1
   ]
  ],
- "takedown_total": 56,
+ "takedown_total": 66,
  "takedown_down": 25,
- "takedown_live": 31,
+ "takedown_live": 41,
  "reports_by_recipient": [
   [
    "Cloudflare",
-   16
+   18
   ],
   [
    "Dynadot",
-   12
+   14
   ],
   [
    "Namecheap",
-   10
-  ],
-  [
-   "Hostinger",
-   4
+   11
   ],
   [
    "ArvanCloud",
-   4
+   5
   ],
   [
    "Hetzner",
+   5
+  ],
+  [
+   "Hostinger",
    4
   ],
   [
@@ -397,15 +409,15 @@
    2
   ],
   [
-   "Tencent",
-   1
-  ],
-  [
    "PDR",
-   1
+   2
   ],
   [
    "FreeDNS",
+   2
+  ],
+  [
+   "Tencent",
    1
   ],
   [
@@ -830,7 +842,7 @@
    "new_cards": 0
   }
  },
- "iocs": 160,
+ "iocs": 188,
  "hashes": 90,
  "families_en": [
   [

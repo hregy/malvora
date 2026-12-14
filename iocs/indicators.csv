@@ -1,18 +1,25 @@
 indicator,type,family,role,first_seen,last_check,reported
+app.gallerycatx.site,domain,CatX,C2 host,2026-12-07,down,yes
 app.gallerycatx.site,domain,CatX,contacted/configured by sample,,down,yes
+app.lokhtkon.site,domain,CatX,C2 host,2026-12-07,down,
 app.lokhtkon.site,domain,CatX,contacted/configured by sample,,down,
+app.opencatx.click,domain,CatX,C2 host,2026-12-07,down,yes
 app.opencatx.click,domain,CatX,contacted/configured by sample,,down,yes
+app.peykar.site,domain,CatX,C2 host,2026-12-07,down,yes
 app.peykar.site,domain,CatX,contacted/configured by sample,,down,yes
 cdn-9f3a.peykar.site,domain,CatX,"CatX C2 alt subdomain (build JSYD7FF , c76e37e7403f",,down,
 dvteam.xyz,domain,CatX,C2 / lure host contacted or configured by sample,,down,
 edge-7c4a.peykar.site,domain,CatX,CatX C2 alt subdomain (same build),,down,
 gallery.alderx.site,domain,CatX,C2 (fallback) + portal,,down,yes
 gallerycatx.site,domain,CatX,"CatX apex contacted directly (build , 8452f2dd6d81",,down,yes
+lace-honor-tablets-engage.trycloudflare.com,domain,CatX,C2 host,2026-12-07,down,yes
 lace-honor-tablets-engage.trycloudflare.com,domain,CatX,contacted/configured by sample,,down,yes
 lokhtkon.site,domain,CatX,C2 (primary),,down,yes
 peykar.site,domain,CatX,C2 / lure host contacted or configured by sample,,down,yes
 sv2.lokhtkon.site,domain,CatX,C2 / lure host contacted or configured by sample,,down,
 web.lokhtkon.site,domain,CatX,C2 / lure host contacted or configured by sample,,down,
+dm.apichanger.icu,domain,Kivi,"Kivi RAT secondary C2 (cert-pinned); Cloudflare, origin 143.246.136.65",2026-12-13,,
+ws.sconnect.icu,domain,Kivi,"Kivi RAT websocket C2 (cert-pinned); Cloudflare, origin 143.246.136.65",2026-12-13,,
 amirfishwork-sys.github.io,domain,Lebeka,contacted/configured by sample,,down,
 amirfishwork-sys.github.io,domain,Lebeka,GitHub Pages of repo amirfishwork-sys/w — dm.txt holds base64 of current C2 (aHR0cHM6Ly9yZ,,down,
 arv21iakesr9eb.sbs,domain,Lebeka,contacted/configured by Card,,down,
@@ -37,18 +44,23 @@ remoteservice.shop,domain,Spider,contacted/configured by sample,,up,yes
 adislran.info,domain,Velora,"apex of C2 subdomain c978e75f17 — registered 2025-11-28 Dynadot, now parked/expiring",2026-12-13,,
 api.bemeabolytr.click,domain,Velora,contacted/configured by (d1/d2.dat,,down,yes
 api.clickhoused.click,domain,Velora,contacted/configured by (d1/d2.dat,,down,yes
+api.cloudstoragedsh.click,domain,Velora,Velora C2 (base_domain) of builds 0178cc80/df4839c9; ArvanCloud-fronted; Dynadot reg 2026-,2026-12-13,,yes
 api.elsedmathers.click,domain,Velora,contacted/configured by (d1/d2.dat,,down,yes
 api.enchancedbased.cfd,domain,Velora,contacted/configured by (d1/d2.dat,,down,
+api.ewt2hgcaliu6vseb.sbs,domain,Velora,Velora C2 of packed loader com.android.trust.provider (builds c458d331/d171ed03); ArvanClo,2026-12-13,,yes
 api.jaliliwebsites.click,domain,Velora,C2 (VPN path),,down,yes
 api.kynvera.cfd,domain,Velora,contacted/configured by (d1/d2.dat,,up,yes
 api.nothingelses.click,domain,Velora,C2,,down,yes
 api.sjjsjosisy33.cfd,domain,Velora,contacted/configured by (d1/d2.dat,,down,yes
 api.solidnet95.cfd,domain,Velora,contacted/configured by (d1/d2.dat,,down,yes
 api.spendingufg.cfd,domain,Velora,contacted/configured by (d1/d2.dat,,down,
+api.swiftport22.cfd,domain,Velora,C2 host,2026-12-07,down,yes
 api.swiftport22.cfd,domain,Velora,contacted/configured by (d1/d2.dat,,down,yes
+api.worthlangw.info,domain,Velora,Velora VPN-path C2 (d2.dat) of builds 0178cc80/df4839c9; Cloudflare; Dynadot reg 2026-12-1,2026-12-13,,
 c978e75f1.jgu4kyc5yv.sbs,domain,Velora,contacted/configured by PDF,,down,yes
 c978e75f17.adislran.info,domain,Velora,"C2 (dd.txt) of build b85841854148 «PDF» com.chvi.pool, port_id 6949ba7051a9b511929a5f53",2026-12-13,,
 c978e75f17.ravenlabsx.sbs,domain,Velora,C2 vpn_domain of build com.nextwave.platform,,down,
+c978e75f17.tc-spin.site,domain,Velora,C2 host,2026-12-07,down,
 carddavat.top,domain,Velora,"rade-*, aroosicard-*",,down,yes
 coreagent.vx1rk2cwm4qw.sbs,domain,Velora,contacted/configured by (d1/d2.dat,,down,yes
 davatnamee.online,domain,Velora,dropper (open directory),,down,
@@ -56,22 +68,31 @@ davatnameh.top,domain,Velora,dropper (open directory),,down,yes
 davatnameh.xyz,domain,Velora,dropper (open directory),,down,yes
 davatnames.click.vammeli.site,domain,Velora,dropper (same page title,,up,
 davatnames.shop,domain,Velora,dropper / lure,,up,yes
+dlvar.lol,domain,Velora,phishing/lure host,2026-12-07,,yes
 e-d-l-ir.online,domain,Velora,C2 / lure host contacted or configured by sample,,down,
 e.estlmsana.space,domain,Velora,dyn-r6 2026-12-10,,down,
 e4dlir.site,domain,Velora,e4dl-ir,,up,
+ebmehr.site,domain,Velora,Velora webview lure /mehr/rat.html (build 4aa8a521); clientHold,2026-12-13,,
+edlawe.cc,domain,Velora,Velora webview lure login.php (builds 76d31bdb/bdb52528); no DNS,2026-12-13,,
+enfoa.work,domain,Velora,phishing/lure host,2026-12-07,up,yes
 enfoa.work,domain,Velora,dyn-r6 2026-12-10,,up,yes
 esivm.sbs,domain,Velora,co-hosted with zmcup.sbs (urlscan) — likely sibling webview lure; unverified,,down,
 i.ytimg.com,domain,Velora,contacted/configured by sample,,down,
 khidori.site,domain,Velora,dyn-r6 2026-12-10,,down,yes
+khodezhari.org,domain,Velora,phishing/lure host,2026-12-07,,yes
 lpa.ds.gsma.com,domain,Velora,contacted/configured by sample,,up,
 namedavat.carddavat.top,domain,Velora,dropper,,down,
 namedavat.sbs,domain,Velora,dropper (open directory),,down,yes
 ncysg.sbs,domain,Velora,co-hosted with zmcup.sbs — unverified,,down,
+newinflimo.site,domain,Velora,Velora webview phishing page /S/form.php (build 0178cc80); 85.194.246.69,2026-12-13,,yes
+nexo.cyberbot.space,domain,Velora,"C2 (d1=d2) of com.nexo.pwqvt7lar6m, Velora-style config; FreeDNS subdomain on Hetzner 95.2",2026-12-13,,yes
 pro-net.online,domain,Velora,phishing WebView,,up,yes
+thesub.tr,domain,Velora,"Velora webview phishing page /s/9/app.php (build df4839c9); 13.140.86.247, possibly compro",2026-12-13,,yes
 visual-green-iqfybuo5.edgeone.dev,domain,Velora,distribution page (APK-to-HTML wrapper,,down,yes
 w5mfsuy74pa22153.dk0vx6zbx9jy.sbs,domain,Velora,"C2 (random-label subdomain, same scheme as c978e75f17.tc-spin.site); build 823207bc4359",,up,yes
 w5mfsuy74pa22153.jakm6blvoqi1.sbs,domain,Velora,C2 base_domain of build com.nextwave.platform,,down,
 w5mfsuy74pa22153.v4lahyms7xdr.sbs,domain,Velora,contacted/configured by (d1/d2.dat,,down,
+yalda-iranian.com,domain,Velora,Velora webview phishing page /yalda (build bf2c00db); 45.93.170.66,2026-12-13,,yes
 zerpm.com,domain,Velora,"webview lure (…/app.php, same path pattern as zmcup.sbs) of",,down,yes
 zmcup.sbs,domain,Velora,webview lure (…/app.php) of (port_id see dyn_runs,,down,yes
 3117460654.cloudylink.com,domain,Zirex,operator's DirectAdmin panel (cloudylink hosting) seen in exfil chat,,up,yes
@@ -108,6 +129,7 @@ hibody.sbs,domain,unattributed,contacted by EmpireBestTv 48113717ed36 (React Nat
 iradl.ca,domain,unattributed,"phishing landing (SMS 'check your Telegram' to all contacts → session takeover, email boun",,up,yes
 jojeanari.online,domain,unattributed,contacted/configured by sample,,up,yes
 mamad0098.s2026h.space,domain,unattributed,C2: /botup/index.php?device_id= + /botup/uploader.php (SMS/contacts upload); panel usernam,,down,yes
+meanshiti.lat,domain,unattributed,phishing/lure host,2026-12-07,,yes
 p-audates-delivery.24-7.ro,domain,unattributed,co-hosted with baxspiderremote (delivery-themed) — unverified,,up,
 saomese.sbs,domain,unattributed,"meta-refresh target of .xht/.htm (report #1093, msgs 422/1204",,down,yes
 the6.cfd,domain,unattributed,contacted/configured by sample,,down,
