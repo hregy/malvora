@@ -44,6 +44,8 @@ for p in glob.glob(f"{LAB}/cases/*/static.json"):
 infra = jload("intel/infra.json", {}); infra = infra["items"] if isinstance(infra, dict) else infra
 takedown = jload("reports/takedown_status.json", {"items": []})["items"]
 _ht = sorted(glob.glob(f"{LAB}/intel/httpcheck_*_table.json")); httpt = json.load(open(_ht[-1], encoding="utf-8")) if _ht else {}
+LIVE = (jload("intel/liveness.json", {}) or {}).get("hosts", {})
+import importlib.util as _ilu; _sp = _ilu.spec_from_file_location("liveness", f"{LAB}/tools/liveness.py"); _lv = _ilu.module_from_spec(_sp); _sp.loader.exec_module(_lv)
 wallets = jload("wallets/watchlist.json", {"wallets": []})["wallets"]
 watch = jload("telegram/watchlist.json", {"targets": [], "candidates": []})
 fbk = jload("intel/firebase_keys.json", {})
@@ -93,6 +95,9 @@ kind_c = collections.Counter((i.get("kind") or "other").split("_")[0] for i in i
 inf_fam = collections.Counter(pub_family(i.get("family")) for i in infra)
 # takedown
 def td_state(i):
+    ln = i.get("live_now")
+    if ln in ("SUSPENDED", "DEAD", "DOWN"): return "down"
+    if ln in ("UP", "FILTERED"): return "live"
     st = (i.get("status") or "").lower()
     if any(k in st for k in ("down", "hold", "suspend", "removed", "terminated", "dead", "no dns", "nxdomain", "closed")) and "reported — live" not in st: return "down"
     return "live"
@@ -105,7 +110,7 @@ for i in takedown:
             if re.search(k, r): recip[name] += 1; break
 # live host check
 _SKIP_HC = {"api.cloudflare.com", "api.telegram.org", "lpa.ds.gsma.com", "z-p42.graph.instagram.com", "p-audates-delivery.24-7.ro", "psyhozvpn.24-7.ro", "android.limofilmapp.com", "hibody.sbs", "googfilmazappfordownfilmmedis.xyz", "api.hivepanel.site", "apksam.com", "watsbplus.com", "xsup.xyz"}
-hc = collections.Counter(re.split(r"[ (?]", v)[0] for h, v in httpt.items() if h not in _SKIP_HC) if httpt else {}
+hc = collections.Counter(v["state"] for h, v in LIVE.items() if v["state"] not in ("LEGIT", "UNKNOWN", "EXCLUDED")) if LIVE else (collections.Counter(re.split(r"[ (?]", v)[0] for h, v in httpt.items() if h not in _SKIP_HC) if httpt else {})
 # packer stats
 pk = collections.Counter(f for r in sweep for f in r.get("flags", []))
 # card channel timeline (aggregate only)
@@ -115,13 +120,13 @@ def ioc_rows():
     rows = []
     for i in infra:
         idv = (i.get("id") or "").strip(); k = (i.get("kind") or "").lower()
-        if not idv or idv.lower() in LEGIT or idv.endswith(".ir") or "benign" in (i.get("family") or "").lower() or "out of scope" in (i.get("family") or "").lower(): continue
+        if not idv or idv.lower() in LEGIT or _lv.is_legit(idv.lower().split("/")[0]) or i.get("public") is False or idv.endswith(".ir") or "benign" in (i.get("family") or "").lower() or "out of scope" in (i.get("family") or "").lower(): continue
         if k.startswith("firebase"): typ = "Firebase"; idv = idv.replace("firebase:", "")
         elif re.match(r"^\d+\.\d+\.\d+\.\d+$", idv): typ = "IP"
         elif k in ("domain", "host", "c2", "lure", "c2-aux", "offmode-sms", "customer") or "." in idv: typ = "دامنه"
         else: continue
-        live = httpt.get(idv, "")
-        rows.append({"ioc": idv, "type": typ, "family": pub_family(i.get("family")), "role": re.sub(r"\s*\([0-9a-f]{8,}\)", "", (i.get("role") or "")).strip()[:70], "status": ("خاموش" if live.startswith(("DOWN", "DEAD")) else "زنده" if live.startswith("UP") else "—")})
+        live = (LIVE.get(idv.lower()) or {}).get("state", "")
+        rows.append({"ioc": idv, "type": typ, "family": pub_family(i.get("family")), "role": re.sub(r"\s*\([0-9a-f]{8,}\)", "", (i.get("role") or "")).strip()[:70], "status": {"UP": "زنده", "DOWN": "خاموش", "DEAD": "خاموش", "ORIGIN_DOWN": "خاموش", "CONTENT_REMOVED": "خاموش", "PARKED": "خاموش", "SUSPENDED": "مسدود", "FILTERED": "فیلتر"}.get(live, "—")})
     return sorted(rows, key=lambda r: (r["family"], r["type"], r["ioc"]))
 iocs = ioc_rows()
 hashes = sorted({(s["sha256"], pub_family(s.get("family")), (s.get("label") or "")[:30]) for s in statics if s.get("sha256") and pub_family(s.get("family")) not in ("ناشناخته", "خارج از دامنه (adware)")})
@@ -340,7 +345,7 @@ def bodies(L):
 <section id="progress"><h2>روند پیشرفت</h2><p class="sub">تعداد نمونه‌های تحلیل‌شده به‌صورت تجمعی و وضعیت درخواست‌های حذف</p>
 <div class="grid g2"><div class="chart"><canvas id="c_cum" aria-label="نمودار تجمعی نمونه‌های تحلیل‌شده" role="img"></canvas></div>
 <div class="card"><h3>نتیجهٔ درخواست‌های حذف</h3><p>{N(td_down)} از {N(len(takedown))} هدف خاموش شد ({N(down_pct)}٪)</p><div class="prog" aria-hidden="true"><i style="width:{down_pct}%"></i></div>
-<p style="margin-top:14px">بررسی زندهٔ {N(sum(hc.values()) if hc else 0)} میزبان گزارش‌شده: <span class="ok">{N(hc.get('DOWN',0)+hc.get('DEAD',0))} خاموش</span> · <span class="bad">{N(hc.get('UP',0))} هنوز بالا</span> · {N(hc.get('UNREACHABLE',0))} نامشخص</p>
+<p style="margin-top:14px">بررسی زندهٔ {N(sum(hc.values()) if hc else 0)} میزبان گزارش‌شده: <span class="ok">{N(hc.get('SUSPENDED',0))} مسدودشده</span> · <span class="ok">{N(hc.get('DOWN',0)+hc.get('DEAD',0)+hc.get('ORIGIN_DOWN',0)+hc.get('CONTENT_REMOVED',0)+hc.get('PARKED',0))} خاموش</span> · {N(hc.get('FILTERED',0))} فیلتر (IR) · <span class="bad">{N(hc.get('UP',0))} هنوز بالا</span></p>
 <p class="sub">حذف واقعی یعنی حذف همزمان دامنه + هاست + دراپ + پروژهٔ Firebase؛ بازی موش‌وگربه است ولی هر حذف هزینهٔ مهاجم را بالا می‌برد.</p></div></div></section>
 <section id="families"><h2>خانواده‌های بدافزار</h2><p class="sub">همهٔ نمونه‌های رسیده به تفکیک نتیجه؛ «بی‌خطر / نامرتبط» یعنی کاربر فایل سالمی فرستاده و ما تأیید کردیم. Velora به‌تنهایی از همهٔ خانواده‌های دیگر بزرگ‌تر است</p>
 <div class="grid g2"><div class="chart"><canvas id="c_fam" aria-label="نمودار خانواده‌ها" role="img"></canvas></div><div class="chart"><canvas id="c_rep" aria-label="گزارش‌ها به تفکیک گیرنده" role="img"></canvas></div></div>
@@ -374,7 +379,7 @@ def bodies(L):
 <section id="progress"><h2>Progress</h2><p class="sub">Cumulative samples analysed and the state of takedown requests</p>
 <div class="grid g2"><div class="chart"><canvas id="c_cum" aria-label="Cumulative analysed samples" role="img"></canvas></div>
 <div class="card"><h3>Takedown outcome</h3><p>{N(td_down)} of {N(len(takedown))} targets are down ({N(down_pct)}%)</p><div class="prog" aria-hidden="true"><i style="width:{down_pct}%"></i></div>
-<p style="margin-top:14px">Live check of {N(sum(hc.values()) if hc else 0)} reported hosts: <span class="ok">{N(hc.get('DOWN',0)+hc.get('DEAD',0))} down</span> · <span class="bad">{N(hc.get('UP',0))} still up</span> · {N(hc.get('UNREACHABLE',0))} unknown</p>
+<p style="margin-top:14px">Live check of {N(sum(hc.values()) if hc else 0)} reported hosts: <span class="ok">{N(hc.get('SUSPENDED',0))} suspended</span> · <span class="ok">{N(hc.get('DOWN',0)+hc.get('DEAD',0)+hc.get('ORIGIN_DOWN',0)+hc.get('CONTENT_REMOVED',0)+hc.get('PARKED',0))} down</span> · {N(hc.get('FILTERED',0))} filtered (IR) · <span class="bad">{N(hc.get('UP',0))} still up</span></p>
 <p class="sub">A real takedown means domain + hosting + dead-drop + Firebase project at once; it is cat-and-mouse, but every takedown raises the attacker's cost.</p></div></div></section>
 <section id="families"><h2>Malware families</h2><p class="sub">Every submitted sample by outcome; “Benign / unrelated” means a user sent a clean file and we confirmed it. Velora alone is bigger than all other families combined</p>
 <div class="grid g2"><div class="chart"><canvas id="c_fam" aria-label="Families chart" role="img"></canvas></div><div class="chart"><canvas id="c_rep" aria-label="Reports by recipient" role="img"></canvas></div></div>
@@ -414,7 +419,7 @@ def bodies(L):
 <div class="tablewrap"><table><tr><th>Product / service</th><th>Price</th><th>Seller</th></tr>
 <tr><td>30-day Vision RAT subscription</td><td>US$80 (76 TRX)</td><td>Velora</td></tr><tr><td>“60-option remote”</td><td>5 TON (≈ US$8)</td><td>small seller</td></tr><tr><td>“Stolen top-up” tutorial</td><td>400,000 IRR</td><td>training channel</td></tr><tr><td>Spider builder</td><td>free + panel subscription</td><td>Spider</td></tr><tr><td>.click domain for a phishing kit</td><td>74 TRX</td><td>domain-selling bot</td></tr></table></div></section>"""
     # iocs
-    st_map = {"خاموش": ("خاموش", "down"), "زنده": ("زنده", "up"), "—": ("—", "—")}
+    st_map = {"خاموش": ("خاموش", "down"), "زنده": ("زنده", "up"), "مسدود": ("مسدود", "suspended"), "فیلتر": ("فیلتر (IR)", "filtered"), "—": ("—", "—")}
     ty_map = {"دامنه": ("دامنه", "domain"), "IP": ("IP", "IP"), "Firebase": ("Firebase", "Firebase")}
     ioc_rows_html = "".join(f"<tr><td><code>{html.escape(r['ioc'])}</code></td><td>{ty_map.get(r['type'], (r['type'], r['type']))[0 if fa_ else 1]}</td><td>{html.escape(FAM_EN.get(r['family'], r['family']) if not fa_ else r['family'])}</td><td>{html.escape(r['role'])}</td><td class=\"{'ok' if r['status']=='خاموش' else 'bad' if r['status']=='زنده' else ''}\">{st_map.get(r['status'], (r['status'], r['status']))[0 if fa_ else 1]}</td></tr>" for r in iocs)
     hash_rows = "".join(f"<tr><td><code>{h}</code></td><td>{html.escape(f if fa_ else FAM_EN.get(f, f))}</td><td>{html.escape(l)}</td></tr>" for h, f, l in hashes)

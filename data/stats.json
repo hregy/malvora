@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T00:34:44Z",
+ "generated": "2026-12-14T03:38:07Z",
  "samples": 219,
  "risky": 119,
  "risky_with_c2": 115,
@@ -344,17 +344,17 @@
    1
   ]
  ],
- "takedown_total": 66,
- "takedown_down": 25,
- "takedown_live": 41,
+ "takedown_total": 69,
+ "takedown_down": 24,
+ "takedown_live": 45,
  "reports_by_recipient": [
   [
    "Cloudflare",
-   18
+   20
   ],
   [
    "Dynadot",
-   14
+   16
   ],
   [
    "Namecheap",
@@ -362,7 +362,7 @@
   ],
   [
    "ArvanCloud",
-   5
+   6
   ],
   [
    "Hetzner",
@@ -438,10 +438,13 @@
   ]
  ],
  "hostcheck": {
-  "DOWN": 37,
-  "UP": 28,
-  "DEAD": 64,
-  "UNREACHABLE": 1
+  "DOWN": 16,
+  "UP": 41,
+  "CONTENT_REMOVED": 9,
+  "SUSPENDED": 49,
+  "DEAD": 18,
+  "FILTERED": 1,
+  "ORIGIN_DOWN": 1
  },
  "wallets": 32,
  "watch_targets": 252,
@@ -842,7 +845,7 @@
    "new_cards": 0
   }
  },
- "iocs": 188,
+ "iocs": 169,
  "hashes": 90,
  "families_en": [
   [

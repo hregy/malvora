@@ -6,63 +6,27 @@
    "indicator": "app.gallerycatx.site",
    "type": "domain",
    "family": "CatX",
-   "role": "C2 host",
-   "first_seen": "2026-12-07",
-   "last_check": "down",
-   "reported": "yes"
-  },
-  {
-   "indicator": "app.gallerycatx.site",
-   "type": "domain",
-   "family": "CatX",
    "role": "contacted/configured by sample",
-   "first_seen": "",
-   "last_check": "down",
+   "first_seen": "2026-12-07",
+   "last_check": "suspended",
    "reported": "yes"
   },
   {
    "indicator": "app.lokhtkon.site",
    "type": "domain",
    "family": "CatX",
-   "role": "C2 host",
-   "first_seen": "2026-12-07",
-   "last_check": "down",
-   "reported": ""
-  },
-  {
-   "indicator": "app.lokhtkon.site",
-   "type": "domain",
-   "family": "CatX",
    "role": "contacted/configured by sample",
-   "first_seen": "",
-   "last_check": "down",
+   "first_seen": "2026-12-07",
+   "last_check": "up",
    "reported": ""
   },
   {
    "indicator": "app.opencatx.click",
    "type": "domain",
    "family": "CatX",
-   "role": "C2 host",
-   "first_seen": "2026-12-07",
-   "last_check": "down",
-   "reported": "yes"
-  },
-  {
-   "indicator": "app.opencatx.click",
-   "type": "domain",
-   "family": "CatX",
    "role": "contacted/configured by sample",
-   "first_seen": "",
-   "last_check": "down",
-   "reported": "yes"
-  },
-  {
-   "indicator": "app.peykar.site",
-   "type": "domain",
-   "family": "CatX",
-   "role": "C2 host",
    "first_seen": "2026-12-07",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": "yes"
   },
   {
@@ -70,8 +34,8 @@
    "type": "domain",
    "family": "CatX",
    "role": "contacted/configured by sample",
-   "first_seen": "",
-   "last_check": "down",
+   "first_seen": "2026-12-07",
+   "last_check": "suspended",
    "reported": "yes"
   },
   {
@@ -80,7 +44,7 @@
    "family": "CatX",
    "role": "CatX C2 alt subdomain (build JSYD7FF , c76e37e7403f",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": ""
   },
   {
@@ -89,7 +53,7 @@
    "family": "CatX",
    "role": "C2 / lure host contacted or configured by sample",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": ""
   },
   {
@@ -98,7 +62,7 @@
    "family": "CatX",
    "role": "CatX C2 alt subdomain (same build)",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": ""
   },
   {
@@ -107,7 +71,7 @@
    "family": "CatX",
    "role": "C2 (fallback) + portal",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": "yes"
   },
   {
@@ -116,16 +80,7 @@
    "family": "CatX",
    "role": "CatX apex contacted directly (build , 8452f2dd6d81",
    "first_seen": "",
-   "last_check": "down",
-   "reported": "yes"
-  },
-  {
-   "indicator": "lace-honor-tablets-engage.trycloudflare.com",
-   "type": "domain",
-   "family": "CatX",
-   "role": "C2 host",
-   "first_seen": "2026-12-07",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": "yes"
   },
   {
@@ -133,8 +88,8 @@
    "type": "domain",
    "family": "CatX",
    "role": "contacted/configured by sample",
-   "first_seen": "",
-   "last_check": "down",
+   "first_seen": "2026-12-07",
+   "last_check": "dead",
    "reported": "yes"
   },
   {
@@ -143,7 +98,7 @@
    "family": "CatX",
    "role": "C2 (primary)",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "up",
    "reported": "yes"
   },
   {
@@ -152,7 +107,7 @@
    "family": "CatX",
    "role": "C2 / lure host contacted or configured by sample",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": "yes"
   },
   {
@@ -161,7 +116,7 @@
    "family": "CatX",
    "role": "C2 / lure host contacted or configured by sample",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "dead",
    "reported": ""
   },
   {
@@ -170,7 +125,7 @@
    "family": "CatX",
    "role": "C2 / lure host contacted or configured by sample",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "dead",
    "reported": ""
   },
   {
@@ -179,7 +134,7 @@
    "family": "Kivi",
    "role": "Kivi RAT secondary C2 (cert-pinned); Cloudflare, origin 143.246.136.65",
    "first_seen": "2026-12-13",
-   "last_check": "",
+   "last_check": "up",
    "reported": ""
   },
   {
@@ -188,16 +143,7 @@
    "family": "Kivi",
    "role": "Kivi RAT websocket C2 (cert-pinned); Cloudflare, origin 143.246.136.65",
    "first_seen": "2026-12-13",
-   "last_check": "",
-   "reported": ""
-  },
-  {
-   "indicator": "amirfishwork-sys.github.io",
-   "type": "domain",
-   "family": "Lebeka",
-   "role": "contacted/configured by sample",
-   "first_seen": "",
-   "last_check": "down",
+   "last_check": "up",
    "reported": ""
   },
   {
@@ -215,7 +161,7 @@
    "family": "Lebeka",
    "role": "contacted/configured by Card",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "dead",
    "reported": ""
   },
   {
@@ -224,7 +170,7 @@
    "family": "Lebeka",
    "role": "C2 base URL (b64 in dex) of build 292917b659d3 «G.A.M.E 3.E.x» eliotbc.ir, sudoport s11228",
    "first_seen": "2026-12-13",
-   "last_check": "",
+   "last_check": "suspended",
    "reported": ""
   },
   {
@@ -233,7 +179,7 @@
    "family": "Lebeka",
    "role": "link.txt = brwexi.org/app.html",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": ""
   },
   {
@@ -251,7 +197,7 @@
    "family": "Lebeka",
    "role": "contacted/configured by sample",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "dead",
    "reported": ""
   },
   {
@@ -260,7 +206,7 @@
    "family": "Lebeka",
    "role": "C2 (com matinlurd.com)(action=install/ReciveSMS)(sahame-man.apk, mcls-gov.apk",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": "yes"
   },
   {
@@ -269,7 +215,7 @@
    "family": "Lebeka",
    "role": "contacted/configured by sample",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": ""
   },
   {
@@ -278,7 +224,7 @@
    "family": "Lebeka",
    "role": "contacted/configured by sample",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": ""
   },
   {
@@ -287,7 +233,7 @@
    "family": "Lebeka",
    "role": "C2",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "dead",
    "reported": "yes"
   },
   {
@@ -296,7 +242,7 @@
    "family": "Lebeka",
    "role": "contacted/configured by sex app",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "dead",
    "reported": ""
   },
   {
@@ -305,7 +251,7 @@
    "family": "Lebeka",
    "role": "C2 — hardcoded https://okitkeeblaeli.shop/wqP8UXcyg/Received.php in (0b03d0ac…; reported t",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "dead",
    "reported": "yes"
   },
   {
@@ -314,7 +260,7 @@
    "family": "Lebeka",
    "role": "C2 (action=install/ReciveSMS)(sahame-man.apk, mcls-gov.apk",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": "yes"
   },
   {
@@ -332,7 +278,7 @@
    "family": "Lebeka",
    "role": "contacted/configured by sample",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": ""
   },
   {
@@ -341,7 +287,7 @@
    "family": "MadRAT",
    "role": "C2 / lure host contacted or configured by sample",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": ""
   },
   {
@@ -350,7 +296,7 @@
    "family": "MadRAT",
    "role": "C2 template in argoz-rat.apk",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": "yes"
   },
   {
@@ -386,7 +332,7 @@
    "family": "Velora",
    "role": "apex of C2 subdomain c978e75f17 — registered 2025-11-28 Dynadot, now parked/expiring",
    "first_seen": "2026-12-13",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -395,7 +341,7 @@
    "family": "Velora",
    "role": "contacted/configured by (d1/d2.dat",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "up",
    "reported": "yes"
   },
   {
@@ -404,7 +350,7 @@
    "family": "Velora",
    "role": "contacted/configured by (d1/d2.dat",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "up",
    "reported": "yes"
   },
   {
@@ -413,7 +359,7 @@
    "family": "Velora",
    "role": "Velora C2 (base_domain) of builds 0178cc80/df4839c9; ArvanCloud-fronted; Dynadot reg 2026-",
    "first_seen": "2026-12-13",
-   "last_check": "",
+   "last_check": "up",
    "reported": "yes"
   },
   {
@@ -422,7 +368,7 @@
    "family": "Velora",
    "role": "contacted/configured by (d1/d2.dat",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "up",
    "reported": "yes"
   },
   {
@@ -440,7 +386,7 @@
    "family": "Velora",
    "role": "Velora C2 of packed loader com.android.trust.provider (builds c458d331/d171ed03); ArvanClo",
    "first_seen": "2026-12-13",
-   "last_check": "",
+   "last_check": "up",
    "reported": "yes"
   },
   {
@@ -449,7 +395,7 @@
    "family": "Velora",
    "role": "C2 (VPN path)",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": "yes"
   },
   {
@@ -467,7 +413,7 @@
    "family": "Velora",
    "role": "C2",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": "yes"
   },
   {
@@ -476,7 +422,7 @@
    "family": "Velora",
    "role": "contacted/configured by (d1/d2.dat",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "up",
    "reported": "yes"
   },
   {
@@ -485,7 +431,7 @@
    "family": "Velora",
    "role": "contacted/configured by (d1/d2.dat",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "up",
    "reported": "yes"
   },
   {
@@ -501,17 +447,8 @@
    "indicator": "api.swiftport22.cfd",
    "type": "domain",
    "family": "Velora",
-   "role": "C2 host",
-   "first_seen": "2026-12-07",
-   "last_check": "down",
-   "reported": "yes"
-  },
-  {
-   "indicator": "api.swiftport22.cfd",
-   "type": "domain",
-   "family": "Velora",
    "role": "contacted/configured by (d1/d2.dat",
-   "first_seen": "",
+   "first_seen": "2026-12-07",
    "last_check": "down",
    "reported": "yes"
   },
@@ -521,7 +458,7 @@
    "family": "Velora",
    "role": "Velora VPN-path C2 (d2.dat) of builds 0178cc80/df4839c9; Cloudflare; Dynadot reg 2026-12-1",
    "first_seen": "2026-12-13",
-   "last_check": "",
+   "last_check": "up",
    "reported": ""
   },
   {
@@ -539,7 +476,7 @@
    "family": "Velora",
    "role": "C2 (dd.txt) of build b85841854148 «PDF» com.chvi.pool, port_id 6949ba7051a9b511929a5f53",
    "first_seen": "2026-12-13",
-   "last_check": "",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -548,16 +485,16 @@
    "family": "Velora",
    "role": "C2 vpn_domain of build com.nextwave.platform",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": ""
   },
   {
    "indicator": "c978e75f17.tc-spin.site",
    "type": "domain",
    "family": "Velora",
-   "role": "C2 host",
+   "role": "contacted/configured by ChatGPT",
    "first_seen": "2026-12-07",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": ""
   },
   {
@@ -566,7 +503,7 @@
    "family": "Velora",
    "role": "rade-*, aroosicard-*",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": "yes"
   },
   {
@@ -584,7 +521,7 @@
    "family": "Velora",
    "role": "dropper (open directory)",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": ""
   },
   {
@@ -593,7 +530,7 @@
    "family": "Velora",
    "role": "dropper (open directory)",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": "yes"
   },
   {
@@ -602,7 +539,7 @@
    "family": "Velora",
    "role": "dropper (open directory)",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": "yes"
   },
   {
@@ -611,7 +548,7 @@
    "family": "Velora",
    "role": "dropper (same page title",
    "first_seen": "",
-   "last_check": "up",
+   "last_check": "suspended",
    "reported": ""
   },
   {
@@ -620,7 +557,7 @@
    "family": "Velora",
    "role": "dropper / lure",
    "first_seen": "",
-   "last_check": "up",
+   "last_check": "suspended",
    "reported": "yes"
   },
   {
@@ -629,7 +566,7 @@
    "family": "Velora",
    "role": "phishing/lure host",
    "first_seen": "2026-12-07",
-   "last_check": "",
+   "last_check": "up",
    "reported": "yes"
   },
   {
@@ -638,7 +575,7 @@
    "family": "Velora",
    "role": "C2 / lure host contacted or configured by sample",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": ""
   },
   {
@@ -647,7 +584,7 @@
    "family": "Velora",
    "role": "dyn-r6 2026-12-10",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": ""
   },
   {
@@ -665,7 +602,7 @@
    "family": "Velora",
    "role": "Velora webview lure /mehr/rat.html (build 4aa8a521); clientHold",
    "first_seen": "2026-12-13",
-   "last_check": "",
+   "last_check": "suspended",
    "reported": ""
   },
   {
@@ -674,7 +611,7 @@
    "family": "Velora",
    "role": "Velora webview lure login.php (builds 76d31bdb/bdb52528); no DNS",
    "first_seen": "2026-12-13",
-   "last_check": "",
+   "last_check": "dead",
    "reported": ""
   },
   {
@@ -683,15 +620,6 @@
    "family": "Velora",
    "role": "phishing/lure host",
    "first_seen": "2026-12-07",
-   "last_check": "up",
-   "reported": "yes"
-  },
-  {
-   "indicator": "enfoa.work",
-   "type": "domain",
-   "family": "Velora",
-   "role": "dyn-r6 2026-12-10",
-   "first_seen": "",
    "last_check": "up",
    "reported": "yes"
   },
@@ -705,21 +633,12 @@
    "reported": ""
   },
   {
-   "indicator": "i.ytimg.com",
-   "type": "domain",
-   "family": "Velora",
-   "role": "contacted/configured by sample",
-   "first_seen": "",
-   "last_check": "down",
-   "reported": ""
-  },
-  {
    "indicator": "khidori.site",
    "type": "domain",
    "family": "Velora",
    "role": "dyn-r6 2026-12-10",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "up",
    "reported": "yes"
   },
   {
@@ -728,17 +647,8 @@
    "family": "Velora",
    "role": "phishing/lure host",
    "first_seen": "2026-12-07",
-   "last_check": "",
+   "last_check": "down",
    "reported": "yes"
-  },
-  {
-   "indicator": "lpa.ds.gsma.com",
-   "type": "domain",
-   "family": "Velora",
-   "role": "contacted/configured by sample",
-   "first_seen": "",
-   "last_check": "up",
-   "reported": ""
   },
   {
    "indicator": "namedavat.carddavat.top",
@@ -746,7 +656,7 @@
    "family": "Velora",
    "role": "dropper",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": ""
   },
   {
@@ -755,7 +665,7 @@
    "family": "Velora",
    "role": "dropper (open directory)",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": "yes"
   },
   {
@@ -773,7 +683,7 @@
    "family": "Velora",
    "role": "Velora webview phishing page /S/form.php (build 0178cc80); 85.194.246.69",
    "first_seen": "2026-12-13",
-   "last_check": "",
+   "last_check": "up",
    "reported": "yes"
   },
   {
@@ -782,7 +692,7 @@
    "family": "Velora",
    "role": "C2 (d1=d2) of com.nexo.pwqvt7lar6m, Velora-style config; FreeDNS subdomain on Hetzner 95.2",
    "first_seen": "2026-12-13",
-   "last_check": "",
+   "last_check": "up",
    "reported": "yes"
   },
   {
@@ -791,7 +701,7 @@
    "family": "Velora",
    "role": "phishing WebView",
    "first_seen": "",
-   "last_check": "up",
+   "last_check": "suspended",
    "reported": "yes"
   },
   {
@@ -800,7 +710,7 @@
    "family": "Velora",
    "role": "Velora webview phishing page /s/9/app.php (build df4839c9); 13.140.86.247, possibly compro",
    "first_seen": "2026-12-13",
-   "last_check": "",
+   "last_check": "up",
    "reported": "yes"
   },
   {
@@ -809,7 +719,7 @@
    "family": "Velora",
    "role": "distribution page (APK-to-HTML wrapper",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "up",
    "reported": "yes"
   },
   {
@@ -827,7 +737,7 @@
    "family": "Velora",
    "role": "C2 base_domain of build com.nextwave.platform",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "dead",
    "reported": ""
   },
   {
@@ -836,7 +746,7 @@
    "family": "Velora",
    "role": "contacted/configured by (d1/d2.dat",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": ""
   },
   {
@@ -845,7 +755,7 @@
    "family": "Velora",
    "role": "Velora webview phishing page /yalda (build bf2c00db); 45.93.170.66",
    "first_seen": "2026-12-13",
-   "last_check": "",
+   "last_check": "up",
    "reported": "yes"
   },
   {
@@ -863,16 +773,7 @@
    "family": "Velora",
    "role": "webview lure (…/app.php) of (port_id see dyn_runs",
    "first_seen": "",
-   "last_check": "down",
-   "reported": "yes"
-  },
-  {
-   "indicator": "3117460654.cloudylink.com",
-   "type": "domain",
-   "family": "Zirex",
-   "role": "operator's DirectAdmin panel (cloudylink hosting) seen in exfil chat",
-   "first_seen": "",
-   "last_check": "up",
+   "last_check": "suspended",
    "reported": "yes"
   },
   {
@@ -890,7 +791,7 @@
    "family": "Zirex",
    "role": "C2 — 40 TLS attempts in 4 min from Dolat_Yar.apk; apex rdomers.buzz",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "up",
    "reported": "yes"
   },
   {
@@ -899,7 +800,7 @@
    "family": "Zirex",
    "role": "phishing host from exfil chat screenshot: /Seepah/index.html (fake Bank Sepah login), /Mih",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "dead",
    "reported": ""
   },
   {
@@ -917,7 +818,7 @@
    "family": "devixor",
    "role": "HTTP C2 (clo9/telgram/*.php)",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": ""
   },
   {
@@ -944,7 +845,7 @@
    "family": "sms-lure",
    "role": "185.112.35.194",
    "first_seen": "",
-   "last_check": "up",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -953,7 +854,7 @@
    "family": "sms-lure",
    "role": "185.112.35.194",
    "first_seen": "",
-   "last_check": "up",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -962,7 +863,7 @@
    "family": "sms-lure",
    "role": "C2 (license.txt)",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": ""
   },
   {
@@ -971,7 +872,7 @@
    "family": "sms-lure",
    "role": "185.112.35.194",
    "first_seen": "",
-   "last_check": "up",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -980,7 +881,7 @@
    "family": "sms-lure",
    "role": "config host (url.txt/code.txt)",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": ""
   },
   {
@@ -989,7 +890,7 @@
    "family": "sms-lure",
    "role": "C2 (domain.txt/license.txt/recive.php)",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": ""
   },
   {
@@ -998,7 +899,7 @@
    "family": "sms-lure",
    "role": "185.112.35.194",
    "first_seen": "",
-   "last_check": "up",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -1007,34 +908,7 @@
    "family": "sms-lure",
    "role": "C2 / lure host contacted or configured by sample",
    "first_seen": "",
-   "last_check": "up",
-   "reported": ""
-  },
-  {
-   "indicator": "api.hivepanel.site",
-   "type": "domain",
-   "family": "unattributed",
-   "role": "remote-config/monetisation panel POST /enc/SuperGram/Config.php over plain HTTP (org.telgr",
-   "first_seen": "",
-   "last_check": "up",
-   "reported": ""
-  },
-  {
-   "indicator": "api.telegram.org",
-   "type": "domain",
-   "family": "unattributed",
-   "role": "contacted/configured by sample",
-   "first_seen": "",
-   "last_check": "up",
-   "reported": ""
-  },
-  {
-   "indicator": "apksam.com",
-   "type": "domain",
-   "family": "unattributed",
-   "role": "contacted/configured by InstaPro ♚",
-   "first_seen": "",
-   "last_check": "up",
+   "last_check": "down",
    "reported": ""
   },
   {
@@ -1043,7 +917,7 @@
    "family": "unattributed",
    "role": "lure   — meanshiti.lat template",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "dead",
    "reported": "yes"
   },
   {
@@ -1052,17 +926,17 @@
    "family": "unattributed",
    "role": "asnkari-cpanel-installer: download.php serves RAT APK + admin panel",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": "yes"
   },
   {
-   "indicator": "b.i.instagram.com",
+   "indicator": "atomicwallet.st",
    "type": "domain",
    "family": "unattributed",
-   "role": "contacted/configured by InstaPro ♚",
-   "first_seen": "",
-   "last_check": "down",
-   "reported": ""
+   "role": "clone of atomicwallet.io; Cloudflare; .st no RDAP",
+   "first_seen": "2026-12-13",
+   "last_check": "up",
+   "reported": "yes"
   },
   {
    "indicator": "bmqe.click",
@@ -1070,17 +944,17 @@
    "family": "unattributed",
    "role": "form collecting national ID/phone/name; URL padded with ZWNJ (msg 1466/1467)",
    "first_seen": "",
-   "last_check": "",
+   "last_check": "filtered-ir",
    "reported": "yes"
   },
   {
-   "indicator": "c978e75f17.tc-spin.site",
+   "indicator": "chekgez.pro",
    "type": "domain",
    "family": "unattributed",
-   "role": "contacted/configured by ChatGPT",
-   "first_seen": "",
-   "last_check": "down",
-   "reported": ""
+   "role": "gas-bill payment phishing; 116.203.167.198 Hetzner",
+   "first_seen": "2026-12-13",
+   "last_check": "up",
+   "reported": "yes"
   },
   {
    "indicator": "divar.lol",
@@ -1088,7 +962,7 @@
    "family": "unattributed",
    "role": "fake Divar 'download new version' page seen in bot report #23 screenshot (…/FFge4/); regis",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "dead",
    "reported": "yes"
   },
   {
@@ -1106,6 +980,15 @@
    "family": "unattributed",
    "role": "'sendo' SMS-gateway cPanel (etebarami-sms-gateway v0.5-0.7) — bulk SMS lure sending for ph",
    "first_seen": "",
+   "last_check": "dead",
+   "reported": "yes"
+  },
+  {
+   "indicator": "eznplvn.org",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "fake tax-authority payment page; Namecheap; now 85.9.106.169 Pishgaman (left Cloudflare)",
+   "first_seen": "2026-12-13",
    "last_check": "down",
    "reported": "yes"
   },
@@ -1119,30 +1002,12 @@
    "reported": "yes"
   },
   {
-   "indicator": "googfilmazappfordownfilmmedis.xyz",
-   "type": "domain",
-   "family": "unattributed",
-   "role": "contacted/configured by sample",
-   "first_seen": "",
-   "last_check": "up",
-   "reported": ""
-  },
-  {
    "indicator": "hamrah-tejarat.ml",
    "type": "domain",
    "family": "unattributed",
    "role": "contacted/configured by sample",
    "first_seen": "",
-   "last_check": "down",
-   "reported": ""
-  },
-  {
-   "indicator": "hibody.sbs",
-   "type": "domain",
-   "family": "unattributed",
-   "role": "contacted by EmpireBestTv 48113717ed36 (React Native); relation to iradl.ca unverified",
-   "first_seen": "",
-   "last_check": "up",
+   "last_check": "suspended",
    "reported": ""
   },
   {
@@ -1169,7 +1034,7 @@
    "family": "unattributed",
    "role": "C2: /botup/index.php?device_id= + /botup/uploader.php (SMS/contacts upload); panel usernam",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": "yes"
   },
   {
@@ -1178,7 +1043,7 @@
    "family": "unattributed",
    "role": "phishing/lure host",
    "first_seen": "2026-12-07",
-   "last_check": "",
+   "last_check": "down",
    "reported": "yes"
   },
   {
@@ -1196,7 +1061,16 @@
    "family": "unattributed",
    "role": "meta-refresh target of .xht/.htm (report #1093, msgs 422/1204",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
+   "reported": "yes"
+  },
+  {
+   "indicator": "sibche.org",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "/app/trust/v2.358492.php fake Trust Wallet download; NameSilo, Cloudflare",
+   "first_seen": "2026-12-13",
+   "last_check": "up",
    "reported": "yes"
   },
   {
@@ -1205,7 +1079,7 @@
    "family": "unattributed",
    "role": "contacted/configured by sample",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": ""
   },
   {
@@ -1214,7 +1088,7 @@
    "family": "unattributed",
    "role": "C2 of fake-Divar SMS stealer 26f883dc5164 (see dyn requests)",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": "yes"
   },
   {
@@ -1223,7 +1097,7 @@
    "family": "unattributed",
    "role": "mail.topv1.sbs (VT",
    "first_seen": "",
-   "last_check": "up",
+   "last_check": "suspended",
    "reported": ""
   },
   {
@@ -1232,17 +1106,17 @@
    "family": "unattributed",
    "role": "domain chosen in a gateway purchase invoice posted in ch2 (CHG-20261208-76C49, 16$ TRX to ",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": ""
   },
   {
-   "indicator": "watsbplus.com",
+   "indicator": "verifycenters.help",
    "type": "domain",
    "family": "unattributed",
-   "role": "contacted/configured by InstaPro ♚",
-   "first_seen": "",
+   "role": "seed-phrase \"wallet verification\" page pushed by @trastwalletfarsi/@irsupportive; Dynadot;",
+   "first_seen": "2026-12-13",
    "last_check": "up",
-   "reported": ""
+   "reported": "yes"
   },
   {
    "indicator": "yadegary.top",
@@ -1254,31 +1128,13 @@
    "reported": "yes"
   },
   {
-   "indicator": "z-p42.graph.instagram.com",
-   "type": "domain",
-   "family": "unattributed",
-   "role": "contacted/configured by InstaPro ♚",
-   "first_seen": "",
-   "last_check": "up",
-   "reported": ""
-  },
-  {
    "indicator": "alokosnnt.xyz",
    "type": "domain",
    "family": "xnotice",
    "role": "C2 (stage-2, dead-drop target)",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "suspended",
    "reported": "yes"
-  },
-  {
-   "indicator": "api.cloudflare.com",
-   "type": "domain",
-   "family": "xnotice",
-   "role": "core.txt",
-   "first_seen": "",
-   "last_check": "up",
-   "reported": ""
   },
   {
    "indicator": "bot.eshoptell.com",
@@ -1290,39 +1146,12 @@
    "reported": ""
   },
   {
-   "indicator": "e3dlir.online",
-   "type": "domain",
-   "family": "xnotice",
-   "role": "candidate: 'Adl Iran' themed phishing",
-   "first_seen": "",
-   "last_check": "up",
-   "reported": ""
-  },
-  {
-   "indicator": "edl1ir.online",
-   "type": "domain",
-   "family": "xnotice",
-   "role": "candidate: 'Adl Iran' themed phishing (sign.php)",
-   "first_seen": "",
-   "last_check": "down",
-   "reported": ""
-  },
-  {
-   "indicator": "eiiedl01.online",
-   "type": "domain",
-   "family": "xnotice",
-   "role": "candidate: 'Adl Iran' themed phishing",
-   "first_seen": "",
-   "last_check": "down",
-   "reported": ""
-  },
-  {
    "indicator": "pro.ani-cloud.top",
    "type": "domain",
    "family": "xnotice",
    "role": "VT resolutions",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "dead",
    "reported": ""
   },
   {
@@ -1560,15 +1389,6 @@
    "reported": ""
   },
   {
-   "indicator": "45.90.237.73",
-   "type": "ipv4",
-   "family": "CatX",
-   "role": "possible CatX backend origin (/catx/Received.php over HTTP)",
-   "first_seen": "",
-   "last_check": "down",
-   "reported": ""
-  },
-  {
    "indicator": "156.253.5.175",
    "type": "ipv4",
    "family": "Lebeka",
@@ -1582,15 +1402,6 @@
    "type": "ipv4",
    "family": "Velora",
    "role": "dyn-r6 2026-12-10",
-   "first_seen": "",
-   "last_check": "up",
-   "reported": "yes"
-  },
-  {
-   "indicator": "194.36.191.196",
-   "type": "ipv4",
-   "family": "Velora",
-   "role": "shared cPanel host of dropper domains",
    "first_seen": "",
    "last_check": "up",
    "reported": "yes"

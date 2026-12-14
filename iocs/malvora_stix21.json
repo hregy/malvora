@@ -16,39 +16,7 @@
     "malicious-activity",
     "CatX"
    ],
-   "description": "C2 host"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--c98b1025-c5ea-5928-b280-9557c12f5662",
-   "created": "2026-12-14T00:00:00Z",
-   "modified": "2026-12-14T00:00:00Z",
-   "name": "CatX domain",
-   "pattern": "[domain-name:value = 'app.gallerycatx.site']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-14T00:00:00Z",
-   "labels": [
-    "malicious-activity",
-    "CatX"
-   ],
    "description": "contacted/configured by sample"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--0f17a84e-8529-5c5c-8bf3-7407673c53e5",
-   "created": "2026-12-14T00:00:00Z",
-   "modified": "2026-12-14T00:00:00Z",
-   "name": "CatX domain",
-   "pattern": "[domain-name:value = 'app.lokhtkon.site']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-14T00:00:00Z",
-   "labels": [
-    "malicious-activity",
-    "CatX"
-   ],
-   "description": "C2 host"
   },
   {
    "type": "indicator",
@@ -80,39 +48,7 @@
     "malicious-activity",
     "CatX"
    ],
-   "description": "C2 host"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--142befc0-41d2-5b96-b582-e34147f65440",
-   "created": "2026-12-14T00:00:00Z",
-   "modified": "2026-12-14T00:00:00Z",
-   "name": "CatX domain",
-   "pattern": "[domain-name:value = 'app.opencatx.click']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-14T00:00:00Z",
-   "labels": [
-    "malicious-activity",
-    "CatX"
-   ],
    "description": "contacted/configured by sample"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--04a7ef06-2b94-5fa2-a5b4-64209fa8082c",
-   "created": "2026-12-14T00:00:00Z",
-   "modified": "2026-12-14T00:00:00Z",
-   "name": "CatX domain",
-   "pattern": "[domain-name:value = 'app.peykar.site']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-14T00:00:00Z",
-   "labels": [
-    "malicious-activity",
-    "CatX"
-   ],
-   "description": "C2 host"
   },
   {
    "type": "indicator",
@@ -209,22 +145,6 @@
     "CatX"
    ],
    "description": "CatX apex contacted directly (build , 8452f2dd6d81"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--67163dbd-3c27-58e7-b478-1fe602ca13fd",
-   "created": "2026-12-14T00:00:00Z",
-   "modified": "2026-12-14T00:00:00Z",
-   "name": "CatX domain",
-   "pattern": "[domain-name:value = 'lace-honor-tablets-engage.trycloudflare.com']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-14T00:00:00Z",
-   "labels": [
-    "malicious-activity",
-    "CatX"
-   ],
-   "description": "C2 host"
   },
   {
    "type": "indicator",
@@ -337,22 +257,6 @@
     "Kivi"
    ],
    "description": "Kivi RAT websocket C2 (cert-pinned); Cloudflare, origin 143.246.136.65"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--24722997-40eb-57ef-8263-6c3c9854aed0",
-   "created": "2026-12-14T00:00:00Z",
-   "modified": "2026-12-14T00:00:00Z",
-   "name": "Lebeka domain",
-   "pattern": "[domain-name:value = 'amirfishwork-sys.github.io']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-14T00:00:00Z",
-   "labels": [
-    "malicious-activity",
-    "Lebeka"
-   ],
-   "description": "contacted/configured by sample"
   },
   {
    "type": "indicator",
@@ -896,22 +800,6 @@
     "malicious-activity",
     "Velora"
    ],
-   "description": "C2 host"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--fa3ec7e2-d283-5dbe-bd65-2108aa938613",
-   "created": "2026-12-14T00:00:00Z",
-   "modified": "2026-12-14T00:00:00Z",
-   "name": "Velora domain",
-   "pattern": "[domain-name:value = 'api.swiftport22.cfd']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-14T00:00:00Z",
-   "labels": [
-    "malicious-activity",
-    "Velora"
-   ],
    "description": "contacted/configured by (d1/d2.dat"
   },
   {
@@ -992,7 +880,7 @@
     "malicious-activity",
     "Velora"
    ],
-   "description": "C2 host"
+   "description": "contacted/configured by ChatGPT"
   },
   {
    "type": "indicator",
@@ -1221,22 +1109,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--39f3b974-b333-5a9f-9d21-9e2f79701bd6",
-   "created": "2026-12-14T00:00:00Z",
-   "modified": "2026-12-14T00:00:00Z",
-   "name": "Velora domain",
-   "pattern": "[domain-name:value = 'enfoa.work']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-14T00:00:00Z",
-   "labels": [
-    "malicious-activity",
-    "Velora"
-   ],
-   "description": "dyn-r6 2026-12-10"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--d13b8e9c-90bf-51a6-80b5-61eba83b65c7",
    "created": "2026-12-14T00:00:00Z",
    "modified": "2026-12-14T00:00:00Z",
@@ -1249,22 +1121,6 @@
     "Velora"
    ],
    "description": "co-hosted with zmcup.sbs (urlscan) \u2014 likely sibling webview lure; unverified"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--49b23288-3dcb-5269-a345-8672eecaa741",
-   "created": "2026-12-14T00:00:00Z",
-   "modified": "2026-12-14T00:00:00Z",
-   "name": "Velora domain",
-   "pattern": "[domain-name:value = 'i.ytimg.com']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-14T00:00:00Z",
-   "labels": [
-    "malicious-activity",
-    "Velora"
-   ],
-   "description": "contacted/configured by sample"
   },
   {
    "type": "indicator",
@@ -1297,22 +1153,6 @@
     "Velora"
    ],
    "description": "phishing/lure host"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--c8c88658-62fe-5b0b-8588-ec05af4e0fc1",
-   "created": "2026-12-14T00:00:00Z",
-   "modified": "2026-12-14T00:00:00Z",
-   "name": "Velora domain",
-   "pattern": "[domain-name:value = 'lpa.ds.gsma.com']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-14T00:00:00Z",
-   "labels": [
-    "malicious-activity",
-    "Velora"
-   ],
-   "description": "contacted/configured by sample"
   },
   {
    "type": "indicator",
@@ -1537,22 +1377,6 @@
     "Velora"
    ],
    "description": "webview lure (\u2026/app.php) of (port_id see dyn_runs"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--840f4101-e89a-59d7-af4d-25a70d69b392",
-   "created": "2026-12-14T00:00:00Z",
-   "modified": "2026-12-14T00:00:00Z",
-   "name": "Zirex domain",
-   "pattern": "[domain-name:value = '3117460654.cloudylink.com']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-14T00:00:00Z",
-   "labels": [
-    "malicious-activity",
-    "Zirex"
-   ],
-   "description": "operator's DirectAdmin panel (cloudylink hosting) seen in exfil chat"
   },
   {
    "type": "indicator",
@@ -1797,54 +1621,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--a70f62f5-e341-515a-b895-d9c1a682ff25",
-   "created": "2026-12-14T00:00:00Z",
-   "modified": "2026-12-14T00:00:00Z",
-   "name": "unattributed domain",
-   "pattern": "[domain-name:value = 'api.hivepanel.site']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-14T00:00:00Z",
-   "labels": [
-    "malicious-activity",
-    "unattributed"
-   ],
-   "description": "remote-config/monetisation panel POST /enc/SuperGram/Config.php over plain HTTP (org.telgr"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--070b70d3-1c6d-5b35-858b-e042151f34a7",
-   "created": "2026-12-14T00:00:00Z",
-   "modified": "2026-12-14T00:00:00Z",
-   "name": "unattributed domain",
-   "pattern": "[domain-name:value = 'api.telegram.org']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-14T00:00:00Z",
-   "labels": [
-    "malicious-activity",
-    "unattributed"
-   ],
-   "description": "contacted/configured by sample"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--99785084-0ca2-5a42-8cef-aaa4889ef444",
-   "created": "2026-12-14T00:00:00Z",
-   "modified": "2026-12-14T00:00:00Z",
-   "name": "unattributed domain",
-   "pattern": "[domain-name:value = 'apksam.com']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-14T00:00:00Z",
-   "labels": [
-    "malicious-activity",
-    "unattributed"
-   ],
-   "description": "contacted/configured by InstaPro \u265a"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--279b528b-5ba6-5118-9f39-957332b0fba5",
    "created": "2026-12-14T00:00:00Z",
    "modified": "2026-12-14T00:00:00Z",
@@ -1877,18 +1653,18 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--e62cba84-1ff9-5f81-ad27-c01fd6277b43",
+   "id": "indicator--21fe2800-9d6e-52b9-a275-3a9b9efd90f7",
    "created": "2026-12-14T00:00:00Z",
    "modified": "2026-12-14T00:00:00Z",
    "name": "unattributed domain",
-   "pattern": "[domain-name:value = 'b.i.instagram.com']",
+   "pattern": "[domain-name:value = 'atomicwallet.st']",
    "pattern_type": "stix",
    "valid_from": "2026-12-14T00:00:00Z",
    "labels": [
     "malicious-activity",
     "unattributed"
    ],
-   "description": "contacted/configured by InstaPro \u265a"
+   "description": "clone of atomicwallet.io; Cloudflare; .st no RDAP"
   },
   {
    "type": "indicator",
@@ -1909,18 +1685,18 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--50e27428-3d42-51d9-be7e-c23247995cd6",
+   "id": "indicator--173d7ebb-f332-582c-ab96-d96a24d88818",
    "created": "2026-12-14T00:00:00Z",
    "modified": "2026-12-14T00:00:00Z",
    "name": "unattributed domain",
-   "pattern": "[domain-name:value = 'c978e75f17.tc-spin.site']",
+   "pattern": "[domain-name:value = 'chekgez.pro']",
    "pattern_type": "stix",
    "valid_from": "2026-12-14T00:00:00Z",
    "labels": [
     "malicious-activity",
     "unattributed"
    ],
-   "description": "contacted/configured by ChatGPT"
+   "description": "gas-bill payment phishing; 116.203.167.198 Hetzner"
   },
   {
    "type": "indicator",
@@ -1973,6 +1749,22 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--efb18e66-d157-5375-8b93-bd8b53d4e470",
+   "created": "2026-12-14T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'eznplvn.org']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-14T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "fake tax-authority payment page; Namecheap; now 85.9.106.169 Pishgaman (left Cloudflare)"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--a7e6a443-522f-57b1-bdd6-9477213957ec",
    "created": "2026-12-14T00:00:00Z",
    "modified": "2026-12-14T00:00:00Z",
@@ -1989,22 +1781,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--cc54edc1-8863-5753-bd50-1d878774aa65",
-   "created": "2026-12-14T00:00:00Z",
-   "modified": "2026-12-14T00:00:00Z",
-   "name": "unattributed domain",
-   "pattern": "[domain-name:value = 'googfilmazappfordownfilmmedis.xyz']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-14T00:00:00Z",
-   "labels": [
-    "malicious-activity",
-    "unattributed"
-   ],
-   "description": "contacted/configured by sample"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--de0e3291-6618-54fc-91fe-fef2064a3aa8",
    "created": "2026-12-14T00:00:00Z",
    "modified": "2026-12-14T00:00:00Z",
@@ -2017,22 +1793,6 @@
     "unattributed"
    ],
    "description": "contacted/configured by sample"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--0e5681ea-a4f2-5222-8c03-ae6dd4bf8dc4",
-   "created": "2026-12-14T00:00:00Z",
-   "modified": "2026-12-14T00:00:00Z",
-   "name": "unattributed domain",
-   "pattern": "[domain-name:value = 'hibody.sbs']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-14T00:00:00Z",
-   "labels": [
-    "malicious-activity",
-    "unattributed"
-   ],
-   "description": "contacted by EmpireBestTv 48113717ed36 (React Native); relation to iradl.ca unverified"
   },
   {
    "type": "indicator",
@@ -2133,6 +1893,22 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--edabe2c0-0083-5fa7-98f7-3954a5530439",
+   "created": "2026-12-14T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'sibche.org']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-14T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "/app/trust/v2.358492.php fake Trust Wallet download; NameSilo, Cloudflare"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--a62284e9-5324-544e-8842-c1220b7e4c0a",
    "created": "2026-12-14T00:00:00Z",
    "modified": "2026-12-14T00:00:00Z",
@@ -2197,18 +1973,18 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--e1a777e0-f8e0-5f35-a868-8cfb31a41582",
+   "id": "indicator--435e55ee-7dd7-543d-9826-bcf33132d98e",
    "created": "2026-12-14T00:00:00Z",
    "modified": "2026-12-14T00:00:00Z",
    "name": "unattributed domain",
-   "pattern": "[domain-name:value = 'watsbplus.com']",
+   "pattern": "[domain-name:value = 'verifycenters.help']",
    "pattern_type": "stix",
    "valid_from": "2026-12-14T00:00:00Z",
    "labels": [
     "malicious-activity",
     "unattributed"
    ],
-   "description": "contacted/configured by InstaPro \u265a"
+   "description": "seed-phrase \"wallet verification\" page pushed by @trastwalletfarsi/@irsupportive; Dynadot;"
   },
   {
    "type": "indicator",
@@ -2229,22 +2005,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--910102d3-949a-56d7-af6b-24fbda41c807",
-   "created": "2026-12-14T00:00:00Z",
-   "modified": "2026-12-14T00:00:00Z",
-   "name": "unattributed domain",
-   "pattern": "[domain-name:value = 'z-p42.graph.instagram.com']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-14T00:00:00Z",
-   "labels": [
-    "malicious-activity",
-    "unattributed"
-   ],
-   "description": "contacted/configured by InstaPro \u265a"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--e2199f58-3804-5b38-9c45-00a37647059c",
    "created": "2026-12-14T00:00:00Z",
    "modified": "2026-12-14T00:00:00Z",
@@ -2261,22 +2021,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--593a6223-54ce-5679-b150-0a4bf9ec3efe",
-   "created": "2026-12-14T00:00:00Z",
-   "modified": "2026-12-14T00:00:00Z",
-   "name": "xnotice domain",
-   "pattern": "[domain-name:value = 'api.cloudflare.com']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-14T00:00:00Z",
-   "labels": [
-    "malicious-activity",
-    "xnotice"
-   ],
-   "description": "core.txt"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--40594161-1c10-56e6-ac18-22d8f504a3a7",
    "created": "2026-12-14T00:00:00Z",
    "modified": "2026-12-14T00:00:00Z",
@@ -2289,54 +2033,6 @@
     "xnotice"
    ],
    "description": "VT resolutions"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--ff6625a1-b4c0-592f-b1b0-0a4fbdcfab63",
-   "created": "2026-12-14T00:00:00Z",
-   "modified": "2026-12-14T00:00:00Z",
-   "name": "xnotice domain",
-   "pattern": "[domain-name:value = 'e3dlir.online']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-14T00:00:00Z",
-   "labels": [
-    "malicious-activity",
-    "xnotice"
-   ],
-   "description": "candidate: 'Adl Iran' themed phishing"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--9ed6bbe2-806a-50cd-8d9f-90a92b1df0b0",
-   "created": "2026-12-14T00:00:00Z",
-   "modified": "2026-12-14T00:00:00Z",
-   "name": "xnotice domain",
-   "pattern": "[domain-name:value = 'edl1ir.online']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-14T00:00:00Z",
-   "labels": [
-    "malicious-activity",
-    "xnotice"
-   ],
-   "description": "candidate: 'Adl Iran' themed phishing (sign.php)"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--66dcdc2d-3b71-57eb-aa5c-b7c86451beed",
-   "created": "2026-12-14T00:00:00Z",
-   "modified": "2026-12-14T00:00:00Z",
-   "name": "xnotice domain",
-   "pattern": "[domain-name:value = 'eiiedl01.online']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-14T00:00:00Z",
-   "labels": [
-    "malicious-activity",
-    "xnotice"
-   ],
-   "description": "candidate: 'Adl Iran' themed phishing"
   },
   {
    "type": "indicator",
@@ -2421,22 +2117,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--d619a260-a487-54e0-b687-889182e7589b",
-   "created": "2026-12-14T00:00:00Z",
-   "modified": "2026-12-14T00:00:00Z",
-   "name": "CatX ipv4",
-   "pattern": "[ipv4-addr:value = '45.90.237.73']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-14T00:00:00Z",
-   "labels": [
-    "malicious-activity",
-    "CatX"
-   ],
-   "description": "possible CatX backend origin (/catx/Received.php over HTTP)"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--fcf00e92-169f-58ac-a9c1-712c06df2dbc",
    "created": "2026-12-14T00:00:00Z",
    "modified": "2026-12-14T00:00:00Z",
@@ -2465,22 +2145,6 @@
     "Velora"
    ],
    "description": "dyn-r6 2026-12-10"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--8889b148-636e-5151-af10-cdad94f13817",
-   "created": "2026-12-14T00:00:00Z",
-   "modified": "2026-12-14T00:00:00Z",
-   "name": "Velora ipv4",
-   "pattern": "[ipv4-addr:value = '194.36.191.196']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-14T00:00:00Z",
-   "labels": [
-    "malicious-activity",
-    "Velora"
-   ],
-   "description": "shared cPanel host of dropper domains"
   },
   {
    "type": "indicator",
