@@ -332,7 +332,7 @@
    "family": "Velora",
    "role": "contacted/configured by (d1/d2.dat",
    "first_seen": "",
-   "last_check": "up",
+   "last_check": "down",
    "reported": "yes"
   },
   {
@@ -341,7 +341,7 @@
    "family": "Velora",
    "role": "contacted/configured by (d1/d2.dat",
    "first_seen": "",
-   "last_check": "up",
+   "last_check": "down",
    "reported": "yes"
   },
   {
@@ -350,7 +350,7 @@
    "family": "Velora",
    "role": "Velora C2 (base_domain) of builds 0178cc80/df4839c9; ArvanCloud-fronted; Dynadot reg 2026-",
    "first_seen": "2026-12-13",
-   "last_check": "up",
+   "last_check": "down",
    "reported": "yes"
   },
   {
@@ -359,7 +359,7 @@
    "family": "Velora",
    "role": "contacted/configured by (d1/d2.dat",
    "first_seen": "",
-   "last_check": "up",
+   "last_check": "down",
    "reported": "yes"
   },
   {
@@ -377,7 +377,7 @@
    "family": "Velora",
    "role": "Velora C2 of packed loader com.android.trust.provider (builds c458d331/d171ed03); ArvanClo",
    "first_seen": "2026-12-13",
-   "last_check": "up",
+   "last_check": "down",
    "reported": "yes"
   },
   {
@@ -422,7 +422,7 @@
    "family": "Velora",
    "role": "contacted/configured by (d1/d2.dat",
    "first_seen": "",
-   "last_check": "up",
+   "last_check": "down",
    "reported": "yes"
   },
   {
@@ -719,7 +719,7 @@
    "family": "Velora",
    "role": "C2 (random-label subdomain, same scheme as c978e75f17.tc-spin.site); build 823207bc4359",
    "first_seen": "",
-   "last_check": "up",
+   "last_check": "down",
    "reported": "yes"
   },
   {
@@ -827,7 +827,7 @@
    "family": "funytun",
    "role": "C2 (pinned TLS); reached via app-side Cloudflare edge-IP scanner (shared_prefs/cf_endpoint",
    "first_seen": "",
-   "last_check": "up",
+   "last_check": "suspended",
    "reported": "yes"
   },
   {
@@ -935,7 +935,7 @@
    "family": "unattributed",
    "role": "form collecting national ID/phone/name; URL padded with ZWNJ (msg 1466/1467)",
    "first_seen": "",
-   "last_check": "filtered-ir",
+   "last_check": "down",
    "reported": "yes"
   },
   {
@@ -989,7 +989,7 @@
    "family": "unattributed",
    "role": "web shop (?p=wallet, USDT TRC20 deposits to TKeJiZw1rYyg9QRPdvKpLb3gyA2DQYDLcF, 123 member",
    "first_seen": "",
-   "last_check": "up",
+   "last_check": "dead",
    "reported": "yes"
   },
   {
