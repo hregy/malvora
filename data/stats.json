@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T15:33:45Z",
- "samples": 219,
+ "generated": "2026-12-14T16:03:23Z",
+ "samples": 220,
  "risky": 119,
  "risky_with_c2": 115,
  "families": [
@@ -73,13 +73,18 @@
    "2026-12-13",
    28,
    219
+  ],
+  [
+   "2026-12-14",
+   1,
+   220
   ]
  ],
- "infra_total": 240,
+ "infra_total": 243,
  "infra_kinds": [
   [
    "domain",
-   179
+   181
   ],
   [
    "firebase",
@@ -144,6 +149,10 @@
   [
    "wallet",
    1
+  ],
+  [
+   "ipv4",
+   1
   ]
  ],
  "infra_families": [
@@ -157,7 +166,7 @@
   ],
   [
    "Lebeka",
-   21
+   24
   ],
   [
    "xnotice / Netix",
@@ -368,9 +377,9 @@
    1
   ]
  ],
- "takedown_total": 69,
+ "takedown_total": 70,
  "takedown_down": 32,
- "takedown_live": 37,
+ "takedown_live": 38,
  "reports_by_recipient": [
   [
    "Cloudflare",
@@ -463,7 +472,7 @@
  ],
  "hostcheck": {
   "DOWN": 25,
-  "UP": 34,
+  "UP": 35,
   "CONTENT_REMOVED": 9,
   "SUSPENDED": 50,
   "DEAD": 19,
@@ -868,8 +877,8 @@
    "new_cards": 0
   }
  },
- "iocs": 157,
- "hashes": 90,
+ "iocs": 160,
+ "hashes": 91,
  "families_en": [
   [
    "Benign / unrelated",

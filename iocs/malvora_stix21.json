@@ -501,6 +501,38 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--355ca977-08eb-5671-9078-4281b72cfa83",
+   "created": "2026-12-14T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "name": "Lebeka domain",
+   "pattern": "[domain-name:value = 'weisoza.shop']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-14T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ],
+   "description": "apex of lure host wekl.weisoza.shop"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4a345a5b-3e5f-5551-9a17-be71d0c1c8b0",
+   "created": "2026-12-14T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "name": "Lebeka domain",
+   "pattern": "[domain-name:value = 'wekl.weisoza.shop']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-14T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ],
+   "description": "APK download page hxxps://wekl.weisoza.shop/1/ serving Lebeka-97111.apk (ad8e2cfd0060\u2026); r"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--34df53c7-6051-5a68-a5e9-3c2455628365",
    "created": "2026-12-14T00:00:00Z",
    "modified": "2026-12-14T00:00:00Z",
@@ -2101,6 +2133,22 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--1be0ce67-cf88-5454-91e2-300a9423fa70",
+   "created": "2026-12-14T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "name": "Lebeka ipv4",
+   "pattern": "[ipv4-addr:value = '185.179.152.144']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-14T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ],
+   "description": "A record of wekl.weisoza.shop at time of acquisition (nginx 403 on /)"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--c7482821-38b4-5c51-a2ae-74d52c9b0813",
    "created": "2026-12-14T00:00:00Z",
    "modified": "2026-12-14T00:00:00Z",
@@ -2995,6 +3043,21 @@
    "modified": "2026-12-14T00:00:00Z",
    "name": "Lebeka APK",
    "pattern": "[file:hashes.'SHA-256' = 'ad1b3f0ec983f18804ca23473b868d1a7ce9cfe1bfc034b8725c32bc3d12fb7d']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-14T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--980d16a3-aaf8-5957-9224-aff3ef88f73c",
+   "created": "2026-12-14T00:00:00Z",
+   "modified": "2026-12-14T00:00:00Z",
+   "name": "Lebeka APK",
+   "pattern": "[file:hashes.'SHA-256' = 'ad8e2cfd00600f0719edd0dc47adde987c17d747b0a7d2931fe3c9d766b622b2']",
    "pattern_type": "stix",
    "valid_from": "2026-12-14T00:00:00Z",
    "labels": [

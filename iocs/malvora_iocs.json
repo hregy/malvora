@@ -282,6 +282,24 @@
    "reported": ""
   },
   {
+   "indicator": "weisoza.shop",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "apex of lure host wekl.weisoza.shop",
+   "first_seen": "2026-12-14",
+   "last_check": "",
+   "reported": "yes"
+  },
+  {
+   "indicator": "wekl.weisoza.shop",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "APK download page hxxps://wekl.weisoza.shop/1/ serving Lebeka-97111.apk (ad8e2cfd0060…); r",
+   "first_seen": "2026-12-14",
+   "last_check": "up",
+   "reported": "yes"
+  },
+  {
    "indicator": "s.shokolati.pro",
    "type": "domain",
    "family": "MadRAT",
@@ -1380,6 +1398,15 @@
    "reported": "yes"
   },
   {
+   "indicator": "185.179.152.144",
+   "type": "ipv4",
+   "family": "Lebeka",
+   "role": "A record of wekl.weisoza.shop at time of acquisition (nginx 403 on /)",
+   "first_seen": "2026-12-14",
+   "last_check": "",
+   "reported": "yes"
+  },
+  {
    "indicator": "159.223.209.173",
    "type": "ipv4",
    "family": "Velora",
@@ -1779,6 +1806,12 @@
    "family": "Lebeka",
    "package": "com.android.trust.provider",
    "label": "مراسم سوگواری"
+  },
+  {
+   "sha256": "ad8e2cfd00600f0719edd0dc47adde987c17d747b0a7d2931fe3c9d766b622b2",
+   "family": "Lebeka",
+   "package": "com.android.trust.provider",
+   "label": "[adult video-call lure]"
   },
   {
    "sha256": "b29f9f83ca1d8e890d9dbb15c57caf128d4b9877fa0d678adc66aa706861c0d8",
