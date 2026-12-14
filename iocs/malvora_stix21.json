@@ -2121,7 +2121,7 @@
    "created": "2026-12-14T00:00:00Z",
    "modified": "2026-12-14T00:00:00Z",
    "name": "unattributed ipv4",
-   "pattern": "[ipv4-addr:value = '91.107.138.215']",
+   "pattern": "[ipv4-addr:value = '91.107.138.215' AND network-traffic:dst_port = 9987]",
    "pattern_type": "stix",
    "valid_from": "2026-12-14T00:00:00Z",
    "labels": [
@@ -2137,7 +2137,7 @@
    "created": "2026-12-14T00:00:00Z",
    "modified": "2026-12-14T00:00:00Z",
    "name": "unattributed ipv4",
-   "pattern": "[ipv4-addr:value = '91.107.253.225']",
+   "pattern": "[ipv4-addr:value = '91.107.253.225' AND network-traffic:dst_port = 8080]",
    "pattern_type": "stix",
    "valid_from": "2026-12-14T00:00:00Z",
    "labels": [
