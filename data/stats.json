@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T14:42:51Z",
- "samples": 222,
+ "generated": "2026-12-16T22:49:38Z",
+ "samples": 271,
  "risky": 119,
  "risky_with_c2": 115,
  "families": [
@@ -81,15 +81,15 @@
   ],
   [
    "2026-12-16",
-   2,
-   222
+   51,
+   271
   ]
  ],
- "infra_total": 246,
+ "infra_total": 260,
  "infra_kinds": [
   [
    "domain",
-   183
+   196
   ],
   [
    "firebase",
@@ -116,6 +116,10 @@
    3
   ],
   [
+   "ipv4",
+   3
+  ],
+  [
    "cloudflare-account",
    2
   ],
@@ -129,10 +133,6 @@
   ],
   [
    "dead-drop",
-   2
-  ],
-  [
-   "ipv4",
    2
   ],
   [
@@ -163,7 +163,7 @@
  "infra_families": [
   [
    "Velora / Vision",
-   74
+   84
   ],
   [
    "CatX",
@@ -171,7 +171,7 @@
   ],
   [
    "Lebeka",
-   24
+   27
   ],
   [
    "xnotice / Netix",
@@ -380,11 +380,15 @@
   [
    "android dropper page (un",
    1
+  ],
+  [
+   "sms phishing (government",
+   1
   ]
  ],
- "takedown_total": 71,
+ "takedown_total": 74,
  "takedown_down": 36,
- "takedown_live": 35,
+ "takedown_live": 38,
  "reports_by_recipient": [
   [
    "Cloudflare",
@@ -477,16 +481,16 @@
  ],
  "hostcheck": {
   "DOWN": 17,
-  "UP": 29,
+  "UP": 33,
   "CONTENT_REMOVED": 13,
-  "SUSPENDED": 53,
+  "SUSPENDED": 55,
   "DEAD": 30,
   "ORIGIN_DOWN": 1,
   "PARKED": 1
  },
- "wallets": 32,
+ "wallets": 96,
  "watch_targets": 252,
- "watch_candidates": 324,
+ "watch_candidates": 367,
  "firebase_projects": 39,
  "secrets_quarantined": 105,
  "packers": [
@@ -774,7 +778,7 @@
   ],
   [
    "2026-12-16",
-   89
+   198
   ]
  ],
  "tg_types": {
@@ -787,7 +791,7 @@
  "tg_channels_groups": 137,
  "tg_bots": 61,
  "tg_history_channels": 100,
- "tg_posts_60d": 5104,
+ "tg_posts_60d": 5213,
  "card_channel_months": {
   "2025-07": {
    "other": 101,
@@ -883,8 +887,8 @@
    "new_cards": 0
   }
  },
- "iocs": 163,
- "hashes": 93,
+ "iocs": 170,
+ "hashes": 126,
  "families_en": [
   [
    "Benign / unrelated",

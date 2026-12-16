@@ -19,11 +19,13 @@ amirfishwork-sys.github.io,domain,Lebeka,GitHub Pages of repo amirfishwork-sys/w
 arv21iakesr9eb.sbs,domain,Lebeka,contacted/configured by Card,,dead,
 bazakl.shop,domain,Lebeka,"C2 base URL (b64 in dex) of build 292917b659d3 «G.A.M.E 3.E.x» eliotbc.ir, sudoport s11228",2026-12-13,suspended,
 brwexi.org,domain,Lebeka,link.txt = brwexi.org/app.html,,suspended,
+bue2avnu63.lifestyle,domain,Lebeka,C2 panel URL hxxps://bue2avnu63.lifestyle/j3gZvzatns/Received.php embedded in Lebeka build,2026-12-16,up,yes
 desktop.spacehomes.site,domain,Lebeka,"contacted/configured by | 2026-12-16: spacehomes.site clientHold by Atak (Ticket#36303559,",,suspended,yes
 edb7gqln9u.food,domain,Lebeka,contacted/configured by sample,,dead,
 fmqxzrsjseg.site,domain,Lebeka,"C2 (com matinlurd.com)(action=install/ReciveSMS)(sahame-man.apk, mcls-gov.apk",,suspended,yes
 hami.my,domain,Lebeka,contacted/configured by sample,,suspended,
 imemad.space,domain,Lebeka,contacted/configured by sample,,suspended,
+khabar24.online,domain,Lebeka,C2 base URL hxxps://khabar24.online/ embedded in Lebeka build aventer.apk 559d34d8a399… (c,2026-12-16,up,yes
 le.dhjt5jpf4danl2ipbx.sbs,domain,Lebeka,C2,,dead,yes
 mamadrat.shop,domain,Lebeka,contacted/configured by sex app,,dead,
 okitkeeblaeli.shop,domain,Lebeka,C2 — hardcoded https://okitkeeblaeli.shop/wqP8UXcyg/Received.php in (0b03d0ac…; reported t,,dead,yes
@@ -72,14 +74,17 @@ ebmehr.site,domain,Velora,Velora webview lure /mehr/rat.html (build 4aa8a521); c
 edlawe.cc,domain,Velora,Velora webview lure login.php (builds 76d31bdb/bdb52528); no DNS,2026-12-13,dead,
 enfoa.work,domain,Velora,phishing/lure host,2026-12-07,up,yes
 esivm.sbs,domain,Velora,co-hosted with zmcup.sbs (urlscan) — likely sibling webview lure; unverified,,down,
+estlm.space,domain,Velora,apex of miashat.estlm.space; Namecheap reg 2026-12-06 (same day as sabt.space); status ser,2026-12-16,suspended,
 khidori.site,domain,Velora,dyn-r6 2026-12-10,,up,yes
 khodezhari.org,domain,Velora,phishing/lure host,2026-12-07,down,yes
+miashat.estlm.space,domain,Velora,webviewurl hxxps://miashat.estlm.space/inapp/ in decrypted d0.dat of fake-Divar Velora 096,2026-12-16,suspended,
 namedavat.carddavat.top,domain,Velora,dropper,,suspended,
 namedavat.sbs,domain,Velora,dropper (open directory),,suspended,yes
 ncysg.sbs,domain,Velora,co-hosted with zmcup.sbs — unverified,,down,
 newinflimo.site,domain,Velora,Velora webview phishing page /S/form.php (build 0178cc80); 85.194.246.69,2026-12-13,up,yes
 nexo.cyberbot.space,domain,Velora,"C2 (d1=d2) of com.nexo.pwqvt7lar6m, Velora-style config; FreeDNS subdomain on Hetzner 95.2",2026-12-13,up,yes
 pro-net.online,domain,Velora,phishing WebView,,suspended,yes
+sabt.space,domain,Velora,fake Divar app download page (title: ) serving hxxps://sabt.space/files/app.apk = Velora S,2026-12-16,up,yes
 thesub.tr,domain,Velora,"Velora webview phishing page /s/9/app.php (build df4839c9); 13.140.86.247, possibly compro",2026-12-13,down,yes
 visual-green-iqfybuo5.edgeone.dev,domain,Velora,distribution page (APK-to-HTML wrapper,,up,yes
 w5mfsuy74pa22153.dk0vx6zbx9jy.sbs,domain,Velora,"C2 (random-label subdomain, same scheme as c978e75f17.tc-spin.site); build 823207bc4359",,dead,yes
@@ -118,6 +123,7 @@ iradl.ca,domain,unattributed,"phishing landing (SMS 'check your Telegram' to all
 jojeanari.online,domain,unattributed,contacted/configured by sample,,up,yes
 mamad0098.s2026h.space,domain,unattributed,C2: /botup/index.php?device_id= + /botup/uploader.php (SMS/contacts upload); panel usernam,,suspended,yes
 meanshiti.lat,domain,unattributed,phishing/lure host,2026-12-07,down,yes
+miashat.sabt.space,domain,unattributed,phishing page (fake government livelihood-aid inquiry) advertised in actor channel @Amo_Ri,2026-12-16,up,yes
 saomese.sbs,domain,unattributed,"meta-refresh target of .xht/.htm (report #1093, msgs 422/1204",,suspended,yes
 sibche.org,domain,unattributed,"/app/trust/v2.358492.php fake Trust Wallet download; NameSilo, Cloudflare | 2026-12-16: Cl",2026-12-13,up,yes
 the6.cfd,domain,unattributed,contacted/configured by sample,,suspended,
@@ -156,6 +162,7 @@ xproject-9cb86,firebase-project,xnotice,push channel (FCM),,,
 103.77.224.22,ipv4,CatX,C2 host,,down,
 193.148.253.128,ipv4,CatX,IP (VT resolutions 2026-11,,down,
 156.253.5.175,ipv4,Lebeka,origin of rdxapp.cfd,,down,yes
+171.22.114.131,ipv4,Lebeka,"origin of bue2avnu63.lifestyle (NetCrafters, DE, <email-redacted>)",2026-12-16,,yes
 185.179.152.144,ipv4,Lebeka,A record of wekl.weisoza.shop at time of acquisition (nginx 403 on /),2026-12-14,down,yes
 159.223.209.173,ipv4,Velora,dyn-r6 2026-12-10,,up,yes
 45.153.34.48,ipv4,unattributed,"origin of chekgez.pro after 2026-12-15 (Plesk/nginx), serving AppGaz.apk",2026-12-16,down,

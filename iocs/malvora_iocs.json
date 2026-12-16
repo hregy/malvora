@@ -183,6 +183,15 @@
    "reported": ""
   },
   {
+   "indicator": "bue2avnu63.lifestyle",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "C2 panel URL hxxps://bue2avnu63.lifestyle/j3gZvzatns/Received.php embedded in Lebeka build",
+   "first_seen": "2026-12-16",
+   "last_check": "up",
+   "reported": "yes"
+  },
+  {
    "indicator": "desktop.spacehomes.site",
    "type": "domain",
    "family": "Lebeka",
@@ -226,6 +235,15 @@
    "first_seen": "",
    "last_check": "suspended",
    "reported": ""
+  },
+  {
+   "indicator": "khabar24.online",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "C2 base URL hxxps://khabar24.online/ embedded in Lebeka build aventer.apk 559d34d8a399… (c",
+   "first_seen": "2026-12-16",
+   "last_check": "up",
+   "reported": "yes"
   },
   {
    "indicator": "le.dhjt5jpf4danl2ipbx.sbs",
@@ -660,6 +678,15 @@
    "reported": ""
   },
   {
+   "indicator": "estlm.space",
+   "type": "domain",
+   "family": "Velora",
+   "role": "apex of miashat.estlm.space; Namecheap reg 2026-12-06 (same day as sabt.space); status ser",
+   "first_seen": "2026-12-16",
+   "last_check": "suspended",
+   "reported": ""
+  },
+  {
    "indicator": "khidori.site",
    "type": "domain",
    "family": "Velora",
@@ -676,6 +703,15 @@
    "first_seen": "2026-12-07",
    "last_check": "down",
    "reported": "yes"
+  },
+  {
+   "indicator": "miashat.estlm.space",
+   "type": "domain",
+   "family": "Velora",
+   "role": "webviewurl hxxps://miashat.estlm.space/inapp/ in decrypted d0.dat of fake-Divar Velora 096",
+   "first_seen": "2026-12-16",
+   "last_check": "suspended",
+   "reported": ""
   },
   {
    "indicator": "namedavat.carddavat.top",
@@ -729,6 +765,15 @@
    "role": "phishing WebView",
    "first_seen": "",
    "last_check": "suspended",
+   "reported": "yes"
+  },
+  {
+   "indicator": "sabt.space",
+   "type": "domain",
+   "family": "Velora",
+   "role": "fake Divar app download page (title: ) serving hxxps://sabt.space/files/app.apk = Velora S",
+   "first_seen": "2026-12-16",
+   "last_check": "up",
    "reported": "yes"
   },
   {
@@ -1074,6 +1119,15 @@
    "reported": "yes"
   },
   {
+   "indicator": "miashat.sabt.space",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "phishing page (fake government livelihood-aid inquiry) advertised in actor channel @Amo_Ri",
+   "first_seen": "2026-12-16",
+   "last_check": "up",
+   "reported": "yes"
+  },
+  {
    "indicator": "saomese.sbs",
    "type": "domain",
    "family": "unattributed",
@@ -1416,6 +1470,15 @@
    "reported": "yes"
   },
   {
+   "indicator": "171.22.114.131",
+   "type": "ipv4",
+   "family": "Lebeka",
+   "role": "origin of bue2avnu63.lifestyle (NetCrafters, DE, <email-redacted>)",
+   "first_seen": "2026-12-16",
+   "last_check": "",
+   "reported": "yes"
+  },
+  {
    "indicator": "185.179.152.144",
    "type": "ipv4",
    "family": "Lebeka",
@@ -1505,10 +1568,22 @@
    "label": "کارت پستال ❤️"
   },
   {
+   "sha256": "011b176c05fb69915e39cc800305ac5e70904a3b7c3f52070c299cb0f9adcd28",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "اگهی ترحیم"
+  },
+  {
    "sha256": "0178cc8054f9e3fa3d86347363882d0876c01e06075f8e66265f8025c747966a",
    "family": "Velora",
    "package": "com.learnsphere.pathfinder",
    "label": "دعوتنامه دیجیتالی💜"
+  },
+  {
+   "sha256": "0189fc7e114fdcc7edf681cf56f84f37605604dbefbae29a53c6800bdecedfeb",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "کارت پستال"
   },
   {
    "sha256": "05b9282b1e9e36240827d0f56e793c9e232044a6abcfe26fcbfa448af22958de",
@@ -1523,10 +1598,22 @@
    "label": "کارت دعوت دیجیتال"
   },
   {
+   "sha256": "096e6c073f8034ce8663aa8c990592e86894ca4420e2d9bbb54b5ca932fe6790",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "دیوار"
+  },
+  {
    "sha256": "0b03d0ac0e5539bed55b6b643fc69c0071329938aa1b9aa1c1e736cd32f5d65d",
    "family": "Lebeka",
    "package": "com.elgfus.app",
    "label": "عکس آنلاین"
+  },
+  {
+   "sha256": "0b616db0afaf2af69fe7439f3a45fdf4f406aedbad433a0ed03cef76d514d8c4",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "کارت دعوت دیجیتال"
   },
   {
    "sha256": "0be9516cf163e00749f25ad011d56af6a6c30195b828f4ca59d582dadcb3b34c",
@@ -1541,6 +1628,12 @@
    "label": "کارت عروسی💌"
   },
   {
+   "sha256": "0f74939c6348bd8d1c43138a404473d2fd6da0a53ca421b4d30487186caea669",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "فیلم وطنی"
+  },
+  {
    "sha256": "148bc53b74d19456260afa76c67b64a383cdf089a373f1487448839ac5b47fdb",
    "family": "Lebeka",
    "package": "com.fyilk.mrgit",
@@ -1553,10 +1646,16 @@
    "label": "CatX_DGXN6MT"
   },
   {
+   "sha256": "14fe4a58404480a095b4a9316d8990ad704a04c265815302f25e1fa5deccb604",
+   "family": "CatX",
+   "package": "com.itl8m1nnhx",
+   "label": "مدارک گم‌شده"
+  },
+  {
    "sha256": "170c73b251ae978e59989f6799b4b2c4b0098fdc5a8230dfabd0b52fa523ef05",
    "family": "Velora",
    "package": "com.nextwave.platform",
-   "label": "Rashin nudes"
+   "label": "[adult-content lure]"
   },
   {
    "sha256": "18f548910068b3c575653bfde32fcdb92330ad89103f8193d44628b93d33d773",
@@ -1569,6 +1668,12 @@
    "family": "Velora",
    "package": "com.nextwave.platform",
    "label": "بخشنامه"
+  },
+  {
+   "sha256": "1f0d78efd8bf8b126202c88fddd98aba90b1898dd79b3c11b3644d050d924034",
+   "family": "CatX",
+   "package": "com.itl8m1nnhx",
+   "label": "مدارک گم‌شده"
   },
   {
    "sha256": "1fc412434e4e2bb6780489458ffa7b0abd8b3a095e54818ac640f1018ff93d3b",
@@ -1587,6 +1692,12 @@
    "family": "Lebeka",
    "package": "eliotbc.ir",
    "label": "G‌‌‌.A‌‌.M.‌E 3.E.x"
+  },
+  {
+   "sha256": "2e0bfba4657adcd4483ae0c2f57eb0b217dbb1da3cc76f05efa4dbd5998d917e",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "کادوهای شب‌یلدا🍉"
   },
   {
    "sha256": "3105cc15c318e81a473bde15ef7ed0f45d32b0811e7f262805e0abcc6f925c7c",
@@ -1613,6 +1724,12 @@
    "label": "گـاز ملی ایران"
   },
   {
+   "sha256": "3d03a5ec3e0b60e45e9c23baeabd6c743ac3af37b13e6d2b0538fd9dff256ef8",
+   "family": "Lebeka",
+   "package": "com.android.trust.provider",
+   "label": "البوم یادگاری ما"
+  },
+  {
    "sha256": "3f13daa0eb3c8d7cc98aa1abc2f6ad134ba8c3984f37afc533fa88524d412836",
    "family": "Lebeka",
    "package": "saeedRat.ir",
@@ -1622,7 +1739,7 @@
    "sha256": "403c7fb2d1bad1666cea2b98ea00c225de7e32f02ddc9b15cb3a34a5fa69bb4b",
    "family": "Lebeka",
    "package": "com.elgfus.app",
-   "label": "فیلم 💋سکسی"
+   "label": "[adult-content lure]"
   },
   {
    "sha256": "4132d8a9684381747e34b32d36e38944c3a1706857aa6b8505c74b1321ead521",
@@ -1649,6 +1766,12 @@
    "label": "کارت دعوت"
   },
   {
+   "sha256": "47e1685fb3ad251bae90ea18929132083810fb54c7affbac6723caab646e2f90",
+   "family": "CatX",
+   "package": "com.itl8m1nnhx",
+   "label": "مدارک گم‌شده"
+  },
+  {
    "sha256": "4829e6b51c4e9a4cf5127af34b10dbc2c6a060b4db7d52e53b4b39ead152c3dd",
    "family": "Lebeka",
    "package": "com.elgfus.app",
@@ -1659,6 +1782,24 @@
    "family": "Velora",
    "package": "com.android.novaris.app",
    "label": "آگهی ترحیم"
+  },
+  {
+   "sha256": "4be64e43e64da36f50ecb54dc1d3daaa6c9524f61d7e6bdf86ad0a460eb25d03",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "سامانه ثنا"
+  },
+  {
+   "sha256": "4d278469941e505f5dc8bfb611b36606764dee5c44c13d91084d23225121620e",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "رفع فیلتری روبیکا"
+  },
+  {
+   "sha256": "4d84b05a3cd80ef5e93208c9e9133b845753bc368437e966a5d7eb054aa4f6b6",
+   "family": "CatX",
+   "package": "com.itl8m1nnhx",
+   "label": "مدارک گم‌شده"
   },
   {
    "sha256": "4e882acda2e3b92237f416d5a0ebd69d226e0988c500535f7371140aa5e7bfa9",
@@ -1685,6 +1826,18 @@
    "label": "کارت دعوت دیجیتال"
   },
   {
+   "sha256": "559d34d8a399219faa0847fbad751123914ff8ea718373ec1ad90f3517ae2c7b",
+   "family": "Lebeka",
+   "package": "com.google.android.trustcore",
+   "label": "معیشتی خانوار"
+  },
+  {
+   "sha256": "5afb010b792c58e76db37633051fddfe8b253aa0242c1f19a40c3203d4ef9810",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "دعوت‌نامه‌دیجیتال"
+  },
+  {
    "sha256": "5d6530c0c90aa6aed0837fd840c8d8d0fab1389c4b4d806aefe701ee62f76abb",
    "family": "CatX",
    "package": "com.itl8m1nnhx",
@@ -1707,6 +1860,12 @@
    "family": "Lebeka",
    "package": "com.elgfus.app",
    "label": "عکس یادگاری"
+  },
+  {
+   "sha256": "635fd2274b5886bfe79b48ed5882f53abbd7744d495fc832894c05b241285303",
+   "family": "Lebeka",
+   "package": "com.android.trust.provider",
+   "label": "کارت دعوت دیجیتال"
   },
   {
    "sha256": "65c63f4db399843a7e05c68818191a9711c806c2032903bf16ec0ef9720b5b9c",
@@ -1763,10 +1922,22 @@
    "label": "Btc miner"
   },
   {
+   "sha256": "78dbfababf5b4449d130ff883312f17e83aacccd1efe2d6a12f7822772f0817a",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "استخدامی بانک رفاه"
+  },
+  {
    "sha256": "7955fe21f5c6ed1021f02ec8696c560274e62632feabfdd0d0d92499da25f897",
    "family": "Velora",
    "package": "com.velora.cloud",
    "label": "کارت پستال دیجیتال"
+  },
+  {
+   "sha256": "7a69fc780b5625a5d44354cbc0f0b14ab8bf2485ca24b50c84828ea95539b2ae",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "کادوهای شب‌یلدا🍉"
   },
   {
    "sha256": "81e0eea024688ca7dee6e9d67f040baf4b1d5e79a60284d1161a92d759020581",
@@ -1781,10 +1952,22 @@
    "label": "مدارک گم‌شده"
   },
   {
+   "sha256": "86f728c88b3440998c555c8ea3d39ad82f929519efb4f6d8e155df7dd6115548",
+   "family": "Lebeka",
+   "package": "com.android.trust.provider",
+   "label": "[adult-content lure]"
+  },
+  {
    "sha256": "891544f04b6f47b225640bc4a2f98071c796bd03680e130293601df0483d5b08",
    "family": "Velora",
    "package": "io.obsidianx",
    "label": "دعو‌ت نامه‌"
+  },
+  {
+   "sha256": "8a46e986f499c98856e4a106d7ac931e1db21503959f0665d8f68c1989dfd568",
+   "family": "CatX",
+   "package": "com.itl8m1nnhx",
+   "label": "استخدامی شرکت نفت"
   },
   {
    "sha256": "8b2071c2760d965d2638f67802521737a1a29056af1397cbc68cdb79ca04c967",
@@ -1808,7 +1991,7 @@
    "sha256": "996547b5b563e78d4a3a9ac0667172d23cc1af063ed0afb26b1729e448cb0295",
    "family": "Lebeka",
    "package": "fox.com",
-   "label": "sex app"
+   "label": "[adult-content lure]"
   },
   {
    "sha256": "9ffe44398443b3f6a3a22fcc7b78ed80a670d30dc5eb4d7abeaf851f82986c85",
@@ -1841,6 +2024,12 @@
    "label": "💌دعوتنامه"
   },
   {
+   "sha256": "acd1efdd1ec7a7146afc84ed5394c818731f3d779829faddb9247a8986a06887",
+   "family": "Velora",
+   "package": "io.zenflow.core",
+   "label": "photos"
+  },
+  {
    "sha256": "ad1b3f0ec983f18804ca23473b868d1a7ce9cfe1bfc034b8725c32bc3d12fb7d",
    "family": "Lebeka",
    "package": "com.android.trust.provider",
@@ -1865,10 +2054,22 @@
    "label": "مجلس ختم"
   },
   {
+   "sha256": "b698d5032dc52fa3a8d60b5aa739ffc3d7f1ea37b2fa6df0ae1b177da98ddfe9",
+   "family": "CatX",
+   "package": "com.itl8m1nnhx",
+   "label": "CatX_XTGE2KN"
+  },
+  {
    "sha256": "b77b673c0e80b71c2840d8ea32b5392f451b011b9059a6a0c1f863256319bd61",
    "family": "Lebeka",
    "package": "com.novinyaran.mehr",
    "label": "سامانه ابلاغیه"
+  },
+  {
+   "sha256": "b9e100fc18043efa90d67db49d47a3599253df6831d2bc83747ecef9c5b3eb7f",
+   "family": "CatX",
+   "package": "com.itl8m1nnhx",
+   "label": "دعوت نامه"
   },
   {
    "sha256": "bdb52528f232c8906676769ecc923720802ea30915b7df83dd03e2118867163c",
@@ -1881,6 +2082,12 @@
    "family": "CatX",
    "package": "com.itl8m1nnhx",
    "label": "بخشنامه مهندسی"
+  },
+  {
+   "sha256": "be61b7356077140c368ce783d28f495a1ec1379c02c0da992484118d35915594",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "[adult-content lure]"
   },
   {
    "sha256": "bf2c00db8ebe84afdbd38af95f3a879e5f68b890b8292cdf986ca0216b9bfbfb",
@@ -1907,6 +2114,12 @@
    "label": "کارت عروسی"
   },
   {
+   "sha256": "c617f39849b5038ca22138819922d33c52c0eeb0f3f12461c3349b4cb79bc4be",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "استخدامی شرکت نفت"
+  },
+  {
    "sha256": "c76e37e7403f9203cd24e3ce258aefd508628e232c8b5053f46ee44cd5345f02",
    "family": "CatX",
    "package": "com.itl8m1nnhx",
@@ -1925,6 +2138,12 @@
    "label": "دورهمی دوستانه"
   },
   {
+   "sha256": "cc5308877ffd9bb7de3c2e17c2c48f16c01c9462c7ee12b3769bc345aa17ec6d",
+   "family": "Velora",
+   "package": "com.velora.cloud",
+   "label": "کارت دعوت"
+  },
+  {
    "sha256": "ccebcd7d63d285361da4a6793b3fd1fe9ffae00a71955aed537b8107f56264fb",
    "family": "Lebeka",
    "package": "com.elgfus.app",
@@ -1935,6 +2154,12 @@
    "family": "Velora",
    "package": "com.learnsphere.pathfinder",
    "label": "امور مالیاتی"
+  },
+  {
+   "sha256": "d3dbc77407a376da97626a22a391e8eb58e8a13e362fb1c693fd39bc2961baa5",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "بارکووؤ"
   },
   {
    "sha256": "d6f4febd782601d27f593ed1f222b60c00012a6f9196e7f9aea81031bcae2393",
@@ -1971,6 +2196,36 @@
    "family": "Velora",
    "package": "com.learnsphere.pathfinder",
    "label": "کارت عرَوسیَ"
+  },
+  {
+   "sha256": "e2eb8c1b133b85c0495dc61b93bb0abddf3e6a1613d39ad650d92927eac945e8",
+   "family": "Lebeka",
+   "package": "com.elgfus.app",
+   "label": "کارت دعوت"
+  },
+  {
+   "sha256": "e75eeba26d8239c37f641f96a2a52a4f86f638798c87da57411f4850d06599ac",
+   "family": "CatX",
+   "package": "com.itl8m1nnhx",
+   "label": "استخدامی شرکت نفت"
+  },
+  {
+   "sha256": "e7aad131fe8c84a555c73a76fd363fb7b6bd081f3911f64169100dedba107c2b",
+   "family": "Lebeka",
+   "package": "com.ker.ir",
+   "label": "[adult-content lure]"
+  },
+  {
+   "sha256": "fb4eae25710c5eccd08abe49044991f9070d530e10fa3a77f9947ea0aad8a188",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "[adult-content lure]"
+  },
+  {
+   "sha256": "fbc9ee156f6f841db8ea4b79126802aedc9537ea9dd1d2bc3662407d5e64fe65",
+   "family": "CatX",
+   "package": "com.itl8m1nnhx",
+   "label": "مدارک گم‌شده"
   },
   {
    "sha256": "ff1856615c2eece5c32ffb112b90cb51729717cf14dbd834fdd1f57b51c24c10",
