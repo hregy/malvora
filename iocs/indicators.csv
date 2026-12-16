@@ -40,6 +40,7 @@ adislran.info,domain,Velora,"apex of C2 subdomain c978e75f17 — registered 2025
 api.bemeabolytr.click,domain,Velora,contacted/configured by (d1/d2.dat,,down,yes
 api.clickhoused.click,domain,Velora,contacted/configured by (d1/d2.dat,,down,yes
 api.cloudstoragedsh.click,domain,Velora,Velora C2 (base_domain) of builds 0178cc80/df4839c9; ArvanCloud-fronted; Dynadot reg 2026-,2026-12-13,down,yes
+api.distinctiocum.forum,domain,Velora,C2 contacted (11 pinned TLS) by Velora payload com.learnsphere.pathfinder 8b2071c2760d dro,2026-12-16,up,yes
 api.elsedmathers.click,domain,Velora,contacted/configured by (d1/d2.dat,,down,yes
 api.enchancedbased.cfd,domain,Velora,contacted/configured by (d1/d2.dat,,down,
 api.ewt2hgcaliu6vseb.sbs,domain,Velora,Velora C2 of packed loader com.android.trust.provider (builds c458d331/d171ed03); ArvanClo,2026-12-13,down,yes
@@ -62,6 +63,7 @@ davatnameh.top,domain,Velora,dropper (open directory),,suspended,yes
 davatnameh.xyz,domain,Velora,dropper (open directory),,suspended,yes
 davatnames.click.vammeli.site,domain,Velora,dropper (same page title,,suspended,
 davatnames.shop,domain,Velora,dropper / lure,,suspended,yes
+distinctiocum.forum,domain,Velora,"apex of Velora C2 api.distinctiocum.forum; Dynadot reg 2026-12-14, NS arvancdn.ir",2026-12-16,down,yes
 dlvar.lol,domain,Velora,phishing/lure host,2026-12-07,up,yes
 e-d-l-ir.online,domain,Velora,C2 / lure host contacted or configured by sample,,suspended,
 e.estlmsana.space,domain,Velora,dyn-r6 2026-12-10,,suspended,

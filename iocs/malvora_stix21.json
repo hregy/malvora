@@ -661,6 +661,22 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--c9c452f2-12e5-5968-80c4-11f983e89593",
+   "created": "2026-12-16T00:00:00Z",
+   "modified": "2026-12-16T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'api.distinctiocum.forum']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-16T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "C2 contacted (11 pinned TLS) by Velora payload com.learnsphere.pathfinder 8b2071c2760d dro"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--645003b0-c45e-508f-8abf-099590d874da",
    "created": "2026-12-16T00:00:00Z",
    "modified": "2026-12-16T00:00:00Z",
@@ -1009,6 +1025,22 @@
     "Velora"
    ],
    "description": "dropper / lure"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ad03b6b5-b01e-5617-ad2e-d65ff0fcb587",
+   "created": "2026-12-16T00:00:00Z",
+   "modified": "2026-12-16T00:00:00Z",
+   "name": "Velora domain",
+   "pattern": "[domain-name:value = 'distinctiocum.forum']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-16T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ],
+   "description": "apex of Velora C2 api.distinctiocum.forum; Dynadot reg 2026-12-14, NS arvancdn.ir"
   },
   {
    "type": "indicator",
@@ -2502,13 +2534,13 @@
    "id": "indicator--0cafab90-7294-5de4-be6f-4e6eb4be8b15",
    "created": "2026-12-16T00:00:00Z",
    "modified": "2026-12-16T00:00:00Z",
-   "name": "sms-lure APK",
+   "name": "Velora APK",
    "pattern": "[file:hashes.'SHA-256' = '37427c2cbcf59f4dc2c885ea8a57b595c9f2b19bff73ea2b9bd7aaeebb70a891']",
    "pattern_type": "stix",
    "valid_from": "2026-12-16T00:00:00Z",
    "labels": [
     "malicious-activity",
-    "sms-lure"
+    "Velora"
    ]
   },
   {
@@ -2939,6 +2971,21 @@
    "modified": "2026-12-16T00:00:00Z",
    "name": "Velora APK",
    "pattern": "[file:hashes.'SHA-256' = '891544f04b6f47b225640bc4a2f98071c796bd03680e130293601df0483d5b08']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-16T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5ca8f3a8-46b5-5fb0-bc26-b8a188a8f480",
+   "created": "2026-12-16T00:00:00Z",
+   "modified": "2026-12-16T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = '8b2071c2760d965d2638f67802521737a1a29056af1397cbc68cdb79ca04c967']",
    "pattern_type": "stix",
    "valid_from": "2026-12-16T00:00:00Z",
    "labels": [

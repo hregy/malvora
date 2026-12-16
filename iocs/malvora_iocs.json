@@ -372,6 +372,15 @@
    "reported": "yes"
   },
   {
+   "indicator": "api.distinctiocum.forum",
+   "type": "domain",
+   "family": "Velora",
+   "role": "C2 contacted (11 pinned TLS) by Velora payload com.learnsphere.pathfinder 8b2071c2760d dro",
+   "first_seen": "2026-12-16",
+   "last_check": "up",
+   "reported": "yes"
+  },
+  {
    "indicator": "api.elsedmathers.click",
    "type": "domain",
    "family": "Velora",
@@ -567,6 +576,15 @@
    "role": "dropper / lure",
    "first_seen": "",
    "last_check": "suspended",
+   "reported": "yes"
+  },
+  {
+   "indicator": "distinctiocum.forum",
+   "type": "domain",
+   "family": "Velora",
+   "role": "apex of Velora C2 api.distinctiocum.forum; Dynadot reg 2026-12-14, NS arvancdn.ir",
+   "first_seen": "2026-12-16",
+   "last_check": "down",
    "reported": "yes"
   },
   {
@@ -1590,7 +1608,7 @@
   },
   {
    "sha256": "37427c2cbcf59f4dc2c885ea8a57b595c9f2b19bff73ea2b9bd7aaeebb70a891",
-   "family": "sms-lure",
+   "family": "Velora",
    "package": "io.obsidianx.dsi",
    "label": "گـاز ملی ایران"
   },
@@ -1767,6 +1785,12 @@
    "family": "Velora",
    "package": "io.obsidianx",
    "label": "دعو‌ت نامه‌"
+  },
+  {
+   "sha256": "8b2071c2760d965d2638f67802521737a1a29056af1397cbc68cdb79ca04c967",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "گـاز ملی ایران"
   },
   {
    "sha256": "8ddf6cb8a51a894fdf1d3863d6e5f81e5210966c88c3e2674e72a1804ad0cdc9",

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T14:02:49Z",
- "samples": 221,
+ "generated": "2026-12-16T14:31:41Z",
+ "samples": 222,
  "risky": 119,
  "risky_with_c2": 115,
  "families": [
@@ -81,15 +81,15 @@
   ],
   [
    "2026-12-16",
-   1,
-   221
+   2,
+   222
   ]
  ],
- "infra_total": 244,
+ "infra_total": 246,
  "infra_kinds": [
   [
    "domain",
-   181
+   183
   ],
   [
    "firebase",
@@ -163,7 +163,7 @@
  "infra_families": [
   [
    "Velora / Vision",
-   72
+   74
   ],
   [
    "CatX",
@@ -382,9 +382,9 @@
    1
   ]
  ],
- "takedown_total": 70,
+ "takedown_total": 71,
  "takedown_down": 34,
- "takedown_live": 36,
+ "takedown_live": 37,
  "reports_by_recipient": [
   [
    "Cloudflare",
@@ -477,8 +477,8 @@
  ],
  "hostcheck": {
   "DOWN": 27,
-  "UP": 33,
-  "CONTENT_REMOVED": 10,
+  "UP": 34,
+  "CONTENT_REMOVED": 11,
   "SUSPENDED": 51,
   "DEAD": 20,
   "ORIGIN_DOWN": 1
@@ -882,8 +882,8 @@
    "new_cards": 0
   }
  },
- "iocs": 161,
- "hashes": 92,
+ "iocs": 163,
+ "hashes": 93,
  "families_en": [
   [
    "Benign / unrelated",
