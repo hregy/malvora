@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T14:31:41Z",
+ "generated": "2026-12-16T14:42:51Z",
  "samples": 222,
  "risky": 119,
  "risky_with_c2": 115,
@@ -383,8 +383,8 @@
   ]
  ],
  "takedown_total": 71,
- "takedown_down": 34,
- "takedown_live": 37,
+ "takedown_down": 36,
+ "takedown_live": 35,
  "reports_by_recipient": [
   [
    "Cloudflare",
@@ -476,12 +476,13 @@
   ]
  ],
  "hostcheck": {
-  "DOWN": 27,
-  "UP": 34,
-  "CONTENT_REMOVED": 11,
-  "SUSPENDED": 51,
-  "DEAD": 20,
-  "ORIGIN_DOWN": 1
+  "DOWN": 17,
+  "UP": 29,
+  "CONTENT_REMOVED": 13,
+  "SUSPENDED": 53,
+  "DEAD": 30,
+  "ORIGIN_DOWN": 1,
+  "PARKED": 1
  },
  "wallets": 32,
  "watch_targets": 252,

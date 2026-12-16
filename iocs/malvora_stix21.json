@@ -1104,7 +1104,7 @@
     "malicious-activity",
     "Velora"
    ],
-   "description": "e4dl-ir"
+   "description": "e4dl-ir) | 2026-12-16: index lists only cgi-bin/ and ir/ (403); registrar Ultahost, host H"
   },
   {
    "type": "indicator",
@@ -1936,7 +1936,7 @@
     "malicious-activity",
     "unattributed"
    ],
-   "description": "/app/trust/v2.358492.php fake Trust Wallet download; NameSilo, Cloudflare"
+   "description": "/app/trust/v2.358492.php fake Trust Wallet download; NameSilo, Cloudflare | 2026-12-16: Cl"
   },
   {
    "type": "indicator",
@@ -2112,7 +2112,7 @@
     "malicious-activity",
     "xnotice"
    ],
-   "description": "legacy C2 (api1-api5, /X.php) \u2014 parked"
+   "description": "legacy C2 (api1-api5, /X.php) \u2014 parked | 2026-12-16: parked at Afternic (GoDaddy parking I"
   },
   {
    "type": "indicator",
