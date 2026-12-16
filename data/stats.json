@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T16:03:23Z",
- "samples": 220,
+ "generated": "2026-12-16T14:02:49Z",
+ "samples": 221,
  "risky": 119,
  "risky_with_c2": 115,
  "families": [
@@ -78,9 +78,14 @@
    "2026-12-14",
    1,
    220
+  ],
+  [
+   "2026-12-16",
+   1,
+   221
   ]
  ],
- "infra_total": 243,
+ "infra_total": 244,
  "infra_kinds": [
   [
    "domain",
@@ -127,6 +132,10 @@
    2
   ],
   [
+   "ipv4",
+   2
+  ],
+  [
    "api-host",
    1
   ],
@@ -148,10 +157,6 @@
   ],
   [
    "wallet",
-   1
-  ],
-  [
-   "ipv4",
    1
   ]
  ],
@@ -214,6 +219,10 @@
   ],
   [
    "kivi (new rat, com.newsc",
+   2
+  ],
+  [
+   "sms phishing (gas-bill l",
    2
   ],
   [
@@ -361,10 +370,6 @@
    1
   ],
   [
-   "sms phishing (gas-bill l",
-   1
-  ],
-  [
    "crypto phishing (fake tr",
    1
   ],
@@ -378,8 +383,8 @@
   ]
  ],
  "takedown_total": 70,
- "takedown_down": 32,
- "takedown_live": 38,
+ "takedown_down": 34,
+ "takedown_live": 36,
  "reports_by_recipient": [
   [
    "Cloudflare",
@@ -471,11 +476,11 @@
   ]
  ],
  "hostcheck": {
-  "DOWN": 25,
-  "UP": 35,
-  "CONTENT_REMOVED": 9,
-  "SUSPENDED": 50,
-  "DEAD": 19,
+  "DOWN": 27,
+  "UP": 33,
+  "CONTENT_REMOVED": 10,
+  "SUSPENDED": 51,
+  "DEAD": 20,
   "ORIGIN_DOWN": 1
  },
  "wallets": 32,
@@ -530,14 +535,6 @@
   ]
  ],
  "tg_per_day": [
-  [
-   "2026-10-16",
-   16
-  ],
-  [
-   "2026-10-17",
-   18
-  ],
   [
    "2026-10-18",
    21
@@ -764,11 +761,19 @@
   ],
   [
    "2026-12-13",
-   255
+   256
   ],
   [
    "2026-12-14",
-   122
+   281
+  ],
+  [
+   "2026-12-15",
+   219
+  ],
+  [
+   "2026-12-16",
+   89
   ]
  ],
  "tg_types": {
@@ -781,7 +786,7 @@
  "tg_channels_groups": 137,
  "tg_bots": 61,
  "tg_history_channels": 100,
- "tg_posts_60d": 4667,
+ "tg_posts_60d": 5104,
  "card_channel_months": {
   "2025-07": {
    "other": 101,
@@ -877,8 +882,8 @@
    "new_cards": 0
   }
  },
- "iocs": 160,
- "hashes": 91,
+ "iocs": 161,
+ "hashes": 92,
  "families_en": [
   [
    "Benign / unrelated",

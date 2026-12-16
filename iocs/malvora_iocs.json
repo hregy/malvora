@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-16",
  "license": "CC-BY-4.0",
  "indicators": [
   {
@@ -186,9 +186,9 @@
    "indicator": "desktop.spacehomes.site",
    "type": "domain",
    "family": "Lebeka",
-   "role": "contacted/configured by sample",
+   "role": "contacted/configured by | 2026-12-16: spacehomes.site clientHold by Atak (Ticket#36303559,",
    "first_seen": "",
-   "last_check": "up",
+   "last_check": "suspended",
    "reported": "yes"
   },
   {
@@ -287,7 +287,7 @@
    "family": "Lebeka",
    "role": "apex of lure host wekl.weisoza.shop",
    "first_seen": "2026-12-14",
-   "last_check": "",
+   "last_check": "dead",
    "reported": "yes"
   },
   {
@@ -296,7 +296,7 @@
    "family": "Lebeka",
    "role": "APK download page hxxps://wekl.weisoza.shop/1/ serving Lebeka-97111.apk (ad8e2cfd0060…); r",
    "first_seen": "2026-12-14",
-   "last_check": "up",
+   "last_check": "down",
    "reported": "yes"
   },
   {
@@ -960,9 +960,9 @@
    "indicator": "chekgez.pro",
    "type": "domain",
    "family": "unattributed",
-   "role": "gas-bill payment phishing; 116.203.167.198 Hetzner",
+   "role": "gas-bill payment phishing; 116.203.167.198 Hetzner | 2026-12-16: serves Android dropper hx",
    "first_seen": "2026-12-13",
-   "last_check": "up",
+   "last_check": "down",
    "reported": "yes"
   },
   {
@@ -1403,7 +1403,7 @@
    "family": "Lebeka",
    "role": "A record of wekl.weisoza.shop at time of acquisition (nginx 403 on /)",
    "first_seen": "2026-12-14",
-   "last_check": "",
+   "last_check": "up",
    "reported": "yes"
   },
   {
@@ -1414,6 +1414,15 @@
    "first_seen": "",
    "last_check": "up",
    "reported": "yes"
+  },
+  {
+   "indicator": "45.153.34.48",
+   "type": "ipv4",
+   "family": "unattributed",
+   "role": "origin of chekgez.pro after 2026-12-15 (Plesk/nginx), serving AppGaz.apk",
+   "first_seen": "2026-12-16",
+   "last_check": "down",
+   "reported": ""
   },
   {
    "indicator": "91.107.138.215:9987",
@@ -1578,6 +1587,12 @@
    "family": "Velora",
    "package": "com.learnsphere.pathfinder",
    "label": "X Girl"
+  },
+  {
+   "sha256": "37427c2cbcf59f4dc2c885ea8a57b595c9f2b19bff73ea2b9bd7aaeebb70a891",
+   "family": "sms-lure",
+   "package": "io.obsidianx.dsi",
+   "label": "گـاز ملی ایران"
   },
   {
    "sha256": "3f13daa0eb3c8d7cc98aa1abc2f6ad134ba8c3984f37afc533fa88524d412836",
