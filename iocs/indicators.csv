@@ -138,6 +138,7 @@ eznplvn.org,domain,unattributed,fake tax-authority payment page; Namecheap; now 
 gombol.sbs,domain,unattributed,"web shop (?p=wallet, USDT TRC20 deposits to TKeJiZw1rYyg9QRPdvKpLb3gyA2DQYDLcF, 123 member",,dead,yes
 hamrah-tejarat.ml,domain,unattributed,contacted/configured by sample,,suspended,
 humselo.sbs,domain,unattributed,"LIVE geo-fenced phishing: fake (national ID, full name, mobile, OTP; code sent to Eitaa); ",2026-12-17,,yes
+inmagged.sbs,domain,unattributed,"LIVE geo-fenced phishing, identical page to humselo.sbs (fake national tax portal: nationa",2026-12-17,up,yes
 iradl.ca,domain,unattributed,"phishing landing (SMS 'check your Telegram' to all contacts → session takeover, email boun",,up,yes
 jojeanari.online,domain,unattributed,contacted/configured by sample,,up,yes
 mamad0098.s2026h.space,domain,unattributed,C2: /botup/index.php?device_id= + /botup/uploader.php (SMS/contacts upload); panel usernam,,suspended,yes

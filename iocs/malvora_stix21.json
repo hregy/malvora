@@ -2229,6 +2229,22 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--d79cd168-45ca-58a9-91f0-d3d837f481d8",
+   "created": "2026-12-17T00:00:00Z",
+   "modified": "2026-12-17T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'inmagged.sbs']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "LIVE geo-fenced phishing, identical page to humselo.sbs (fake national tax portal: nationa"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--3705ad00-bbc7-52db-8f05-895d6b581e8b",
    "created": "2026-12-17T00:00:00Z",
    "modified": "2026-12-17T00:00:00Z",

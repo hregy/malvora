@@ -1254,6 +1254,15 @@
    "reported": "yes"
   },
   {
+   "indicator": "inmagged.sbs",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "LIVE geo-fenced phishing, identical page to humselo.sbs (fake national tax portal: nationa",
+   "first_seen": "2026-12-17",
+   "last_check": "up",
+   "reported": "yes"
+  },
+  {
    "indicator": "iradl.ca",
    "type": "domain",
    "family": "unattributed",
