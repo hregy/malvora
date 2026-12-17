@@ -1,6 +1,7 @@
 indicator,type,family,role,first_seen,last_check,reported
 app.gallerycatx.site,domain,CatX,contacted/configured by sample,2026-12-07,suspended,yes
 app.lokhtkon.site,domain,CatX,contacted/configured by sample,2026-12-07,up,
+app.meowcatis.sbs,domain,CatX,"C2 contacted (pinned TLS, 3x) by CatX build Pseez.apk 500767 8a46e986f499 (com.itl8m1nnhx,",2026-12-17,up,yes
 app.opencatx.click,domain,CatX,contacted/configured by sample,2026-12-07,suspended,yes
 app.peykar.site,domain,CatX,contacted/configured by sample,2026-12-07,suspended,yes
 cdn-9f3a.peykar.site,domain,CatX,"CatX C2 alt subdomain (build JSYD7FF , c76e37e7403f",,suspended,
@@ -10,12 +11,14 @@ gallery.alderx.site,domain,CatX,C2 (fallback) + portal,,suspended,yes
 gallerycatx.site,domain,CatX,"CatX apex contacted directly (build , 8452f2dd6d81",,suspended,yes
 lace-honor-tablets-engage.trycloudflare.com,domain,CatX,contacted/configured by sample,2026-12-07,dead,yes
 lokhtkon.site,domain,CatX,C2 (primary),,up,yes
+meowcatis.sbs,domain,CatX,"apex of app.meowcatis.sbs, also contacted directly (2x); Hostinger reg 2026-12-13, Cloudfl",2026-12-17,up,yes
 peykar.site,domain,CatX,C2 / lure host contacted or configured by sample,,suspended,yes
 sv2.lokhtkon.site,domain,CatX,C2 / lure host contacted or configured by sample,,dead,
 web.lokhtkon.site,domain,CatX,C2 / lure host contacted or configured by sample,,dead,
 dm.apichanger.icu,domain,Kivi,"Kivi RAT secondary C2 (cert-pinned); Cloudflare, origin 143.246.136.65",2026-12-13,up,
 ws.sconnect.icu,domain,Kivi,"Kivi RAT websocket C2 (cert-pinned); Cloudflare, origin 143.246.136.65",2026-12-13,up,
 amirfishwork-sys.github.io,domain,Lebeka,GitHub Pages of repo amirfishwork-sys/w — dm.txt holds base64 of current C2 (aHR0cHM6Ly9yZ,,down,
+api.gerda5vkaz8snfk.sbs,domain,Lebeka,"NEW C2 of packed Lebeka build Lebeka-68101.apk 635fd2274b58 (com.android.trust.provider , ",2026-12-17,up,yes
 arv21iakesr9eb.sbs,domain,Lebeka,contacted/configured by Card,,dead,
 bazakl.shop,domain,Lebeka,"C2 base URL (b64 in dex) of build 292917b659d3 «G.A.M.E 3.E.x» eliotbc.ir, sudoport s11228",2026-12-13,suspended,
 brwexi.org,domain,Lebeka,link.txt = brwexi.org/app.html,,suspended,
@@ -23,6 +26,7 @@ bue2avnu63.lifestyle,domain,Lebeka,C2 panel URL hxxps://bue2avnu63.lifestyle/j3g
 desktop.spacehomes.site,domain,Lebeka,"contacted/configured by | 2026-12-16: spacehomes.site clientHold by Atak (Ticket#36303559,",,suspended,yes
 edb7gqln9u.food,domain,Lebeka,contacted/configured by sample,,dead,
 fmqxzrsjseg.site,domain,Lebeka,"C2 (com matinlurd.com)(action=install/ReciveSMS)(sahame-man.apk, mcls-gov.apk",,suspended,yes
+gerda5vkaz8snfk.sbs,domain,Lebeka,"apex of api.gerda5vkaz8snfk.sbs; Namecheap reg 2026-12-14, Arvan DNS",2026-12-17,,yes
 hami.my,domain,Lebeka,contacted/configured by sample,,suspended,
 imemad.space,domain,Lebeka,contacted/configured by sample,,suspended,
 khabar24.online,domain,Lebeka,C2 base URL hxxps://khabar24.online/ embedded in Lebeka build aventer.apk 559d34d8a399… (c,2026-12-16,up,yes
@@ -32,13 +36,15 @@ okitkeeblaeli.shop,domain,Lebeka,C2 — hardcoded https://okitkeeblaeli.shop/wqP
 olpedrvvdvffw.site,domain,Lebeka,"C2 (action=install/ReciveSMS)(sahame-man.apk, mcls-gov.apk",,suspended,yes
 rdxapp.cfd,domain,Lebeka,current C2 published via dead-drop; A 156.253.5.175 (AFRINIC block leased via Cloud Innova,,down,yes
 seerceswq.online,domain,Lebeka,contacted/configured by sample,,suspended,
+viiiriiiv.shop,domain,Lebeka,"C2 contacted (pinned TLS) by com.ker.ir build e7aad131fe8c ([adult video lure], Firebase k",2026-12-17,up,yes
 weisoza.shop,domain,Lebeka,apex of lure host wekl.weisoza.shop,2026-12-14,dead,yes
 wekl.weisoza.shop,domain,Lebeka,APK download page hxxps://wekl.weisoza.shop/1/ serving Lebeka-97111.apk (ad8e2cfd0060…); r,2026-12-14,down,yes
 s.shokolati.pro,domain,MadRAT,C2 / lure host contacted or configured by sample,,suspended,
 shokolati.pro,domain,MadRAT,C2 template in argoz-rat.apk,,suspended,yes
+bnvgt.store,domain,SRLive,C2 contacted (3 pinned TLS) by 'SR Live (X)' build 14fbd5cce0fa (com.PastMasters.team v3.4,2026-12-17,up,yes
 baxspiderremote.24-7.ro,domain,Spider,C2 panel: /data/6942175542/rat/cU305eW7/remote-panel/Received.php (28 POSTs in 4 min) + li,,dead,yes
 remoteservice.shop,domain,Spider,contacted/configured by sample,,up,yes
-adislran.info,domain,Velora,"apex of C2 subdomain c978e75f17 — registered 2025-11-28 Dynadot, now parked/expiring",2026-12-13,down,
+adislran.info,domain,Velora,"apex of C2 subdomain c978e75f17 — registered 2025-11-28 Dynadot, now parked/expiring",2026-12-13,parked,
 api.bemeabolytr.click,domain,Velora,contacted/configured by (d1/d2.dat,,dead,yes
 api.clickhoused.click,domain,Velora,contacted/configured by (d1/d2.dat,,dead,yes
 api.cloudstoragedsh.click,domain,Velora,Velora C2 (base_domain) of builds 0178cc80/df4839c9; ArvanCloud-fronted; Dynadot reg 2026-,2026-12-13,dead,yes
@@ -55,7 +61,7 @@ api.spendingufg.cfd,domain,Velora,contacted/configured by (d1/d2.dat,,dead,
 api.swiftport22.cfd,domain,Velora,contacted/configured by (d1/d2.dat,2026-12-07,down,yes
 api.worthlangw.info,domain,Velora,Velora VPN-path C2 (d2.dat) of builds 0178cc80/df4839c9; Cloudflare; Dynadot reg 2026-12-1,2026-12-13,up,
 c978e75f1.jgu4kyc5yv.sbs,domain,Velora,contacted/configured by PDF,,down,yes
-c978e75f17.adislran.info,domain,Velora,"C2 (dd.txt) of build b85841854148 «PDF» com.chvi.pool, port_id 6949ba7051a9b511929a5f53",2026-12-13,down,
+c978e75f17.adislran.info,domain,Velora,"C2 (dd.txt) of build b85841854148 «PDF» com.chvi.pool, port_id 6949ba7051a9b511929a5f53",2026-12-13,parked,
 c978e75f17.ravenlabsx.sbs,domain,Velora,C2 vpn_domain of build com.nextwave.platform,,suspended,
 c978e75f17.tc-spin.site,domain,Velora,contacted/configured by ChatGPT,2026-12-07,suspended,
 carddavat.top,domain,Velora,"rade-*, aroosicard-*",,suspended,yes
@@ -75,24 +81,30 @@ edlawe.cc,domain,Velora,Velora webview lure login.php (builds 76d31bdb/bdb52528)
 enfoa.work,domain,Velora,phishing/lure host,2026-12-07,up,yes
 esivm.sbs,domain,Velora,co-hosted with zmcup.sbs (urlscan) — likely sibling webview lure; unverified,,down,
 estlm.space,domain,Velora,apex of miashat.estlm.space; Namecheap reg 2026-12-06 (same day as sabt.space); status ser,2026-12-16,suspended,
+idareir.site,domain,Velora,webviewurl hxxps://idareir.site/u in decrypted d0.dat of Vision-26685 4be64e43e64d (fake j,2026-12-16,down,
 khidori.site,domain,Velora,dyn-r6 2026-12-10,,up,yes
 khodezhari.org,domain,Velora,phishing/lure host,2026-12-07,down,yes
+mcir.yt,domain,Velora,webviewurl hxxps://mcir.yt/a/2 in data.txt of 54d0d00f86e3; NXDOMAIN 2026-12-16,2026-12-16,suspended,
 miashat.estlm.space,domain,Velora,webviewurl hxxps://miashat.estlm.space/inapp/ in decrypted d0.dat of fake-Divar Velora 096,2026-12-16,suspended,
 namedavat.carddavat.top,domain,Velora,dropper,,suspended,
 namedavat.sbs,domain,Velora,dropper (open directory),,suspended,yes
 ncysg.sbs,domain,Velora,co-hosted with zmcup.sbs — unverified,,down,
 newinflimo.site,domain,Velora,Velora webview phishing page /S/form.php (build 0178cc80); 85.194.246.69,2026-12-13,up,yes
 nexo.cyberbot.space,domain,Velora,"C2 (d1=d2) of com.nexo.pwqvt7lar6m, Velora-style config; FreeDNS subdomain on Hetzner 95.2",2026-12-13,up,yes
+niosevmreen.site,domain,Velora,webviewurl hxxps://niosevmreen.site/i in decrypted d0.dat of WedCard.apk cc5308877ffd (com,2026-12-16,down,
 pro-net.online,domain,Velora,phishing WebView,,suspended,yes
 sabt.space,domain,Velora,fake Divar app download page (title: ) serving hxxps://sabt.space/files/app.apk = Velora S,2026-12-16,up,yes
+shopetrs.org,domain,Velora,"com.champlinapp , cert CN=dpt, Firebase buckridge-c2b8d); also the webviewurl of Velora bu",2026-12-16,up,yes
 thesub.tr,domain,Velora,"Velora webview phishing page /s/9/app.php (build df4839c9); 13.140.86.247, possibly compro",2026-12-13,down,yes
 visual-green-iqfybuo5.edgeone.dev,domain,Velora,distribution page (APK-to-HTML wrapper,,up,yes
 w5mfsuy74pa22153.dk0vx6zbx9jy.sbs,domain,Velora,"C2 (random-label subdomain, same scheme as c978e75f17.tc-spin.site); build 823207bc4359",,dead,yes
 w5mfsuy74pa22153.jakm6blvoqi1.sbs,domain,Velora,C2 base_domain of build com.nextwave.platform,,dead,
 w5mfsuy74pa22153.v4lahyms7xdr.sbs,domain,Velora,contacted/configured by (d1/d2.dat,,suspended,
+xmmv.click,domain,Velora,webviewurl hxxps://xmmv.click/g<zero-width chars>/ in decrypted d0.dat of Velora build 5af,2026-12-17,up,
 yalda-iranian.com,domain,Velora,Velora webview phishing page /yalda (build bf2c00db); 45.93.170.66,2026-12-13,up,yes
 zerpm.com,domain,Velora,"webview lure (…/app.php, same path pattern as zmcup.sbs) of",,down,yes
 zmcup.sbs,domain,Velora,webview lure (…/app.php) of (port_id see dyn_runs,,suspended,yes
+mremote.lol,domain,XPhantom,"C2 of Android SMS-stealer XPhantom (com.vanta.edge, lure , sample d9b9e6fe7e9d, received v",2026-12-17,up,yes
 dudjl.freehost.io,domain,Zirex,phishing: /Iran_khoodro/index.html (Iran Khodro lure) — freehost.io,,up,yes
 er.rdomers.buzz,domain,Zirex,C2 — 40 TLS attempts in 4 min from Dolat_Yar.apk; apex rdomers.buzz,,up,yes
 kooro.skin,domain,Zirex,"phishing host from exfil chat screenshot: /Seepah/index.html (fake Bank Sepah login), /Mih",,dead,
@@ -100,6 +112,7 @@ sie.freehost.io,domain,Zirex,phishing: banke_keshavarzi/pay (fake Bank Keshavarz
 telmebot.xyz,domain,devixor,HTTP C2 (clo9/telgram/*.php),,suspended,
 jojekoskesh.space,domain,funytun,C2 of unpacked payload 09369ba637d2 (dropped by ; sibling maliati.apk ac3e62298a00) — clie,,up,yes
 powerofsky.site,domain,funytun,C2 (pinned TLS); reached via app-side Cloudflare edge-IP scanner (shared_prefs/cf_endpoint,,suspended,yes
+workonly.site,domain,funytun,"C2 of funytun build com.money.funytun (recovered from a victims phone forensic package, re",2026-12-17,up,yes
 bopalo.top,domain,sms-lure,185.112.35.194,,down,
 montaga.top,domain,sms-lure,185.112.35.194,,down,
 nshaprak-ir.tk,domain,sms-lure,C2 (license.txt),,suspended,
@@ -164,7 +177,10 @@ xproject-9cb86,firebase-project,xnotice,push channel (FCM),,,
 156.253.5.175,ipv4,Lebeka,origin of rdxapp.cfd,,down,yes
 171.22.114.131,ipv4,Lebeka,"origin of bue2avnu63.lifestyle (NetCrafters, DE, <email-redacted>)",2026-12-16,,yes
 185.179.152.144,ipv4,Lebeka,A record of wekl.weisoza.shop at time of acquisition (nginx 403 on /),2026-12-14,down,yes
+185.163.126.199,ipv4,SRLive,"origin of bnvgt.store (OneTSolutions, FR, <email-redacted>)",2026-12-17,,yes
 159.223.209.173,ipv4,Velora,dyn-r6 2026-12-10,,up,yes
+202.133.88.163,ipv4,Velora,"origin of shopetrs.org (BitCommand / Deployish Limited, <email-redacted>)",2026-12-16,,yes
+109.205.211.14,ipv4,XPhantom,"origin of mremote.lol (ColocationX, NL, <email-redacted>)",2026-12-17,,yes
 45.153.34.48,ipv4,unattributed,"origin of chekgez.pro after 2026-12-15 (Plesk/nginx), serving AppGaz.apk",2026-12-16,down,
 91.107.138.215:9987,ipv4,unattributed,self-hosted Telegram Bot-API relay used by Metii panel (log.php/file2.php) — operator infr,,,
 91.107.253.225:8080,ipv4,unattributed,secondary HTTP endpoint in Metii panel,,,

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T22:49:38Z",
- "samples": 271,
+ "generated": "2026-12-17T00:59:53Z",
+ "samples": 272,
  "risky": 119,
  "risky_with_c2": 115,
  "families": [
@@ -81,15 +81,15 @@
   ],
   [
    "2026-12-16",
-   51,
-   271
+   52,
+   272
   ]
  ],
- "infra_total": 260,
+ "infra_total": 278,
  "infra_kinds": [
   [
    "domain",
-   196
+   210
   ],
   [
    "firebase",
@@ -112,11 +112,11 @@
    6
   ],
   [
-   "telegram-bot",
-   3
+   "ipv4",
+   6
   ],
   [
-   "ipv4",
+   "telegram-bot",
    3
   ],
   [
@@ -158,20 +158,24 @@
   [
    "wallet",
    1
+  ],
+  [
+   "url",
+   1
   ]
  ],
  "infra_families": [
   [
    "Velora / Vision",
-   84
-  ],
-  [
-   "CatX",
-   27
+   90
   ],
   [
    "Lebeka",
-   27
+   30
+  ],
+  [
+   "CatX",
+   29
   ],
   [
    "xnotice / Netix",
@@ -198,12 +202,12 @@
    6
   ],
   [
-   "Spider",
+   "funytun",
    5
   ],
   [
-   "funytun",
-   4
+   "Spider",
+   5
   ],
   [
    "metii rat",
@@ -211,6 +215,10 @@
   ],
   [
    "packed (در حال تحلیل)",
+   3
+  ],
+  [
+   "xphantom rat (c2)",
    3
   ],
   [
@@ -223,6 +231,10 @@
   ],
   [
    "sms phishing (gas-bill l",
+   2
+  ],
+  [
+   "sr live rat (c2)",
    2
   ],
   [
@@ -384,11 +396,15 @@
   [
    "sms phishing (government",
    1
+  ],
+  [
+   "legit (decoy)",
+   1
   ]
  ],
- "takedown_total": 74,
+ "takedown_total": 81,
  "takedown_down": 36,
- "takedown_live": 38,
+ "takedown_live": 45,
  "reports_by_recipient": [
   [
    "Cloudflare",
@@ -480,13 +496,13 @@
   ]
  ],
  "hostcheck": {
-  "DOWN": 17,
-  "UP": 33,
-  "CONTENT_REMOVED": 13,
-  "SUSPENDED": 55,
+  "DOWN": 19,
+  "UP": 42,
+  "CONTENT_REMOVED": 11,
+  "PARKED": 3,
+  "SUSPENDED": 56,
   "DEAD": 30,
-  "ORIGIN_DOWN": 1,
-  "PARKED": 1
+  "ORIGIN_DOWN": 1
  },
  "wallets": 96,
  "watch_targets": 252,
@@ -540,10 +556,6 @@
   ]
  ],
  "tg_per_day": [
-  [
-   "2026-10-18",
-   21
-  ],
   [
    "2026-10-19",
    19
@@ -778,7 +790,11 @@
   ],
   [
    "2026-12-16",
-   198
+   264
+  ],
+  [
+   "2026-12-17",
+   2
   ]
  ],
  "tg_types": {
@@ -791,7 +807,7 @@
  "tg_channels_groups": 137,
  "tg_bots": 61,
  "tg_history_channels": 100,
- "tg_posts_60d": 5213,
+ "tg_posts_60d": 5263,
  "card_channel_months": {
   "2025-07": {
    "other": 101,
@@ -887,8 +903,8 @@
    "new_cards": 0
   }
  },
- "iocs": 170,
- "hashes": 126,
+ "iocs": 187,
+ "hashes": 135,
  "families_en": [
   [
    "Benign / unrelated",

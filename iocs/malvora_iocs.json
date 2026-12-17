@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "license": "CC-BY-4.0",
  "indicators": [
   {
@@ -19,6 +19,15 @@
    "first_seen": "2026-12-07",
    "last_check": "up",
    "reported": ""
+  },
+  {
+   "indicator": "app.meowcatis.sbs",
+   "type": "domain",
+   "family": "CatX",
+   "role": "C2 contacted (pinned TLS, 3x) by CatX build Pseez.apk 500767 8a46e986f499 (com.itl8m1nnhx,",
+   "first_seen": "2026-12-17",
+   "last_check": "up",
+   "reported": "yes"
   },
   {
    "indicator": "app.opencatx.click",
@@ -102,6 +111,15 @@
    "reported": "yes"
   },
   {
+   "indicator": "meowcatis.sbs",
+   "type": "domain",
+   "family": "CatX",
+   "role": "apex of app.meowcatis.sbs, also contacted directly (2x); Hostinger reg 2026-12-13, Cloudfl",
+   "first_seen": "2026-12-17",
+   "last_check": "up",
+   "reported": "yes"
+  },
+  {
    "indicator": "peykar.site",
    "type": "domain",
    "family": "CatX",
@@ -154,6 +172,15 @@
    "first_seen": "",
    "last_check": "down",
    "reported": ""
+  },
+  {
+   "indicator": "api.gerda5vkaz8snfk.sbs",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "NEW C2 of packed Lebeka build Lebeka-68101.apk 635fd2274b58 (com.android.trust.provider , ",
+   "first_seen": "2026-12-17",
+   "last_check": "up",
+   "reported": "yes"
   },
   {
    "indicator": "arv21iakesr9eb.sbs",
@@ -216,6 +243,15 @@
    "role": "C2 (com matinlurd.com)(action=install/ReciveSMS)(sahame-man.apk, mcls-gov.apk",
    "first_seen": "",
    "last_check": "suspended",
+   "reported": "yes"
+  },
+  {
+   "indicator": "gerda5vkaz8snfk.sbs",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "apex of api.gerda5vkaz8snfk.sbs; Namecheap reg 2026-12-14, Arvan DNS",
+   "first_seen": "2026-12-17",
+   "last_check": "",
    "reported": "yes"
   },
   {
@@ -300,6 +336,15 @@
    "reported": ""
   },
   {
+   "indicator": "viiiriiiv.shop",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "C2 contacted (pinned TLS) by com.ker.ir build e7aad131fe8c ([adult video lure], Firebase k",
+   "first_seen": "2026-12-17",
+   "last_check": "up",
+   "reported": "yes"
+  },
+  {
    "indicator": "weisoza.shop",
    "type": "domain",
    "family": "Lebeka",
@@ -336,6 +381,15 @@
    "reported": "yes"
   },
   {
+   "indicator": "bnvgt.store",
+   "type": "domain",
+   "family": "SRLive",
+   "role": "C2 contacted (3 pinned TLS) by 'SR Live (X)' build 14fbd5cce0fa (com.PastMasters.team v3.4",
+   "first_seen": "2026-12-17",
+   "last_check": "up",
+   "reported": "yes"
+  },
+  {
    "indicator": "baxspiderremote.24-7.ro",
    "type": "domain",
    "family": "Spider",
@@ -359,7 +413,7 @@
    "family": "Velora",
    "role": "apex of C2 subdomain c978e75f17 — registered 2025-11-28 Dynadot, now parked/expiring",
    "first_seen": "2026-12-13",
-   "last_check": "down",
+   "last_check": "parked",
    "reported": ""
   },
   {
@@ -512,7 +566,7 @@
    "family": "Velora",
    "role": "C2 (dd.txt) of build b85841854148 «PDF» com.chvi.pool, port_id 6949ba7051a9b511929a5f53",
    "first_seen": "2026-12-13",
-   "last_check": "down",
+   "last_check": "parked",
    "reported": ""
   },
   {
@@ -687,6 +741,15 @@
    "reported": ""
   },
   {
+   "indicator": "idareir.site",
+   "type": "domain",
+   "family": "Velora",
+   "role": "webviewurl hxxps://idareir.site/u in decrypted d0.dat of Vision-26685 4be64e43e64d (fake j",
+   "first_seen": "2026-12-16",
+   "last_check": "down",
+   "reported": ""
+  },
+  {
    "indicator": "khidori.site",
    "type": "domain",
    "family": "Velora",
@@ -703,6 +766,15 @@
    "first_seen": "2026-12-07",
    "last_check": "down",
    "reported": "yes"
+  },
+  {
+   "indicator": "mcir.yt",
+   "type": "domain",
+   "family": "Velora",
+   "role": "webviewurl hxxps://mcir.yt/a/2 in data.txt of 54d0d00f86e3; NXDOMAIN 2026-12-16",
+   "first_seen": "2026-12-16",
+   "last_check": "suspended",
+   "reported": ""
   },
   {
    "indicator": "miashat.estlm.space",
@@ -759,6 +831,15 @@
    "reported": "yes"
   },
   {
+   "indicator": "niosevmreen.site",
+   "type": "domain",
+   "family": "Velora",
+   "role": "webviewurl hxxps://niosevmreen.site/i in decrypted d0.dat of WedCard.apk cc5308877ffd (com",
+   "first_seen": "2026-12-16",
+   "last_check": "down",
+   "reported": ""
+  },
+  {
    "indicator": "pro-net.online",
    "type": "domain",
    "family": "Velora",
@@ -772,6 +853,15 @@
    "type": "domain",
    "family": "Velora",
    "role": "fake Divar app download page (title: ) serving hxxps://sabt.space/files/app.apk = Velora S",
+   "first_seen": "2026-12-16",
+   "last_check": "up",
+   "reported": "yes"
+  },
+  {
+   "indicator": "shopetrs.org",
+   "type": "domain",
+   "family": "Velora",
+   "role": "com.champlinapp , cert CN=dpt, Firebase buckridge-c2b8d); also the webviewurl of Velora bu",
    "first_seen": "2026-12-16",
    "last_check": "up",
    "reported": "yes"
@@ -822,6 +912,15 @@
    "reported": ""
   },
   {
+   "indicator": "xmmv.click",
+   "type": "domain",
+   "family": "Velora",
+   "role": "webviewurl hxxps://xmmv.click/g<zero-width chars>/ in decrypted d0.dat of Velora build 5af",
+   "first_seen": "2026-12-17",
+   "last_check": "up",
+   "reported": ""
+  },
+  {
    "indicator": "yalda-iranian.com",
    "type": "domain",
    "family": "Velora",
@@ -846,6 +945,15 @@
    "role": "webview lure (…/app.php) of (port_id see dyn_runs",
    "first_seen": "",
    "last_check": "suspended",
+   "reported": "yes"
+  },
+  {
+   "indicator": "mremote.lol",
+   "type": "domain",
+   "family": "XPhantom",
+   "role": "C2 of Android SMS-stealer XPhantom (com.vanta.edge, lure , sample d9b9e6fe7e9d, received v",
+   "first_seen": "2026-12-17",
+   "last_check": "up",
    "reported": "yes"
   },
   {
@@ -909,6 +1017,15 @@
    "role": "C2 (pinned TLS); reached via app-side Cloudflare edge-IP scanner (shared_prefs/cf_endpoint",
    "first_seen": "",
    "last_check": "suspended",
+   "reported": "yes"
+  },
+  {
+   "indicator": "workonly.site",
+   "type": "domain",
+   "family": "funytun",
+   "role": "C2 of funytun build com.money.funytun (recovered from a victims phone forensic package, re",
+   "first_seen": "2026-12-17",
+   "last_check": "up",
    "reported": "yes"
   },
   {
@@ -1488,12 +1605,39 @@
    "reported": "yes"
   },
   {
+   "indicator": "185.163.126.199",
+   "type": "ipv4",
+   "family": "SRLive",
+   "role": "origin of bnvgt.store (OneTSolutions, FR, <email-redacted>)",
+   "first_seen": "2026-12-17",
+   "last_check": "",
+   "reported": "yes"
+  },
+  {
    "indicator": "159.223.209.173",
    "type": "ipv4",
    "family": "Velora",
    "role": "dyn-r6 2026-12-10",
    "first_seen": "",
    "last_check": "up",
+   "reported": "yes"
+  },
+  {
+   "indicator": "202.133.88.163",
+   "type": "ipv4",
+   "family": "Velora",
+   "role": "origin of shopetrs.org (BitCommand / Deployish Limited, <email-redacted>)",
+   "first_seen": "2026-12-16",
+   "last_check": "",
+   "reported": "yes"
+  },
+  {
+   "indicator": "109.205.211.14",
+   "type": "ipv4",
+   "family": "XPhantom",
+   "role": "origin of mremote.lol (ColocationX, NL, <email-redacted>)",
+   "first_seen": "2026-12-17",
+   "last_check": "",
    "reported": "yes"
   },
   {
@@ -1646,10 +1790,22 @@
    "label": "CatX_DGXN6MT"
   },
   {
+   "sha256": "14fbd5cce0fafd9e440c1845ff93284a4d287e1a6abf2bad204a5332ff212b72",
+   "family": "SRLive",
+   "package": "com.PastMasters.team",
+   "label": "SR Live (X)"
+  },
+  {
    "sha256": "14fe4a58404480a095b4a9316d8990ad704a04c265815302f25e1fa5deccb604",
    "family": "CatX",
    "package": "com.itl8m1nnhx",
    "label": "مدارک گم‌شده"
+  },
+  {
+   "sha256": "16b0b0da4e80c30af0cd44f4062779be43a1758bc25c6b9e3385203f8cc4631b",
+   "family": "ShadThief",
+   "package": "shad.khadamat",
+   "label": "خدمات شاد"
   },
   {
    "sha256": "170c73b251ae978e59989f6799b4b2c4b0098fdc5a8230dfabd0b52fa523ef05",
@@ -1682,6 +1838,12 @@
    "label": "معیشتی خانوار"
   },
   {
+   "sha256": "2502b9e8dd22859cf2ad8ea5e72b59970c079d07739315a8d39211245c3097d0",
+   "family": "ShadThief",
+   "package": "com.auth.nofuz.shad",
+   "label": "اوت نفوذ شاد"
+  },
+  {
    "sha256": "25a51b8f25430c29a24312fad14d832e874eb357896864611f12f366811645a6",
    "family": "Lebeka",
    "package": "matinlurd.com",
@@ -1710,6 +1872,12 @@
    "family": "CatX",
    "package": "com.itl8m1nnhx",
    "label": "س.س منو بابام 🥵💦"
+  },
+  {
+   "sha256": "3499c28661b5e3ba10af6a094e409c146889bf2cdab772d3db7053200c8ad61e",
+   "family": "Spider",
+   "package": "spiderlegend.app",
+   "label": "[adult-content lure]"
   },
   {
    "sha256": "363f72a79b1471dc57b592f6ebf21130210b863eedf908c3729b841fe4ffdb92",
@@ -1814,6 +1982,12 @@
    "label": "کمک معیشتی "
   },
   {
+   "sha256": "50bcff63114988ee8f1a7f006018330bcdd190e84be8dcc5aa134ed5722a3491",
+   "family": "SRLive",
+   "package": "com.PastMasters.team",
+   "label": "[adult-content lure]"
+  },
+  {
    "sha256": "5237770ad23c6a496007c510f17817741946b55a83f8584696afd75b9cf0445d",
    "family": "CatX",
    "package": "com.itl8m1nnhx",
@@ -1824,6 +1998,12 @@
    "family": "Velora",
    "package": "com.learnsphere.pathfinder",
    "label": "کارت دعوت دیجیتال"
+  },
+  {
+   "sha256": "54d0d00f86e37d48d0ece4fbaeca3a58baf0a7c141e6abbca1433774f632c47c",
+   "family": "Velora",
+   "package": "com.chvi.pool",
+   "label": "PDF"
   },
   {
    "sha256": "559d34d8a399219faa0847fbad751123914ff8ea718373ec1ad90f3517ae2c7b",
@@ -2180,6 +2360,12 @@
    "label": "کـارت‌عـروسـی"
   },
   {
+   "sha256": "d9b9e6fe7e9d5b59256455f187dcc627196011735ee623152512647618c88e94",
+   "family": "XPhantom",
+   "package": "com.vanta.edge",
+   "label": ""
+  },
+  {
    "sha256": "dc54c5587c528d43075e0b3ccbe1ff4cbe87b21b493f3b0d1b3532482a054767",
    "family": "xnotice",
    "package": "com.xnotice.app",
@@ -2216,6 +2402,18 @@
    "label": "[adult-content lure]"
   },
   {
+   "sha256": "ed158b4f65b501d192626d451f50e38be1fc1bbf2fab5d1e0b0be8449139a8b4",
+   "family": "Velora",
+   "package": "com.champlinapp",
+   "label": "کارت دعوت عروسی"
+  },
+  {
+   "sha256": "f9fd3bb1f2fd1e23f1445749f51c4e89e084b73be4522b1f96c17fab45d8b246",
+   "family": "ShadThief",
+   "package": "shad.khadamat",
+   "label": "خدمات شاد"
+  },
+  {
    "sha256": "fb4eae25710c5eccd08abe49044991f9070d530e10fa3a77f9947ea0aad8a188",
    "family": "Velora",
    "package": "com.learnsphere.pathfinder",
@@ -2226,6 +2424,12 @@
    "family": "CatX",
    "package": "com.itl8m1nnhx",
    "label": "مدارک گم‌شده"
+  },
+  {
+   "sha256": "fcaf95dfa5435cf7ac607dbf97d6851549f00ff9615fbcfeebbadf3be4e8f5cb",
+   "family": "funytun",
+   "package": "com.money.funytun",
+   "label": "سامانه مالیاتی"
   },
   {
    "sha256": "ff1856615c2eece5c32ffb112b90cb51729717cf14dbd834fdd1f57b51c24c10",
