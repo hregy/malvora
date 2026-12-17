@@ -183,6 +183,15 @@
    "reported": "yes"
   },
   {
+   "indicator": "app.rdxapp.cfd",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "C2 URL hardcoded in Lebeka-B4A build e6bb6103 (com.redox.xyz , adl.apk, reporter 12-17); C",
+   "first_seen": "2026-12-17",
+   "last_check": "up",
+   "reported": ""
+  },
+  {
    "indicator": "arv21iakesr9eb.sbs",
    "type": "domain",
    "family": "Lebeka",
@@ -350,7 +359,7 @@
    "family": "Lebeka",
    "role": "current C2 published via dead-drop; A 156.253.5.175 (AFRINIC block leased via Cloud Innova",
    "first_seen": "",
-   "last_check": "down",
+   "last_check": "dead",
    "reported": "yes"
   },
   {
@@ -1908,7 +1917,7 @@
   },
   {
    "sha256": "29da63ec9c3b738deddb2446b4fbcad167011425ee29b801ef70802f410dd2e3",
-   "family": "Velora",
+   "family": "Lebeka",
    "package": "com.brightpath.studymate",
    "label": "تسس"
   },

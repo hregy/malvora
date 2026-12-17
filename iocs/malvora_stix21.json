@@ -325,6 +325,22 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--efe3d521-ea83-5bc8-946f-8e0d7a173dac",
+   "created": "2026-12-17T00:00:00Z",
+   "modified": "2026-12-17T00:00:00Z",
+   "name": "Lebeka domain",
+   "pattern": "[domain-name:value = 'app.rdxapp.cfd']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ],
+   "description": "C2 URL hardcoded in Lebeka-B4A build e6bb6103 (com.redox.xyz , adl.apk, reporter 12-17); C"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--41c6e19f-227f-50be-95cc-c77d04ce1a2d",
    "created": "2026-12-17T00:00:00Z",
    "modified": "2026-12-17T00:00:00Z",
@@ -3102,13 +3118,13 @@
    "id": "indicator--59735b58-5782-50da-93ca-07e3a28ad287",
    "created": "2026-12-17T00:00:00Z",
    "modified": "2026-12-17T00:00:00Z",
-   "name": "Velora APK",
+   "name": "Lebeka APK",
    "pattern": "[file:hashes.'SHA-256' = '29da63ec9c3b738deddb2446b4fbcad167011425ee29b801ef70802f410dd2e3']",
    "pattern_type": "stix",
    "valid_from": "2026-12-17T00:00:00Z",
    "labels": [
     "malicious-activity",
-    "Velora"
+    "Lebeka"
    ]
   },
   {

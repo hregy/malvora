@@ -19,6 +19,7 @@ dm.apichanger.icu,domain,Kivi,"Kivi RAT secondary C2 (cert-pinned); Cloudflare, 
 ws.sconnect.icu,domain,Kivi,"Kivi RAT websocket C2 (cert-pinned); Cloudflare, origin 143.246.136.65",2026-12-13,up,
 amirfishwork-sys.github.io,domain,Lebeka,GitHub Pages of repo amirfishwork-sys/w — dm.txt holds base64 of current C2 (aHR0cHM6Ly9yZ,,down,
 api.gerda5vkaz8snfk.sbs,domain,Lebeka,"NEW C2 of packed Lebeka build Lebeka-68101.apk 635fd2274b58 (com.android.trust.provider , ",2026-12-17,dead,yes
+app.rdxapp.cfd,domain,Lebeka,"C2 URL hardcoded in Lebeka-B4A build e6bb6103 (com.redox.xyz , adl.apk, reporter 12-17); C",2026-12-17,up,
 arv21iakesr9eb.sbs,domain,Lebeka,contacted/configured by Card,,dead,
 bazakl.shop,domain,Lebeka,"C2 base URL (b64 in dex) of build 292917b659d3 «G.A.M.E 3.E.x» eliotbc.ir, sudoport s11228",2026-12-13,suspended,
 brwexi.org,domain,Lebeka,link.txt = brwexi.org/app.html,,suspended,
@@ -37,7 +38,7 @@ mamadrat.shop,domain,Lebeka,contacted/configured by sex app,,dead,
 mib4i371zea.yachts,domain,Lebeka,"C2 (b64 in dex) of Lebeka build 403c7fb2d1ba (com.elgfus.app, adult-content lure, tgmainar",2026-12-17,dead,
 okitkeeblaeli.shop,domain,Lebeka,C2 — hardcoded https://okitkeeblaeli.shop/wqP8UXcyg/Received.php in (0b03d0ac…; reported t,,dead,yes
 olpedrvvdvffw.site,domain,Lebeka,"C2 (action=install/ReciveSMS)(sahame-man.apk, mcls-gov.apk",,suspended,yes
-rdxapp.cfd,domain,Lebeka,current C2 published via dead-drop; A 156.253.5.175 (AFRINIC block leased via Cloud Innova,,down,yes
+rdxapp.cfd,domain,Lebeka,current C2 published via dead-drop; A 156.253.5.175 (AFRINIC block leased via Cloud Innova,,dead,yes
 seerceswq.online,domain,Lebeka,contacted/configured by sample,,suspended,
 viiiriiiv.shop,domain,Lebeka,"C2 contacted (pinned TLS) by com.ker.ir build e7aad131fe8c ([adult video lure], Firebase k",2026-12-17,up,yes
 weisoza.shop,domain,Lebeka,apex of lure host wekl.weisoza.shop,2026-12-14,dead,yes

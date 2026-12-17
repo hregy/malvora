@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T19:25:04Z",
+ "generated": "2026-12-17T19:55:44Z",
  "samples": 284,
  "risky": 119,
  "risky_with_c2": 115,
@@ -90,11 +90,11 @@
    284
   ]
  ],
- "infra_total": 282,
+ "infra_total": 283,
  "infra_kinds": [
   [
    "domain",
-   214
+   215
   ],
   [
    "firebase",
@@ -176,7 +176,7 @@
   ],
   [
    "Lebeka",
-   34
+   35
   ],
   [
    "CatX",
@@ -505,12 +505,12 @@
   ]
  ],
  "hostcheck": {
-  "DOWN": 20,
-  "UP": 38,
+  "DOWN": 19,
+  "UP": 39,
   "CONTENT_REMOVED": 11,
   "PARKED": 3,
   "SUSPENDED": 56,
-  "DEAD": 38,
+  "DEAD": 39,
   "ORIGIN_DOWN": 1
  },
  "wallets": 96,
@@ -912,7 +912,7 @@
    "new_cards": 0
   }
  },
- "iocs": 192,
+ "iocs": 193,
  "hashes": 145,
  "families_en": [
   [
