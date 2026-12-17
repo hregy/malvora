@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T18:02:24Z",
- "samples": 272,
+ "generated": "2026-12-17T18:43:48Z",
+ "samples": 273,
  "risky": 119,
  "risky_with_c2": 115,
  "families": [
@@ -83,6 +83,11 @@
    "2026-12-16",
    52,
    272
+  ],
+  [
+   "2026-12-17",
+   1,
+   273
   ]
  ],
  "infra_total": 278,
@@ -167,11 +172,11 @@
  "infra_families": [
   [
    "Velora / Vision",
-   90
+   89
   ],
   [
    "Lebeka",
-   30
+   31
   ],
   [
    "CatX",
@@ -243,6 +248,10 @@
   ],
   [
    "eblagh sabz kit",
+   1
+  ],
+  [
+   "eblagh phishing kit (san",
    1
   ],
   [
@@ -390,10 +399,6 @@
    1
   ],
   [
-   "android dropper page (un",
-   1
-  ],
-  [
    "sms phishing (government",
    1
   ],
@@ -402,9 +407,9 @@
    1
   ]
  ],
- "takedown_total": 82,
+ "takedown_total": 84,
  "takedown_down": 41,
- "takedown_live": 41,
+ "takedown_live": 43,
  "reports_by_recipient": [
   [
    "Cloudflare",
@@ -423,6 +428,10 @@
    6
   ],
   [
+   "Atak",
+   5
+  ],
+  [
    "Hostinger",
    5
   ],
@@ -436,11 +445,7 @@
   ],
   [
    "Host Sailor",
-   3
-  ],
-  [
-   "Atak",
-   3
+   4
   ],
   [
    "Google",
@@ -497,7 +502,7 @@
  ],
  "hostcheck": {
   "DOWN": 20,
-  "UP": 36,
+  "UP": 37,
   "CONTENT_REMOVED": 11,
   "PARKED": 3,
   "SUSPENDED": 56,
@@ -903,8 +908,8 @@
    "new_cards": 0
   }
  },
- "iocs": 187,
- "hashes": 135,
+ "iocs": 188,
+ "hashes": 136,
  "families_en": [
   [
    "Benign / unrelated",

@@ -24,6 +24,7 @@ bazakl.shop,domain,Lebeka,"C2 base URL (b64 in dex) of build 292917b659d3 «G.A.
 brwexi.org,domain,Lebeka,link.txt = brwexi.org/app.html,,suspended,
 bue2avnu63.lifestyle,domain,Lebeka,C2 panel URL hxxps://bue2avnu63.lifestyle/j3gZvzatns/Received.php embedded in Lebeka build,2026-12-16,up,yes
 desktop.spacehomes.site,domain,Lebeka,"contacted/configured by | 2026-12-16: spacehomes.site clientHold by Atak (Ticket#36303559,",,suspended,yes
+ecozar.site,domain,Lebeka,distribution page: http://ecozar.site/home/app.apk serves Lebeka (B4A) (sha256 ecca0330190,2026-12-13,up,yes
 edb7gqln9u.food,domain,Lebeka,contacted/configured by sample,,dead,
 fmqxzrsjseg.site,domain,Lebeka,"C2 (com matinlurd.com)(action=install/ReciveSMS)(sahame-man.apk, mcls-gov.apk",,suspended,yes
 gerda5vkaz8snfk.sbs,domain,Lebeka,"apex of api.gerda5vkaz8snfk.sbs; Namecheap reg 2026-12-14, Arvan DNS",2026-12-17,dead,yes
@@ -75,7 +76,6 @@ distinctiocum.forum,domain,Velora,"apex of Velora C2 api.distinctiocum.forum; Dy
 dlvar.lol,domain,Velora,phishing/lure host,2026-12-07,up,yes
 e-d-l-ir.online,domain,Velora,C2 / lure host contacted or configured by sample,,suspended,
 e.estlmsana.space,domain,Velora,dyn-r6 2026-12-10,,suspended,
-e4dlir.site,domain,Velora,"e4dl-ir) | 2026-12-16: index lists only cgi-bin/ and ir/ (403); registrar Ultahost, host H",,up,
 ebmehr.site,domain,Velora,Velora webview lure /mehr/rat.html (build 4aa8a521); clientHold,2026-12-13,suspended,
 edlawe.cc,domain,Velora,Velora webview lure login.php (builds 76d31bdb/bdb52528); no DNS,2026-12-13,dead,
 enfoa.work,domain,Velora,phishing/lure host,2026-12-07,up,yes
@@ -127,6 +127,7 @@ atomicwallet.st,domain,unattributed,clone of atomicwallet.io; Cloudflare; .st no
 bmqe.click,domain,unattributed,form collecting national ID/phone/name; URL padded with ZWNJ (msg 1466/1467),,down,yes
 chekgez.pro,domain,unattributed,gas-bill payment phishing; 116.203.167.198 Hetzner | 2026-12-16: serves Android dropper hx,2026-12-13,down,yes
 divar.lol,domain,unattributed,fake Divar 'download new version' page seen in bot report #23 screenshot (…/FFge4/); regis,,dead,yes
+e4dlir.site,domain,unattributed,"LIVE geo-fenced phishing: https://e4dlir.site/ir/ = fake (national ID, phone, name -> sign",,up,yes
 egix.click,domain,unattributed,domain chosen in gateway purchase invoice CHG-20261209-551CE (ch2 #116) — pre-registration,,down,yes
 etebarami.net,domain,unattributed,'sendo' SMS-gateway cPanel (etebarami-sms-gateway v0.5-0.7) — bulk SMS lure sending for ph,,dead,yes
 eznplvn.org,domain,unattributed,fake tax-authority payment page; Namecheap; now 85.9.106.169 Pishgaman (left Cloudflare),2026-12-13,down,yes

@@ -405,6 +405,22 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--90ff8eb5-349a-516e-9faa-762568ed1dac",
+   "created": "2026-12-17T00:00:00Z",
+   "modified": "2026-12-17T00:00:00Z",
+   "name": "Lebeka domain",
+   "pattern": "[domain-name:value = 'ecozar.site']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ],
+   "description": "distribution page: http://ecozar.site/home/app.apk serves Lebeka (B4A) (sha256 ecca0330190"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--001c151a-5953-573c-b90e-25c7ea70895e",
    "created": "2026-12-17T00:00:00Z",
    "modified": "2026-12-17T00:00:00Z",
@@ -1221,22 +1237,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--a01ccf6a-c9b8-5796-9977-44299d8aa5d2",
-   "created": "2026-12-17T00:00:00Z",
-   "modified": "2026-12-17T00:00:00Z",
-   "name": "Velora domain",
-   "pattern": "[domain-name:value = 'e4dlir.site']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-17T00:00:00Z",
-   "labels": [
-    "malicious-activity",
-    "Velora"
-   ],
-   "description": "e4dl-ir) | 2026-12-16: index lists only cgi-bin/ and ir/ (403); registrar Ultahost, host H"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--325ce8da-3bfb-5ec8-b10f-9e8c10b7eca3",
    "created": "2026-12-17T00:00:00Z",
    "modified": "2026-12-17T00:00:00Z",
@@ -2049,6 +2049,22 @@
     "unattributed"
    ],
    "description": "fake Divar 'download new version' page seen in bot report #23 screenshot (\u2026/FFge4/); regis"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a01ccf6a-c9b8-5796-9977-44299d8aa5d2",
+   "created": "2026-12-17T00:00:00Z",
+   "modified": "2026-12-17T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'e4dlir.site']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "LIVE geo-fenced phishing: https://e4dlir.site/ir/ = fake (national ID, phone, name -> sign"
   },
   {
    "type": "indicator",
@@ -4359,6 +4375,21 @@
    "modified": "2026-12-17T00:00:00Z",
    "name": "Lebeka APK",
    "pattern": "[file:hashes.'SHA-256' = 'e7aad131fe8c84a555c73a76fd363fb7b6bd081f3911f64169100dedba107c2b']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1b0fe34f-a63f-56d5-acf6-e1de989abe49",
+   "created": "2026-12-17T00:00:00Z",
+   "modified": "2026-12-17T00:00:00Z",
+   "name": "Lebeka APK",
+   "pattern": "[file:hashes.'SHA-256' = 'ecca0330190e3671b5710d1e1bde955d43d898019f06007d3c05bd262a3b550a']",
    "pattern_type": "stix",
    "valid_from": "2026-12-17T00:00:00Z",
    "labels": [
