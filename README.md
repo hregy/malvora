@@ -15,7 +15,7 @@ MALVORA collects Android malware that targets Persian-speaking users (SMS/OTP st
 | Network / Firebase indicators | 189 |
 | Attacker crypto wallets | 24 |
 | Attacker Firebase projects | 25 |
-| Takedown requests filed | 81 |
+| Takedown requests filed | 82 |
 
 ## What is in here
 

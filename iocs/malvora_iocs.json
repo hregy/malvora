@@ -26,7 +26,7 @@
    "family": "CatX",
    "role": "C2 contacted (pinned TLS, 3x) by CatX build Pseez.apk 500767 8a46e986f499 (com.itl8m1nnhx,",
    "first_seen": "2026-12-17",
-   "last_check": "up",
+   "last_check": "dead",
    "reported": "yes"
   },
   {
@@ -116,7 +116,7 @@
    "family": "CatX",
    "role": "apex of app.meowcatis.sbs, also contacted directly (2x); Hostinger reg 2026-12-13, Cloudfl",
    "first_seen": "2026-12-17",
-   "last_check": "up",
+   "last_check": "dead",
    "reported": "yes"
   },
   {
@@ -179,7 +179,7 @@
    "family": "Lebeka",
    "role": "NEW C2 of packed Lebeka build Lebeka-68101.apk 635fd2274b58 (com.android.trust.provider , ",
    "first_seen": "2026-12-17",
-   "last_check": "up",
+   "last_check": "dead",
    "reported": "yes"
   },
   {
@@ -251,7 +251,7 @@
    "family": "Lebeka",
    "role": "apex of api.gerda5vkaz8snfk.sbs; Namecheap reg 2026-12-14, Arvan DNS",
    "first_seen": "2026-12-17",
-   "last_check": "",
+   "last_check": "dead",
    "reported": "yes"
   },
   {
@@ -449,7 +449,7 @@
    "family": "Velora",
    "role": "C2 contacted (11 pinned TLS) by Velora payload com.learnsphere.pathfinder 8b2071c2760d dro",
    "first_seen": "2026-12-16",
-   "last_check": "up",
+   "last_check": "dead",
    "reported": "yes"
   },
   {
@@ -549,7 +549,7 @@
    "role": "Velora VPN-path C2 (d2.dat) of builds 0178cc80/df4839c9; Cloudflare; Dynadot reg 2026-12-1",
    "first_seen": "2026-12-13",
    "last_check": "up",
-   "reported": ""
+   "reported": "yes"
   },
   {
    "indicator": "c978e75f1.jgu4kyc5yv.sbs",
@@ -1025,7 +1025,7 @@
    "family": "funytun",
    "role": "C2 of funytun build com.money.funytun (recovered from a victims phone forensic package, re",
    "first_seen": "2026-12-17",
-   "last_check": "up",
+   "last_check": "dead",
    "reported": "yes"
   },
   {

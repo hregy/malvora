@@ -1,7 +1,7 @@
 indicator,type,family,role,first_seen,last_check,reported
 app.gallerycatx.site,domain,CatX,contacted/configured by sample,2026-12-07,suspended,yes
 app.lokhtkon.site,domain,CatX,contacted/configured by sample,2026-12-07,up,
-app.meowcatis.sbs,domain,CatX,"C2 contacted (pinned TLS, 3x) by CatX build Pseez.apk 500767 8a46e986f499 (com.itl8m1nnhx,",2026-12-17,up,yes
+app.meowcatis.sbs,domain,CatX,"C2 contacted (pinned TLS, 3x) by CatX build Pseez.apk 500767 8a46e986f499 (com.itl8m1nnhx,",2026-12-17,dead,yes
 app.opencatx.click,domain,CatX,contacted/configured by sample,2026-12-07,suspended,yes
 app.peykar.site,domain,CatX,contacted/configured by sample,2026-12-07,suspended,yes
 cdn-9f3a.peykar.site,domain,CatX,"CatX C2 alt subdomain (build JSYD7FF , c76e37e7403f",,suspended,
@@ -11,14 +11,14 @@ gallery.alderx.site,domain,CatX,C2 (fallback) + portal,,suspended,yes
 gallerycatx.site,domain,CatX,"CatX apex contacted directly (build , 8452f2dd6d81",,suspended,yes
 lace-honor-tablets-engage.trycloudflare.com,domain,CatX,contacted/configured by sample,2026-12-07,dead,yes
 lokhtkon.site,domain,CatX,C2 (primary),,up,yes
-meowcatis.sbs,domain,CatX,"apex of app.meowcatis.sbs, also contacted directly (2x); Hostinger reg 2026-12-13, Cloudfl",2026-12-17,up,yes
+meowcatis.sbs,domain,CatX,"apex of app.meowcatis.sbs, also contacted directly (2x); Hostinger reg 2026-12-13, Cloudfl",2026-12-17,dead,yes
 peykar.site,domain,CatX,C2 / lure host contacted or configured by sample,,suspended,yes
 sv2.lokhtkon.site,domain,CatX,C2 / lure host contacted or configured by sample,,dead,
 web.lokhtkon.site,domain,CatX,C2 / lure host contacted or configured by sample,,dead,
 dm.apichanger.icu,domain,Kivi,"Kivi RAT secondary C2 (cert-pinned); Cloudflare, origin 143.246.136.65",2026-12-13,up,
 ws.sconnect.icu,domain,Kivi,"Kivi RAT websocket C2 (cert-pinned); Cloudflare, origin 143.246.136.65",2026-12-13,up,
 amirfishwork-sys.github.io,domain,Lebeka,GitHub Pages of repo amirfishwork-sys/w — dm.txt holds base64 of current C2 (aHR0cHM6Ly9yZ,,down,
-api.gerda5vkaz8snfk.sbs,domain,Lebeka,"NEW C2 of packed Lebeka build Lebeka-68101.apk 635fd2274b58 (com.android.trust.provider , ",2026-12-17,up,yes
+api.gerda5vkaz8snfk.sbs,domain,Lebeka,"NEW C2 of packed Lebeka build Lebeka-68101.apk 635fd2274b58 (com.android.trust.provider , ",2026-12-17,dead,yes
 arv21iakesr9eb.sbs,domain,Lebeka,contacted/configured by Card,,dead,
 bazakl.shop,domain,Lebeka,"C2 base URL (b64 in dex) of build 292917b659d3 «G.A.M.E 3.E.x» eliotbc.ir, sudoport s11228",2026-12-13,suspended,
 brwexi.org,domain,Lebeka,link.txt = brwexi.org/app.html,,suspended,
@@ -26,7 +26,7 @@ bue2avnu63.lifestyle,domain,Lebeka,C2 panel URL hxxps://bue2avnu63.lifestyle/j3g
 desktop.spacehomes.site,domain,Lebeka,"contacted/configured by | 2026-12-16: spacehomes.site clientHold by Atak (Ticket#36303559,",,suspended,yes
 edb7gqln9u.food,domain,Lebeka,contacted/configured by sample,,dead,
 fmqxzrsjseg.site,domain,Lebeka,"C2 (com matinlurd.com)(action=install/ReciveSMS)(sahame-man.apk, mcls-gov.apk",,suspended,yes
-gerda5vkaz8snfk.sbs,domain,Lebeka,"apex of api.gerda5vkaz8snfk.sbs; Namecheap reg 2026-12-14, Arvan DNS",2026-12-17,,yes
+gerda5vkaz8snfk.sbs,domain,Lebeka,"apex of api.gerda5vkaz8snfk.sbs; Namecheap reg 2026-12-14, Arvan DNS",2026-12-17,dead,yes
 hami.my,domain,Lebeka,contacted/configured by sample,,suspended,
 imemad.space,domain,Lebeka,contacted/configured by sample,,suspended,
 khabar24.online,domain,Lebeka,C2 base URL hxxps://khabar24.online/ embedded in Lebeka build aventer.apk 559d34d8a399… (c,2026-12-16,up,yes
@@ -48,7 +48,7 @@ adislran.info,domain,Velora,"apex of C2 subdomain c978e75f17 — registered 2025
 api.bemeabolytr.click,domain,Velora,contacted/configured by (d1/d2.dat,,dead,yes
 api.clickhoused.click,domain,Velora,contacted/configured by (d1/d2.dat,,dead,yes
 api.cloudstoragedsh.click,domain,Velora,Velora C2 (base_domain) of builds 0178cc80/df4839c9; ArvanCloud-fronted; Dynadot reg 2026-,2026-12-13,dead,yes
-api.distinctiocum.forum,domain,Velora,C2 contacted (11 pinned TLS) by Velora payload com.learnsphere.pathfinder 8b2071c2760d dro,2026-12-16,up,yes
+api.distinctiocum.forum,domain,Velora,C2 contacted (11 pinned TLS) by Velora payload com.learnsphere.pathfinder 8b2071c2760d dro,2026-12-16,dead,yes
 api.elsedmathers.click,domain,Velora,contacted/configured by (d1/d2.dat,,dead,yes
 api.enchancedbased.cfd,domain,Velora,contacted/configured by (d1/d2.dat,,dead,
 api.ewt2hgcaliu6vseb.sbs,domain,Velora,Velora C2 of packed loader com.android.trust.provider (builds c458d331/d171ed03); ArvanClo,2026-12-13,dead,yes
@@ -59,7 +59,7 @@ api.sjjsjosisy33.cfd,domain,Velora,contacted/configured by (d1/d2.dat,,up,yes
 api.solidnet95.cfd,domain,Velora,contacted/configured by (d1/d2.dat,,dead,yes
 api.spendingufg.cfd,domain,Velora,contacted/configured by (d1/d2.dat,,dead,
 api.swiftport22.cfd,domain,Velora,contacted/configured by (d1/d2.dat,2026-12-07,down,yes
-api.worthlangw.info,domain,Velora,Velora VPN-path C2 (d2.dat) of builds 0178cc80/df4839c9; Cloudflare; Dynadot reg 2026-12-1,2026-12-13,up,
+api.worthlangw.info,domain,Velora,Velora VPN-path C2 (d2.dat) of builds 0178cc80/df4839c9; Cloudflare; Dynadot reg 2026-12-1,2026-12-13,up,yes
 c978e75f1.jgu4kyc5yv.sbs,domain,Velora,contacted/configured by PDF,,down,yes
 c978e75f17.adislran.info,domain,Velora,"C2 (dd.txt) of build b85841854148 «PDF» com.chvi.pool, port_id 6949ba7051a9b511929a5f53",2026-12-13,parked,
 c978e75f17.ravenlabsx.sbs,domain,Velora,C2 vpn_domain of build com.nextwave.platform,,suspended,
@@ -112,7 +112,7 @@ sie.freehost.io,domain,Zirex,phishing: banke_keshavarzi/pay (fake Bank Keshavarz
 telmebot.xyz,domain,devixor,HTTP C2 (clo9/telgram/*.php),,suspended,
 jojekoskesh.space,domain,funytun,C2 of unpacked payload 09369ba637d2 (dropped by ; sibling maliati.apk ac3e62298a00) — clie,,up,yes
 powerofsky.site,domain,funytun,C2 (pinned TLS); reached via app-side Cloudflare edge-IP scanner (shared_prefs/cf_endpoint,,suspended,yes
-workonly.site,domain,funytun,"C2 of funytun build com.money.funytun (recovered from a victims phone forensic package, re",2026-12-17,up,yes
+workonly.site,domain,funytun,"C2 of funytun build com.money.funytun (recovered from a victims phone forensic package, re",2026-12-17,dead,yes
 bopalo.top,domain,sms-lure,185.112.35.194,,down,
 montaga.top,domain,sms-lure,185.112.35.194,,down,
 nshaprak-ir.tk,domain,sms-lure,C2 (license.txt),,suspended,

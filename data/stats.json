@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T00:59:53Z",
+ "generated": "2026-12-17T16:24:48Z",
  "samples": 272,
  "risky": 119,
  "risky_with_c2": 115,
@@ -402,9 +402,9 @@
    1
   ]
  ],
- "takedown_total": 81,
- "takedown_down": 36,
- "takedown_live": 45,
+ "takedown_total": 82,
+ "takedown_down": 39,
+ "takedown_live": 43,
  "reports_by_recipient": [
   [
    "Cloudflare",
@@ -497,11 +497,11 @@
  ],
  "hostcheck": {
   "DOWN": 19,
-  "UP": 42,
+  "UP": 37,
   "CONTENT_REMOVED": 11,
   "PARKED": 3,
   "SUSPENDED": 56,
-  "DEAD": 30,
+  "DEAD": 36,
   "ORIGIN_DOWN": 1
  },
  "wallets": 96,
@@ -794,7 +794,7 @@
   ],
   [
    "2026-12-17",
-   2
+   97
   ]
  ],
  "tg_types": {
@@ -807,7 +807,7 @@
  "tg_channels_groups": 137,
  "tg_bots": 61,
  "tg_history_channels": 100,
- "tg_posts_60d": 5263,
+ "tg_posts_60d": 5358,
  "card_channel_months": {
   "2025-07": {
    "other": 101,
