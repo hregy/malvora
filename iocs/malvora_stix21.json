@@ -437,6 +437,22 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--e50adccb-884a-577e-835c-b3a13142ef2d",
+   "created": "2026-12-17T00:00:00Z",
+   "modified": "2026-12-17T00:00:00Z",
+   "name": "Lebeka domain",
+   "pattern": "[domain-name:value = 'fe.zimeridsav3rsm.online']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ],
+   "description": "NEW C2 of packed Lebeka build Lebeka-70358.apk 03f06e16570b (com.brightpath.studymate, lur"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--27d28e8f-3a1a-5293-bda5-ea38539a9c59",
    "created": "2026-12-17T00:00:00Z",
    "modified": "2026-12-17T00:00:00Z",
@@ -549,6 +565,22 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--ecbf9039-c118-5210-8949-8ad1ef119016",
+   "created": "2026-12-17T00:00:00Z",
+   "modified": "2026-12-17T00:00:00Z",
+   "name": "Lebeka domain",
+   "pattern": "[domain-name:value = 'mib4i371zea.yachts']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ],
+   "description": "C2 (b64 in dex) of Lebeka build 403c7fb2d1ba (com.elgfus.app, adult-content lure, tgmainar"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--c7109554-60b4-566b-a6fc-429475d36174",
    "created": "2026-12-17T00:00:00Z",
    "modified": "2026-12-17T00:00:00Z",
@@ -657,6 +689,22 @@
     "Lebeka"
    ],
    "description": "APK download page hxxps://wekl.weisoza.shop/1/ serving Lebeka-97111.apk (ad8e2cfd0060\u2026); r"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--bc4012cc-d924-5ce3-9f97-876e659af635",
+   "created": "2026-12-17T00:00:00Z",
+   "modified": "2026-12-17T00:00:00Z",
+   "name": "Lebeka domain",
+   "pattern": "[domain-name:value = 'zimeridsav3rsm.online']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ],
+   "description": "apex of fe.zimeridsav3rsm.online; Namecheap reg 2026-12-16, Arvan DNS; apex itself has no "
   },
   {
    "type": "indicator",
@@ -2149,6 +2197,22 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--f547366d-455e-5f98-9977-cfd4fa069397",
+   "created": "2026-12-17T00:00:00Z",
+   "modified": "2026-12-17T00:00:00Z",
+   "name": "unattributed domain",
+   "pattern": "[domain-name:value = 'humselo.sbs']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "unattributed"
+   ],
+   "description": "LIVE geo-fenced phishing: fake (national ID, full name, mobile, OTP; code sent to Eitaa); "
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--3705ad00-bbc7-52db-8f05-895d6b581e8b",
    "created": "2026-12-17T00:00:00Z",
    "modified": "2026-12-17T00:00:00Z",
@@ -2705,6 +2769,21 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--028b6aa4-4d81-5876-a08b-ced14923462a",
+   "created": "2026-12-17T00:00:00Z",
+   "modified": "2026-12-17T00:00:00Z",
+   "name": "Lebeka APK",
+   "pattern": "[file:hashes.'SHA-256' = '03f06e16570b63fdc69768e89bf80b24a7f0343ae1f7d22fce568dc7d218e4eb']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--5c2b1a71-cdf2-53dc-93c3-b3978aedb402",
    "created": "2026-12-17T00:00:00Z",
    "modified": "2026-12-17T00:00:00Z",
@@ -3020,6 +3099,36 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--59735b58-5782-50da-93ca-07e3a28ad287",
+   "created": "2026-12-17T00:00:00Z",
+   "modified": "2026-12-17T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = '29da63ec9c3b738deddb2446b4fbcad167011425ee29b801ef70802f410dd2e3']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ec41fac0-88d4-5f36-8ada-63a50f7a3637",
+   "created": "2026-12-17T00:00:00Z",
+   "modified": "2026-12-17T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = '2ab3e8353634d12fc30e37dc994055492deb10f71b7426f4bd69a903e9aa4e06']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--4e43dbf4-1f2f-5bf2-a6c7-396acb23e877",
    "created": "2026-12-17T00:00:00Z",
    "modified": "2026-12-17T00:00:00Z",
@@ -3175,6 +3284,21 @@
    "modified": "2026-12-17T00:00:00Z",
    "name": "Velora APK",
    "pattern": "[file:hashes.'SHA-256' = '42ee59250502aee34578427a464878ccf9d40f077c71e68d4320345b1041c890']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Velora"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--02a158df-6012-5ea5-97bb-1216305a1147",
+   "created": "2026-12-17T00:00:00Z",
+   "modified": "2026-12-17T00:00:00Z",
+   "name": "Velora APK",
+   "pattern": "[file:hashes.'SHA-256' = '43ff355bce90cd86198b39e323a9eca9f252d4d4a53e33a01785a35514e1ae68']",
    "pattern_type": "stix",
    "valid_from": "2026-12-17T00:00:00Z",
    "labels": [
@@ -3605,6 +3729,21 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--dc3ded69-2b24-54ae-8b89-e6a11d2c85b1",
+   "created": "2026-12-17T00:00:00Z",
+   "modified": "2026-12-17T00:00:00Z",
+   "name": "CatX APK",
+   "pattern": "[file:hashes.'SHA-256' = '7674ce274c7202894154581278c053bef2e0a78fc623fc003753d6b116d0e5fe']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "CatX"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--64e71026-2aee-5738-afca-04663d336e74",
    "created": "2026-12-17T00:00:00Z",
    "modified": "2026-12-17T00:00:00Z",
@@ -3830,6 +3969,21 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--130a0024-fe4c-5276-b41e-77e0f412a1da",
+   "created": "2026-12-17T00:00:00Z",
+   "modified": "2026-12-17T00:00:00Z",
+   "name": "CatX APK",
+   "pattern": "[file:hashes.'SHA-256' = 'a00e4906139acc76da7ed1bc0faa44e02a8ad9ad49c0e5329af48ca986b4de7e']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "CatX"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--e2ff0fdb-26c1-585f-8c51-0bc19d20d2f1",
    "created": "2026-12-17T00:00:00Z",
    "modified": "2026-12-17T00:00:00Z",
@@ -3930,6 +4084,21 @@
    "labels": [
     "malicious-activity",
     "Lebeka"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b57ece25-7f8f-519d-a903-ad45e1550735",
+   "created": "2026-12-17T00:00:00Z",
+   "modified": "2026-12-17T00:00:00Z",
+   "name": "CatX APK",
+   "pattern": "[file:hashes.'SHA-256' = 'b1b0f5e4222867ef1037d984081605e295fa09034ae10497cf6ae6f674a7ecf3']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "CatX"
    ]
   },
   {
@@ -4345,6 +4514,21 @@
    "modified": "2026-12-17T00:00:00Z",
    "name": "Lebeka APK",
    "pattern": "[file:hashes.'SHA-256' = 'e2eb8c1b133b85c0495dc61b93bb0abddf3e6a1613d39ad650d92927eac945e8']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00Z",
+   "labels": [
+    "malicious-activity",
+    "Lebeka"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--42ed4b0d-7fcb-5554-8ee2-27810b7dc55b",
+   "created": "2026-12-17T00:00:00Z",
+   "modified": "2026-12-17T00:00:00Z",
+   "name": "Lebeka APK",
+   "pattern": "[file:hashes.'SHA-256' = 'e6bb6103092bb616f949a2b7a948bde8fb7273b4d357303f18f4180e436aa51d']",
    "pattern_type": "stix",
    "valid_from": "2026-12-17T00:00:00Z",
    "labels": [

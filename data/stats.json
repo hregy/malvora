@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T18:43:48Z",
- "samples": 273,
+ "generated": "2026-12-17T19:25:04Z",
+ "samples": 284,
  "risky": 119,
  "risky_with_c2": 115,
  "families": [
@@ -86,15 +86,15 @@
   ],
   [
    "2026-12-17",
-   1,
-   273
+   12,
+   284
   ]
  ],
- "infra_total": 278,
+ "infra_total": 282,
  "infra_kinds": [
   [
    "domain",
-   210
+   214
   ],
   [
    "firebase",
@@ -176,7 +176,7 @@
   ],
   [
    "Lebeka",
-   31
+   34
   ],
   [
    "CatX",
@@ -405,15 +405,19 @@
   [
    "legit (decoy)",
    1
+  ],
+  [
+   "tax phishing kit (sms/ht",
+   1
   ]
  ],
- "takedown_total": 84,
+ "takedown_total": 86,
  "takedown_down": 41,
- "takedown_live": 43,
+ "takedown_live": 45,
  "reports_by_recipient": [
   [
    "Cloudflare",
-   20
+   21
   ],
   [
    "Dynadot",
@@ -421,11 +425,11 @@
   ],
   [
    "Namecheap",
-   11
+   13
   ],
   [
    "ArvanCloud",
-   6
+   7
   ],
   [
    "Atak",
@@ -502,16 +506,16 @@
  ],
  "hostcheck": {
   "DOWN": 20,
-  "UP": 37,
+  "UP": 38,
   "CONTENT_REMOVED": 11,
   "PARKED": 3,
   "SUSPENDED": 56,
-  "DEAD": 36,
+  "DEAD": 38,
   "ORIGIN_DOWN": 1
  },
  "wallets": 96,
  "watch_targets": 252,
- "watch_candidates": 367,
+ "watch_candidates": 381,
  "firebase_projects": 39,
  "secrets_quarantined": 105,
  "packers": [
@@ -908,8 +912,8 @@
    "new_cards": 0
   }
  },
- "iocs": 188,
- "hashes": 136,
+ "iocs": 192,
+ "hashes": 145,
  "families_en": [
   [
    "Benign / unrelated",

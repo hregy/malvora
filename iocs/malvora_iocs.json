@@ -246,6 +246,15 @@
    "reported": ""
   },
   {
+   "indicator": "fe.zimeridsav3rsm.online",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "NEW C2 of packed Lebeka build Lebeka-70358.apk 03f06e16570b (com.brightpath.studymate, lur",
+   "first_seen": "2026-12-17",
+   "last_check": "up",
+   "reported": "yes"
+  },
+  {
    "indicator": "fmqxzrsjseg.site",
    "type": "domain",
    "family": "Lebeka",
@@ -305,6 +314,15 @@
    "family": "Lebeka",
    "role": "contacted/configured by sex app",
    "first_seen": "",
+   "last_check": "dead",
+   "reported": ""
+  },
+  {
+   "indicator": "mib4i371zea.yachts",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "C2 (b64 in dex) of Lebeka build 403c7fb2d1ba (com.elgfus.app, adult-content lure, tgmainar",
+   "first_seen": "2026-12-17",
    "last_check": "dead",
    "reported": ""
   },
@@ -369,6 +387,15 @@
    "role": "APK download page hxxps://wekl.weisoza.shop/1/ serving Lebeka-97111.apk (ad8e2cfd0060…); r",
    "first_seen": "2026-12-14",
    "last_check": "down",
+   "reported": "yes"
+  },
+  {
+   "indicator": "zimeridsav3rsm.online",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "apex of fe.zimeridsav3rsm.online; Namecheap reg 2026-12-16, Arvan DNS; apex itself has no ",
+   "first_seen": "2026-12-17",
+   "last_check": "dead",
    "reported": "yes"
   },
   {
@@ -1209,6 +1236,15 @@
    "reported": ""
   },
   {
+   "indicator": "humselo.sbs",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "LIVE geo-fenced phishing: fake (national ID, full name, mobile, OTP; code sent to Eitaa); ",
+   "first_seen": "2026-12-17",
+   "last_check": "",
+   "reported": "yes"
+  },
+  {
    "indicator": "iradl.ca",
    "type": "domain",
    "family": "unattributed",
@@ -1739,6 +1775,12 @@
    "label": "کارت پستال"
   },
   {
+   "sha256": "03f06e16570b63fdc69768e89bf80b24a7f0343ae1f7d22fce568dc7d218e4eb",
+   "family": "Lebeka",
+   "package": "com.brightpath.studymate",
+   "label": "مداحی"
+  },
+  {
    "sha256": "05b9282b1e9e36240827d0f56e793c9e232044a6abcfe26fcbfa448af22958de",
    "family": "Velora",
    "package": "com.velora.cloud",
@@ -1865,6 +1907,18 @@
    "label": "G‌‌‌.A‌‌.M.‌E 3.E.x"
   },
   {
+   "sha256": "29da63ec9c3b738deddb2446b4fbcad167011425ee29b801ef70802f410dd2e3",
+   "family": "Velora",
+   "package": "com.brightpath.studymate",
+   "label": "تسس"
+  },
+  {
+   "sha256": "2ab3e8353634d12fc30e37dc994055492deb10f71b7426f4bd69a903e9aa4e06",
+   "family": "Velora",
+   "package": "com.champlinapp",
+   "label": "کارت دعوت دیجیتال"
+  },
+  {
    "sha256": "2e0bfba4657adcd4483ae0c2f57eb0b217dbb1da3cc76f05efa4dbd5998d917e",
    "family": "Velora",
    "package": "com.learnsphere.pathfinder",
@@ -1929,6 +1983,12 @@
    "family": "Velora",
    "package": "com.learnsphere.pathfinder",
    "label": "کارت دعوت آنلاین ❤"
+  },
+  {
+   "sha256": "43ff355bce90cd86198b39e323a9eca9f252d4d4a53e33a01785a35514e1ae68",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "مراسم تشییع جنازه"
   },
   {
    "sha256": "44774f1ced2b3b374013930929e421640f78f384bd8923a9d156038da586d21f",
@@ -2099,6 +2159,12 @@
    "label": "آلبومة خاطرات"
   },
   {
+   "sha256": "7674ce274c7202894154581278c053bef2e0a78fc623fc003753d6b116d0e5fe",
+   "family": "CatX",
+   "package": "com.itl8m1nnhx",
+   "label": "[adult-content lure]"
+  },
+  {
    "sha256": "7688722d70816af81f727889d90908b2d3d16395859ae6078c852c6ffec3e643",
    "family": "Velora",
    "package": "com.learnsphere.pathfinder",
@@ -2189,6 +2255,12 @@
    "label": "عدالتـ همراه"
   },
   {
+   "sha256": "a00e4906139acc76da7ed1bc0faa44e02a8ad9ad49c0e5329af48ca986b4de7e",
+   "family": "CatX",
+   "package": "com.itl8m1nnhx",
+   "label": "مدارک گم‌شده"
+  },
+  {
    "sha256": "a29358c2bfb6495ccc90950b6fafe036d5861430c22167895c22a7c33327c633",
    "family": "Velora",
    "package": "io.zenflow.core",
@@ -2229,6 +2301,12 @@
    "family": "Lebeka",
    "package": "com.android.trust.provider",
    "label": "[adult video-call lure]"
+  },
+  {
+   "sha256": "b1b0f5e4222867ef1037d984081605e295fa09034ae10497cf6ae6f674a7ecf3",
+   "family": "CatX",
+   "package": "com.itl8m1nnhx",
+   "label": "مدارک گم‌شده"
   },
   {
    "sha256": "b29f9f83ca1d8e890d9dbb15c57caf128d4b9877fa0d678adc66aa706861c0d8",
@@ -2397,6 +2475,12 @@
    "family": "Lebeka",
    "package": "com.elgfus.app",
    "label": "کارت دعوت"
+  },
+  {
+   "sha256": "e6bb6103092bb616f949a2b7a948bde8fb7273b4d357303f18f4180e436aa51d",
+   "family": "Lebeka",
+   "package": "com.redox.xyz",
+   "label": "ابلاغیه الکترونیک"
   },
   {
    "sha256": "e75eeba26d8239c37f641f96a2a52a4f86f638798c87da57411f4850d06599ac",
