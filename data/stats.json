@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T16:24:48Z",
+ "generated": "2026-12-17T18:02:24Z",
  "samples": 272,
  "risky": 119,
  "risky_with_c2": 115,
@@ -403,8 +403,8 @@
   ]
  ],
  "takedown_total": 82,
- "takedown_down": 39,
- "takedown_live": 43,
+ "takedown_down": 41,
+ "takedown_live": 41,
  "reports_by_recipient": [
   [
    "Cloudflare",
@@ -423,16 +423,16 @@
    6
   ],
   [
+   "Hostinger",
+   5
+  ],
+  [
    "Hetzner",
    5
   ],
   [
    "Joker",
    5
-  ],
-  [
-   "Hostinger",
-   4
   ],
   [
    "Host Sailor",
@@ -496,8 +496,8 @@
   ]
  ],
  "hostcheck": {
-  "DOWN": 19,
-  "UP": 37,
+  "DOWN": 20,
+  "UP": 36,
   "CONTENT_REMOVED": 11,
   "PARKED": 3,
   "SUSPENDED": 56,
@@ -794,7 +794,7 @@
   ],
   [
    "2026-12-17",
-   97
+   139
   ]
  ],
  "tg_types": {
@@ -807,7 +807,7 @@
  "tg_channels_groups": 137,
  "tg_bots": 61,
  "tg_history_channels": 100,
- "tg_posts_60d": 5358,
+ "tg_posts_60d": 5400,
  "card_channel_months": {
   "2025-07": {
    "other": 101,

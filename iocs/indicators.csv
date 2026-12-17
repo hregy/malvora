@@ -127,7 +127,7 @@ atomicwallet.st,domain,unattributed,clone of atomicwallet.io; Cloudflare; .st no
 bmqe.click,domain,unattributed,form collecting national ID/phone/name; URL padded with ZWNJ (msg 1466/1467),,down,yes
 chekgez.pro,domain,unattributed,gas-bill payment phishing; 116.203.167.198 Hetzner | 2026-12-16: serves Android dropper hx,2026-12-13,down,yes
 divar.lol,domain,unattributed,fake Divar 'download new version' page seen in bot report #23 screenshot (…/FFge4/); regis,,dead,yes
-egix.click,domain,unattributed,domain chosen in gateway purchase invoice CHG-20261209-551CE (ch2 #116) — pre-registration,,up,yes
+egix.click,domain,unattributed,domain chosen in gateway purchase invoice CHG-20261209-551CE (ch2 #116) — pre-registration,,down,yes
 etebarami.net,domain,unattributed,'sendo' SMS-gateway cPanel (etebarami-sms-gateway v0.5-0.7) — bulk SMS lure sending for ph,,dead,yes
 eznplvn.org,domain,unattributed,fake tax-authority payment page; Namecheap; now 85.9.106.169 Pishgaman (left Cloudflare),2026-12-13,down,yes
 gombol.sbs,domain,unattributed,"web shop (?p=wallet, USDT TRC20 deposits to TKeJiZw1rYyg9QRPdvKpLb3gyA2DQYDLcF, 123 member",,dead,yes
