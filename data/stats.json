@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T17:57:39Z",
- "samples": 284,
+ "generated": "2026-12-18T19:13:01Z",
+ "samples": 297,
  "risky": 119,
  "risky_with_c2": 115,
  "families": [
@@ -88,13 +88,18 @@
    "2026-12-17",
    12,
    284
+  ],
+  [
+   "2026-12-18",
+   13,
+   297
   ]
  ],
- "infra_total": 285,
+ "infra_total": 296,
  "infra_kinds": [
   [
    "domain",
-   217
+   227
   ],
   [
    "firebase",
@@ -141,6 +146,10 @@
    2
   ],
   [
+   "offmode-sms",
+   2
+  ],
+  [
    "api-host",
    1
   ],
@@ -157,10 +166,6 @@
    1
   ],
   [
-   "offmode-sms",
-   1
-  ],
-  [
    "wallet",
    1
   ],
@@ -172,11 +177,11 @@
  "infra_families": [
   [
    "Velora / Vision",
-   89
+   92
   ],
   [
    "Lebeka",
-   35
+   40
   ],
   [
    "CatX",
@@ -188,7 +193,7 @@
   ],
   [
    "خارج از دامنه (adware)",
-   12
+   13
   ],
   [
    "مزرعهٔ پیامکی",
@@ -227,6 +232,10 @@
    3
   ],
   [
+   "tax phishing kit (sms/ht",
+   3
+  ],
+  [
    "devixor",
    2
   ],
@@ -240,10 +249,6 @@
   ],
   [
    "sr live rat (c2)",
-   2
-  ],
-  [
-   "tax phishing kit (sms/ht",
    2
   ],
   [
@@ -413,27 +418,31 @@
   [
    "smishing lure (traffic-p",
    1
+  ],
+  [
+   "phishing gateway (unveri",
+   1
   ]
  ],
- "takedown_total": 87,
+ "takedown_total": 90,
  "takedown_down": 46,
- "takedown_live": 41,
+ "takedown_live": 44,
  "reports_by_recipient": [
   [
    "Cloudflare",
-   22
+   23
   ],
   [
    "Dynadot",
-   16
+   17
   ],
   [
    "Namecheap",
-   15
+   17
   ],
   [
    "ArvanCloud",
-   6
+   8
   ],
   [
    "Atak",
@@ -510,16 +519,16 @@
  ],
  "hostcheck": {
   "DOWN": 20,
-  "UP": 35,
+  "UP": 37,
   "CONTENT_REMOVED": 11,
   "PARKED": 3,
   "SUSPENDED": 57,
-  "DEAD": 43,
+  "DEAD": 47,
   "ORIGIN_DOWN": 1
  },
  "wallets": 96,
  "watch_targets": 252,
- "watch_candidates": 381,
+ "watch_candidates": 390,
  "firebase_projects": 39,
  "secrets_quarantined": 105,
  "packers": [
@@ -916,8 +925,8 @@
    "new_cards": 0
   }
  },
- "iocs": 194,
- "hashes": 145,
+ "iocs": 201,
+ "hashes": 157,
  "families_en": [
   [
    "Benign / unrelated",

@@ -19,6 +19,7 @@ dm.apichanger.icu,domain,Kivi,"Kivi RAT secondary C2 (cert-pinned); Cloudflare, 
 ws.sconnect.icu,domain,Kivi,"Kivi RAT websocket C2 (cert-pinned); Cloudflare, origin 143.246.136.65",2026-12-13,up,
 amirfishwork-sys.github.io,domain,Lebeka,GitHub Pages of repo amirfishwork-sys/w — dm.txt holds base64 of current C2 (aHR0cHM6Ly9yZ,,down,
 api.gerda5vkaz8snfk.sbs,domain,Lebeka,"NEW C2 of packed Lebeka build Lebeka-68101.apk 635fd2274b58 (com.android.trust.provider , ",2026-12-17,dead,yes
+api.shau6f1nel9haout.cyou,domain,Lebeka,"NEW C2 of packed Lebeka build Lebeka-44524.apk 867548a55759 (com.brightpath.studymate, [ad",2026-12-18,up,yes
 app.rdxapp.cfd,domain,Lebeka,"C2 URL hardcoded in Lebeka-B4A build e6bb6103 (com.redox.xyz , adl.apk, reporter 12-17); C",2026-12-17,up,
 arv21iakesr9eb.sbs,domain,Lebeka,contacted/configured by Card,,dead,
 bazakl.shop,domain,Lebeka,"C2 base URL (b64 in dex) of build 292917b659d3 «G.A.M.E 3.E.x» eliotbc.ir, sudoport s11228",2026-12-13,suspended,
@@ -29,7 +30,9 @@ ecozar.site,domain,Lebeka,distribution page: http://ecozar.site/home/app.apk ser
 edb7gqln9u.food,domain,Lebeka,contacted/configured by sample,,dead,
 fe.zimeridsav3rsm.online,domain,Lebeka,"NEW C2 of packed Lebeka build Lebeka-70358.apk 03f06e16570b (com.brightpath.studymate, lur",2026-12-17,dead,yes
 fmqxzrsjseg.site,domain,Lebeka,"C2 (com matinlurd.com)(action=install/ReciveSMS)(sahame-man.apk, mcls-gov.apk",,suspended,yes
+forapnelo.online,domain,Lebeka,"C2 (b64 in dex) of Lebeka-B4A f0c8a4aceb6f (com.android.keystore.secure ""Goipl Al"", LAtL4D",2026-12-18,dead,
 gerda5vkaz8snfk.sbs,domain,Lebeka,"apex of api.gerda5vkaz8snfk.sbs; Namecheap reg 2026-12-14, Arvan DNS",2026-12-17,dead,yes
+gomklgdris.shop,domain,Lebeka,"C2 (b64 in dex) of Lebeka-B4A 4f62cbd9fd70 (com.elgfus.app , reporter #2729): 16 pinned TL",2026-12-18,dead,
 hami.my,domain,Lebeka,contacted/configured by sample,,suspended,
 imemad.space,domain,Lebeka,contacted/configured by sample,,suspended,
 khabar24.online,domain,Lebeka,C2 base URL hxxps://khabar24.online/ embedded in Lebeka build aventer.apk 559d34d8a399… (c,2026-12-16,up,yes
@@ -40,6 +43,7 @@ okitkeeblaeli.shop,domain,Lebeka,C2 — hardcoded https://okitkeeblaeli.shop/wqP
 olpedrvvdvffw.site,domain,Lebeka,"C2 (action=install/ReciveSMS)(sahame-man.apk, mcls-gov.apk",,suspended,yes
 rdxapp.cfd,domain,Lebeka,current C2 published via dead-drop; A 156.253.5.175 (AFRINIC block leased via Cloud Innova,,dead,yes
 seerceswq.online,domain,Lebeka,contacted/configured by sample,,suspended,
+shau6f1nel9haout.cyou,domain,Lebeka,"apex of api.shau6f1nel9haout.cyou; Namecheap reg 2026-12-17, Arvan DNS",2026-12-18,dead,yes
 viiiriiiv.shop,domain,Lebeka,"C2 contacted (pinned TLS) by com.ker.ir build e7aad131fe8c ([adult video lure], Firebase k",2026-12-17,up,yes
 weisoza.shop,domain,Lebeka,apex of lure host wekl.weisoza.shop,2026-12-14,dead,yes
 wekl.weisoza.shop,domain,Lebeka,APK download page hxxps://wekl.weisoza.shop/1/ serving Lebeka-97111.apk (ad8e2cfd0060…); r,2026-12-14,down,yes
@@ -54,6 +58,7 @@ api.bemeabolytr.click,domain,Velora,contacted/configured by (d1/d2.dat,,dead,yes
 api.clickhoused.click,domain,Velora,contacted/configured by (d1/d2.dat,,dead,yes
 api.cloudstoragedsh.click,domain,Velora,Velora C2 (base_domain) of builds 0178cc80/df4839c9; ArvanCloud-fronted; Dynadot reg 2026-,2026-12-13,dead,yes
 api.distinctiocum.forum,domain,Velora,C2 contacted (11 pinned TLS) by Velora payload com.learnsphere.pathfinder 8b2071c2760d dro,2026-12-16,dead,yes
+api.dooleymorar.site,domain,Velora,"NEW primary C2 (d1) of Vision-90107.apk c3aa3d2f3e95 (wedding-invite lure , port 6a5b73ea…",2026-12-18,up,yes
 api.elsedmathers.click,domain,Velora,contacted/configured by (d1/d2.dat,,dead,yes
 api.enchancedbased.cfd,domain,Velora,contacted/configured by (d1/d2.dat,,dead,
 api.ewt2hgcaliu6vseb.sbs,domain,Velora,Velora C2 of packed loader com.android.trust.provider (builds c458d331/d171ed03); ArvanClo,2026-12-13,dead,yes
@@ -78,6 +83,7 @@ davatnames.click.vammeli.site,domain,Velora,dropper (same page title,,suspended,
 davatnames.shop,domain,Velora,dropper / lure,,suspended,yes
 distinctiocum.forum,domain,Velora,"apex of Velora C2 api.distinctiocum.forum; Dynadot reg 2026-12-14, NS arvancdn.ir",2026-12-16,down,yes
 dlvar.lol,domain,Velora,phishing/lure host,2026-12-07,up,yes
+dooleymorar.site,domain,Velora,"apex of api.dooleymorar.site; Dynadot reg 2026-12-11, NS globalcdntech.com (Arvan); no A o",2026-12-18,dead,yes
 e-d-l-ir.online,domain,Velora,C2 / lure host contacted or configured by sample,,suspended,
 e.estlmsana.space,domain,Velora,dyn-r6 2026-12-10,,suspended,
 ebmehr.site,domain,Velora,Velora webview lure /mehr/rat.html (build 4aa8a521); clientHold,2026-12-13,suspended,
@@ -141,6 +147,7 @@ humselo.sbs,domain,unattributed,"LIVE geo-fenced phishing: fake (national ID, fu
 inmagged.sbs,domain,unattributed,"LIVE geo-fenced phishing, identical page to humselo.sbs (fake national tax portal: nationa",2026-12-17,up,yes
 iradl.ca,domain,unattributed,"phishing landing (SMS 'check your Telegram' to all contacts → session takeover, email boun",,up,yes
 jojeanari.online,domain,unattributed,contacted/configured by sample,,up,yes
+lassion.sbs,domain,unattributed,"third domain of the humselo/inmagged tax-portal phishing operator: lures (tgreports#2667, ",2026-12-18,,yes
 mamad0098.s2026h.space,domain,unattributed,C2: /botup/index.php?device_id= + /botup/uploader.php (SMS/contacts upload); panel usernam,,suspended,yes
 meanshiti.lat,domain,unattributed,phishing/lure host,2026-12-07,down,yes
 miashat.sabt.space,domain,unattributed,phishing page (fake government livelihood-aid inquiry) advertised in actor channel @Amo_Ri,2026-12-16,up,yes

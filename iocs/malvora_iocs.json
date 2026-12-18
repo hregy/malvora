@@ -183,6 +183,15 @@
    "reported": "yes"
   },
   {
+   "indicator": "api.shau6f1nel9haout.cyou",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "NEW C2 of packed Lebeka build Lebeka-44524.apk 867548a55759 (com.brightpath.studymate, [ad",
+   "first_seen": "2026-12-18",
+   "last_check": "up",
+   "reported": "yes"
+  },
+  {
    "indicator": "app.rdxapp.cfd",
    "type": "domain",
    "family": "Lebeka",
@@ -273,6 +282,15 @@
    "reported": "yes"
   },
   {
+   "indicator": "forapnelo.online",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "C2 (b64 in dex) of Lebeka-B4A f0c8a4aceb6f (com.android.keystore.secure \"Goipl Al\", LAtL4D",
+   "first_seen": "2026-12-18",
+   "last_check": "dead",
+   "reported": ""
+  },
+  {
    "indicator": "gerda5vkaz8snfk.sbs",
    "type": "domain",
    "family": "Lebeka",
@@ -280,6 +298,15 @@
    "first_seen": "2026-12-17",
    "last_check": "dead",
    "reported": "yes"
+  },
+  {
+   "indicator": "gomklgdris.shop",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "C2 (b64 in dex) of Lebeka-B4A 4f62cbd9fd70 (com.elgfus.app , reporter #2729): 16 pinned TL",
+   "first_seen": "2026-12-18",
+   "last_check": "dead",
+   "reported": ""
   },
   {
    "indicator": "hami.my",
@@ -370,6 +397,15 @@
    "first_seen": "",
    "last_check": "suspended",
    "reported": ""
+  },
+  {
+   "indicator": "shau6f1nel9haout.cyou",
+   "type": "domain",
+   "family": "Lebeka",
+   "role": "apex of api.shau6f1nel9haout.cyou; Namecheap reg 2026-12-17, Arvan DNS",
+   "first_seen": "2026-12-18",
+   "last_check": "dead",
+   "reported": "yes"
   },
   {
    "indicator": "viiiriiiv.shop",
@@ -495,6 +531,15 @@
    "role": "C2 contacted (11 pinned TLS) by Velora payload com.learnsphere.pathfinder 8b2071c2760d dro",
    "first_seen": "2026-12-16",
    "last_check": "dead",
+   "reported": "yes"
+  },
+  {
+   "indicator": "api.dooleymorar.site",
+   "type": "domain",
+   "family": "Velora",
+   "role": "NEW primary C2 (d1) of Vision-90107.apk c3aa3d2f3e95 (wedding-invite lure , port 6a5b73ea…",
+   "first_seen": "2026-12-18",
+   "last_check": "up",
    "reported": "yes"
   },
   {
@@ -711,6 +756,15 @@
    "role": "phishing/lure host",
    "first_seen": "2026-12-07",
    "last_check": "up",
+   "reported": "yes"
+  },
+  {
+   "indicator": "dooleymorar.site",
+   "type": "domain",
+   "family": "Velora",
+   "role": "apex of api.dooleymorar.site; Dynadot reg 2026-12-11, NS globalcdntech.com (Arvan); no A o",
+   "first_seen": "2026-12-18",
+   "last_check": "dead",
    "reported": "yes"
   },
   {
@@ -1281,6 +1335,15 @@
    "reported": "yes"
   },
   {
+   "indicator": "lassion.sbs",
+   "type": "domain",
+   "family": "unattributed",
+   "role": "third domain of the humselo/inmagged tax-portal phishing operator: lures (tgreports#2667, ",
+   "first_seen": "2026-12-18",
+   "last_check": "",
+   "reported": "yes"
+  },
+  {
    "indicator": "mamad0098.s2026h.space",
    "type": "domain",
    "family": "unattributed",
@@ -1775,6 +1838,12 @@
    "label": "کارت پستال ❤️"
   },
   {
+   "sha256": "00b6fc6ec402e63079dc75820971fc9c964a675ab4cc2a5b887f8ca8cad6739f",
+   "family": "Velora",
+   "package": "com.champlinapp",
+   "label": "اطلاعیه دفن !"
+  },
+  {
    "sha256": "011b176c05fb69915e39cc800305ac5e70904a3b7c3f52070c299cb0f9adcd28",
    "family": "Velora",
    "package": "com.learnsphere.pathfinder",
@@ -1949,6 +2018,12 @@
    "label": "کارت پستال💚"
   },
   {
+   "sha256": "33192998f92e125988d5705ddbef7ab74b970ff0bb1ee9260ed2c374f698369d",
+   "family": "Lebeka",
+   "package": "com.brightpath.studymate",
+   "label": "استخدامی بیمارستان های خصوصی"
+  },
+  {
    "sha256": "332490bea385a626157757f431b485e372c01a021c22c93e141e2de055a84b8a",
    "family": "CatX",
    "package": "com.itl8m1nnhx",
@@ -2063,6 +2138,18 @@
    "label": "دعوت نامه دیجیتال 💛"
   },
   {
+   "sha256": "4f49a3c410559436022d565fc7679c8d6f9c4affae71e61215ea5b4537a37745",
+   "family": "Lebeka",
+   "package": "com.brightpath.studymate",
+   "label": "کارت دعوت"
+  },
+  {
+   "sha256": "4f62cbd9fd7048162b85229ed73a9b405c9867555c0fb9acdb0e984a5bbf88d5",
+   "family": "Lebeka",
+   "package": "com.elgfus.app",
+   "label": "عکس یادگاری هوش مصنوعی"
+  },
+  {
    "sha256": "505bfb0a5fe1a5168978ed041dbc89e8e4073b9478ddaf20451046a141ba48a7",
    "family": "Lebeka",
    "package": "ytonrt.com",
@@ -2153,6 +2240,12 @@
    "label": "Ai viRgo"
   },
   {
+   "sha256": "6b506fdfa380cf35c21e31bc41d13f95ffb8c000998ba77ddfcb77859ec5486f",
+   "family": "Velora",
+   "package": "com.champlinapp",
+   "label": "دعوتنامه دیجیتالی 💜"
+  },
+  {
    "sha256": "6cea93dd51d42c4400f88a5939bf70d82840f2e31e7f1420d49e2e04e9a99d5d",
    "family": "Velora",
    "package": "com.velora.cloud",
@@ -2213,6 +2306,12 @@
    "label": "کادوهای شب‌یلدا🍉"
   },
   {
+   "sha256": "7a9104d8dfd944513a2bd607a7b2bc2ec6f01faff74fe28c088b3c7095ae25d0",
+   "family": "SRLive",
+   "package": "com.PastMasters.team",
+   "label": "gaem"
+  },
+  {
    "sha256": "81e0eea024688ca7dee6e9d67f040baf4b1d5e79a60284d1161a92d759020581",
    "family": "CatX",
    "package": "com.itl8m1nnhx",
@@ -2223,6 +2322,12 @@
    "family": "CatX",
    "package": "com.itl8m1nnhx",
    "label": "مدارک گم‌شده"
+  },
+  {
+   "sha256": "867548a55759f7d9f801c709923c2d058cded728f9e72e6feab8c2567757c05c",
+   "family": "Lebeka",
+   "package": "com.brightpath.studymate",
+   "label": "[adult-content lure]"
   },
   {
    "sha256": "86f728c88b3440998c555c8ea3d39ad82f929519efb4f6d8e155df7dd6115548",
@@ -2399,6 +2504,12 @@
    "label": "کارت عروسی"
   },
   {
+   "sha256": "c3aa3d2f3e951bdd03dfe6e4b262c95f9e7769201232bd374dabda1242c0c5f8",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "دعوت عروسی دیجیتال"
+  },
+  {
    "sha256": "c617f39849b5038ca22138819922d33c52c0eeb0f3f12461c3349b4cb79bc4be",
    "family": "Velora",
    "package": "com.learnsphere.pathfinder",
@@ -2415,6 +2526,12 @@
    "family": "Lebeka",
    "package": "foxteam.com",
    "label": "کمک معیشتی "
+  },
+  {
+   "sha256": "ca9bd2b7cfa1e0d9ca8feb4691301e5bba018b8ac08917b67d1f03bd877921fe",
+   "family": "Velora",
+   "package": "com.velora.cloud",
+   "label": "[adult-content lure]"
   },
   {
    "sha256": "cad2db7a1b4af336193d314870b37d0541b78ae1fb37d5074badf9dd9dd0362d",
@@ -2523,6 +2640,24 @@
    "family": "Velora",
    "package": "com.champlinapp",
    "label": "کارت دعوت عروسی"
+  },
+  {
+   "sha256": "f0c8a4aceb6ffe595e2e9d24e47e1cd61b2394bbb9df068dd83947494c2324b3",
+   "family": "Lebeka",
+   "package": "com.android.keystore.secure",
+   "label": "Goipl Al"
+  },
+  {
+   "sha256": "f449f3d7d29b860ccf1e69c793b9c88e991172739018b9a040f35215bdc08555",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "دعوت عروسی دیجیتال"
+  },
+  {
+   "sha256": "f68a147df79f45078451ac46bf690e21519a3d75aec0a7f79e4a2df461e86880",
+   "family": "Velora",
+   "package": "com.learnsphere.pathfinder",
+   "label": "دعوت دیجیتال عروسی"
   },
   {
    "sha256": "f9fd3bb1f2fd1e23f1445749f51c4e89e084b73be4522b1f96c17fab45d8b246",
