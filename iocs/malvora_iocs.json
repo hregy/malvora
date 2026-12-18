@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "license": "CC-BY-4.0",
  "indicators": [
   {
@@ -17,7 +17,7 @@
    "family": "CatX",
    "role": "contacted/configured by sample",
    "first_seen": "2026-12-07",
-   "last_check": "up",
+   "last_check": "dead",
    "reported": ""
   },
   {
@@ -107,7 +107,7 @@
    "family": "CatX",
    "role": "C2 (primary)",
    "first_seen": "",
-   "last_check": "up",
+   "last_check": "dead",
    "reported": "yes"
   },
   {
@@ -242,7 +242,7 @@
    "family": "Lebeka",
    "role": "distribution page: http://ecozar.site/home/app.apk serves Lebeka (B4A) (sha256 ecca0330190",
    "first_seen": "2026-12-13",
-   "last_check": "up",
+   "last_check": "dead",
    "reported": "yes"
   },
   {
@@ -260,7 +260,7 @@
    "family": "Lebeka",
    "role": "NEW C2 of packed Lebeka build Lebeka-70358.apk 03f06e16570b (com.brightpath.studymate, lur",
    "first_seen": "2026-12-17",
-   "last_check": "up",
+   "last_check": "dead",
    "reported": "yes"
   },
   {
@@ -899,7 +899,7 @@
    "family": "Velora",
    "role": "com.champlinapp , cert CN=dpt, Firebase buckridge-c2b8d); also the webviewurl of Velora bu",
    "first_seen": "2026-12-16",
-   "last_check": "up",
+   "last_check": "down",
    "reported": "yes"
   },
   {
@@ -1196,7 +1196,7 @@
    "family": "unattributed",
    "role": "LIVE geo-fenced phishing: https://e4dlir.site/ir/ = fake (national ID, phone, name -> sign",
    "first_seen": "",
-   "last_check": "up",
+   "last_check": "suspended",
    "reported": "yes"
   },
   {
@@ -1250,7 +1250,7 @@
    "family": "unattributed",
    "role": "LIVE geo-fenced phishing: fake (national ID, full name, mobile, OTP; code sent to Eitaa); ",
    "first_seen": "2026-12-17",
-   "last_check": "",
+   "last_check": "up",
    "reported": "yes"
   },
   {

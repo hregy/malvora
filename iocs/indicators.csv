@@ -1,6 +1,6 @@
 indicator,type,family,role,first_seen,last_check,reported
 app.gallerycatx.site,domain,CatX,contacted/configured by sample,2026-12-07,suspended,yes
-app.lokhtkon.site,domain,CatX,contacted/configured by sample,2026-12-07,up,
+app.lokhtkon.site,domain,CatX,contacted/configured by sample,2026-12-07,dead,
 app.meowcatis.sbs,domain,CatX,"C2 contacted (pinned TLS, 3x) by CatX build Pseez.apk 500767 8a46e986f499 (com.itl8m1nnhx,",2026-12-17,dead,yes
 app.opencatx.click,domain,CatX,contacted/configured by sample,2026-12-07,suspended,yes
 app.peykar.site,domain,CatX,contacted/configured by sample,2026-12-07,suspended,yes
@@ -10,7 +10,7 @@ edge-7c4a.peykar.site,domain,CatX,CatX C2 alt subdomain (same build),,suspended,
 gallery.alderx.site,domain,CatX,C2 (fallback) + portal,,suspended,yes
 gallerycatx.site,domain,CatX,"CatX apex contacted directly (build , 8452f2dd6d81",,suspended,yes
 lace-honor-tablets-engage.trycloudflare.com,domain,CatX,contacted/configured by sample,2026-12-07,dead,yes
-lokhtkon.site,domain,CatX,C2 (primary),,up,yes
+lokhtkon.site,domain,CatX,C2 (primary),,dead,yes
 meowcatis.sbs,domain,CatX,"apex of app.meowcatis.sbs, also contacted directly (2x); Hostinger reg 2026-12-13, Cloudfl",2026-12-17,dead,yes
 peykar.site,domain,CatX,C2 / lure host contacted or configured by sample,,suspended,yes
 sv2.lokhtkon.site,domain,CatX,C2 / lure host contacted or configured by sample,,dead,
@@ -25,9 +25,9 @@ bazakl.shop,domain,Lebeka,"C2 base URL (b64 in dex) of build 292917b659d3 «G.A.
 brwexi.org,domain,Lebeka,link.txt = brwexi.org/app.html,,suspended,
 bue2avnu63.lifestyle,domain,Lebeka,C2 panel URL hxxps://bue2avnu63.lifestyle/j3gZvzatns/Received.php embedded in Lebeka build,2026-12-16,up,yes
 desktop.spacehomes.site,domain,Lebeka,"contacted/configured by | 2026-12-16: spacehomes.site clientHold by Atak (Ticket#36303559,",,suspended,yes
-ecozar.site,domain,Lebeka,distribution page: http://ecozar.site/home/app.apk serves Lebeka (B4A) (sha256 ecca0330190,2026-12-13,up,yes
+ecozar.site,domain,Lebeka,distribution page: http://ecozar.site/home/app.apk serves Lebeka (B4A) (sha256 ecca0330190,2026-12-13,dead,yes
 edb7gqln9u.food,domain,Lebeka,contacted/configured by sample,,dead,
-fe.zimeridsav3rsm.online,domain,Lebeka,"NEW C2 of packed Lebeka build Lebeka-70358.apk 03f06e16570b (com.brightpath.studymate, lur",2026-12-17,up,yes
+fe.zimeridsav3rsm.online,domain,Lebeka,"NEW C2 of packed Lebeka build Lebeka-70358.apk 03f06e16570b (com.brightpath.studymate, lur",2026-12-17,dead,yes
 fmqxzrsjseg.site,domain,Lebeka,"C2 (com matinlurd.com)(action=install/ReciveSMS)(sahame-man.apk, mcls-gov.apk",,suspended,yes
 gerda5vkaz8snfk.sbs,domain,Lebeka,"apex of api.gerda5vkaz8snfk.sbs; Namecheap reg 2026-12-14, Arvan DNS",2026-12-17,dead,yes
 hami.my,domain,Lebeka,contacted/configured by sample,,suspended,
@@ -98,7 +98,7 @@ nexo.cyberbot.space,domain,Velora,"C2 (d1=d2) of com.nexo.pwqvt7lar6m, Velora-st
 niosevmreen.site,domain,Velora,webviewurl hxxps://niosevmreen.site/i in decrypted d0.dat of WedCard.apk cc5308877ffd (com,2026-12-16,down,
 pro-net.online,domain,Velora,phishing WebView,,suspended,yes
 sabt.space,domain,Velora,fake Divar app download page (title: ) serving hxxps://sabt.space/files/app.apk = Velora S,2026-12-16,up,yes
-shopetrs.org,domain,Velora,"com.champlinapp , cert CN=dpt, Firebase buckridge-c2b8d); also the webviewurl of Velora bu",2026-12-16,up,yes
+shopetrs.org,domain,Velora,"com.champlinapp , cert CN=dpt, Firebase buckridge-c2b8d); also the webviewurl of Velora bu",2026-12-16,down,yes
 thesub.tr,domain,Velora,"Velora webview phishing page /s/9/app.php (build df4839c9); 13.140.86.247, possibly compro",2026-12-13,down,yes
 visual-green-iqfybuo5.edgeone.dev,domain,Velora,distribution page (APK-to-HTML wrapper,,up,yes
 w5mfsuy74pa22153.dk0vx6zbx9jy.sbs,domain,Velora,"C2 (random-label subdomain, same scheme as c978e75f17.tc-spin.site); build 823207bc4359",,dead,yes
@@ -131,13 +131,13 @@ atomicwallet.st,domain,unattributed,clone of atomicwallet.io; Cloudflare; .st no
 bmqe.click,domain,unattributed,form collecting national ID/phone/name; URL padded with ZWNJ (msg 1466/1467),,down,yes
 chekgez.pro,domain,unattributed,gas-bill payment phishing; 116.203.167.198 Hetzner | 2026-12-16: serves Android dropper hx,2026-12-13,down,yes
 divar.lol,domain,unattributed,fake Divar 'download new version' page seen in bot report #23 screenshot (…/FFge4/); regis,,dead,yes
-e4dlir.site,domain,unattributed,"LIVE geo-fenced phishing: https://e4dlir.site/ir/ = fake (national ID, phone, name -> sign",,up,yes
+e4dlir.site,domain,unattributed,"LIVE geo-fenced phishing: https://e4dlir.site/ir/ = fake (national ID, phone, name -> sign",,suspended,yes
 egix.click,domain,unattributed,domain chosen in gateway purchase invoice CHG-20261209-551CE (ch2 #116) — pre-registration,,down,yes
 etebarami.net,domain,unattributed,'sendo' SMS-gateway cPanel (etebarami-sms-gateway v0.5-0.7) — bulk SMS lure sending for ph,,dead,yes
 eznplvn.org,domain,unattributed,fake tax-authority payment page; Namecheap; now 85.9.106.169 Pishgaman (left Cloudflare),2026-12-13,down,yes
 gombol.sbs,domain,unattributed,"web shop (?p=wallet, USDT TRC20 deposits to TKeJiZw1rYyg9QRPdvKpLb3gyA2DQYDLcF, 123 member",,dead,yes
 hamrah-tejarat.ml,domain,unattributed,contacted/configured by sample,,suspended,
-humselo.sbs,domain,unattributed,"LIVE geo-fenced phishing: fake (national ID, full name, mobile, OTP; code sent to Eitaa); ",2026-12-17,,yes
+humselo.sbs,domain,unattributed,"LIVE geo-fenced phishing: fake (national ID, full name, mobile, OTP; code sent to Eitaa); ",2026-12-17,up,yes
 inmagged.sbs,domain,unattributed,"LIVE geo-fenced phishing, identical page to humselo.sbs (fake national tax portal: nationa",2026-12-17,up,yes
 iradl.ca,domain,unattributed,"phishing landing (SMS 'check your Telegram' to all contacts → session takeover, email boun",,up,yes
 jojeanari.online,domain,unattributed,contacted/configured by sample,,up,yes
