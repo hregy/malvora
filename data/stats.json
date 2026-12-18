@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T19:13:01Z",
+ "generated": "2026-12-18T20:47:19Z",
  "samples": 297,
  "risky": 119,
  "risky_with_c2": 115,
@@ -434,15 +434,15 @@
   ],
   [
    "Dynadot",
-   17
+   18
   ],
   [
    "Namecheap",
-   17
+   18
   ],
   [
    "ArvanCloud",
-   8
+   7
   ],
   [
    "Atak",
@@ -816,7 +816,7 @@
   ],
   [
    "2026-12-18",
-   146
+   214
   ]
  ],
  "tg_types": {
@@ -829,7 +829,7 @@
  "tg_channels_groups": 137,
  "tg_bots": 61,
  "tg_history_channels": 100,
- "tg_posts_60d": 5595,
+ "tg_posts_60d": 5663,
  "card_channel_months": {
   "2025-07": {
    "other": 101,
